@@ -82,6 +82,9 @@
   <data name="beatmap_discussion.destroy.has_reply" xml:space="preserve">
     <value>Нельзя удалить обсуждение с ответами</value>
   </data>
+  <data name="beatmap_discussion.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Невозможно удалить обсуждение, которое привело к дисквалификации или сбросу номинации.</value>
+  </data>
   <data name="beatmap_discussion.nominate.exhausted" xml:space="preserve">
     <value>Вы достигли своего лимита номинаций за день, повторите попытку завтра.</value>
   </data>
@@ -121,6 +124,9 @@
   <data name="beatmap_discussion_post.destroy.system_generated" xml:space="preserve">
     <value>Нельзя удалить автоматически созданный пост.</value>
   </data>
+  <data name="beatmap_discussion_post.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Невозможно удалить пост, который привёл к дисквалификации или сбросу номинации.</value>
+  </data>
   <data name="beatmap_discussion_post.edit.not_owner" xml:space="preserve">
     <value>Редактировать пост может только его автор.</value>
   </data>
@@ -129,6 +135,9 @@
   </data>
   <data name="beatmap_discussion_post.edit.system_generated" xml:space="preserve">
     <value>Нельзя редактировать автоматически созданный пост.</value>
+  </data>
+  <data name="beatmap_discussion_post.edit.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Невозможно редактировать пост, который привёл к дисквалификации или сбросу номинации.</value>
   </data>
   <data name="beatmapset.discussion_locked" xml:space="preserve">
     <value>Обсуждение этой карты закрыто.</value>

@@ -71,7 +71,7 @@
     <value>账户受限，无法进行该操作。</value>
   </data>
   <data name="silenced" xml:space="preserve">
-    <value>账户被禁言，无法进行该操作。</value>
+    <value>账户禁言中，无法进行该操作。</value>
   </data>
   <data name="unauthorized" xml:space="preserve">
     <value>拒绝访问。</value>
@@ -81,6 +81,9 @@
   </data>
   <data name="beatmap_discussion.destroy.has_reply" xml:space="preserve">
     <value>无法删除有回复的讨论。</value>
+  </data>
+  <data name="beatmap_discussion.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>无法删除导致谱面下架或重置提名的讨论。</value>
   </data>
   <data name="beatmap_discussion.nominate.exhausted" xml:space="preserve">
     <value>你今天的提名次数已达上限，请明天再试。</value>
@@ -121,6 +124,9 @@
   <data name="beatmap_discussion_post.destroy.system_generated" xml:space="preserve">
     <value>无法删除自动生成的帖子。</value>
   </data>
+  <data name="beatmap_discussion_post.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>无法删除导致谱面下架或重置提名的帖子。</value>
+  </data>
   <data name="beatmap_discussion_post.edit.not_owner" xml:space="preserve">
     <value>只有作者可以编辑。</value>
   </data>
@@ -129,6 +135,9 @@
   </data>
   <data name="beatmap_discussion_post.edit.system_generated" xml:space="preserve">
     <value>无法编辑自动生成的帖子。</value>
+  </data>
+  <data name="beatmap_discussion_post.edit.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>无法编辑导致谱面下架或重置提名的帖子。</value>
   </data>
   <data name="beatmapset.discussion_locked" xml:space="preserve">
     <value>谱面已上锁，以供讨论。</value>

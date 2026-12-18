@@ -379,6 +379,12 @@
   <data name="show.plays_with" xml:space="preserve">
     <value>{0} ile oynuyor</value>
   </data>
+  <data name="show.badge.pin.to_0" xml:space="preserve">
+    <value>Rozeti kaldır</value>
+  </data>
+  <data name="show.badge.pin.to_1" xml:space="preserve">
+    <value>Rozeti sabitle</value>
+  </data>
   <data name="show.comments_count._" xml:space="preserve">
     <value>{0} gönderdi</value>
   </data>
@@ -787,6 +793,9 @@
   <data name="show.matchmaking.recent_history" xml:space="preserve">
     <value>Son Maç Geçmişi</value>
   </data>
+  <data name="show.matchmaking.recent_history_provisional" xml:space="preserve">
+    <value>Tutarlı istatistikler göstermek için yeterince veri yok. Daha çok oyna!</value>
+  </data>
   <data name="show.matchmaking.tier" xml:space="preserve">
     <value>Seviye</value>
   </data>
@@ -850,6 +859,12 @@
   <data name="show.rank.highest" xml:space="preserve">
     <value>{0} tarihinde en yüksek rank: {1}</value>
   </data>
+  <data name="show.rank.kudosu_outside_top_1000" xml:space="preserve">
+    <value>Sıralama yalnızca ilk 1.000'e girdikten sonra gösterilir</value>
+  </data>
+  <data name="show.rank.kudosu_simple" xml:space="preserve">
+    <value>Kudosu Sıralaması</value>
+  </data>
   <data name="show.score_processing.title" xml:space="preserve">
     <value>Yeni Yıldız Sıralaması / PP algoritması {0}.</value>
   </data>
@@ -875,7 +890,7 @@
     <value>Vuruş İsabeti</value>
   </data>
   <data name="show.stats.hits_per_play" xml:space="preserve">
-    <value>Oyun Başı Vuruşlar</value>
+    <value>Oyun Başı Vuruş</value>
   </data>
   <data name="show.stats.level" xml:space="preserve">
     <value>{0} Seviye</value>
@@ -913,8 +928,14 @@
   <data name="show.stats.graveyard_beatmapset_count" xml:space="preserve">
     <value>Mezarlıktaki Beatmapler</value>
   </data>
+  <data name="show.stats.guest_beatmapset_count" xml:space="preserve">
+    <value>Konuk Katılımcılı Beatmapler</value>
+  </data>
   <data name="show.stats.loved_beatmapset_count" xml:space="preserve">
     <value>Sevilen Beatmapler</value>
+  </data>
+  <data name="show.stats.nominated_beatmapset_count" xml:space="preserve">
+    <value>Aday Gösterilen Dereceli Beatmapler</value>
   </data>
   <data name="show.stats.pending_beatmapset_count" xml:space="preserve">
     <value>Onay Bekleyen Beatmapler</value>
@@ -936,6 +957,18 @@
   </data>
   <data name="status.offline" xml:space="preserve">
     <value>Çevrimdışı</value>
+  </data>
+  <data name="relationship.title" xml:space="preserve">
+    <value>İlişki</value>
+  </data>
+  <data name="relationship.all" xml:space="preserve">
+    <value>Tümü</value>
+  </data>
+  <data name="relationship.mutual" xml:space="preserve">
+    <value>Ortak</value>
+  </data>
+  <data name="relationship.non_mutual" xml:space="preserve">
+    <value>Ortak olmayan</value>
   </data>
   <data name="store.from_client" xml:space="preserve">
     <value>lütfen bunun yerine oyun istemcisi ile kaydolun!</value>

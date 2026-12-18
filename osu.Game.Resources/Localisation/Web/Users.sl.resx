@@ -118,6 +118,9 @@
   <data name="blocks.button.unblock" xml:space="preserve">
     <value>Odblokiraj</value>
   </data>
+  <data name="card.gift_supporter" xml:space="preserve">
+    <value>Podarite kolega značko</value>
+  </data>
   <data name="card.loading" xml:space="preserve">
     <value>Nalaganje...</value>
   </data>
@@ -178,6 +181,9 @@
   <data name="filtering.by_game_mode" xml:space="preserve">
     <value>Igralci glede na igralni način</value>
   </data>
+  <data name="force_reactivation.reason.inactive" xml:space="preserve">
+    <value>Vaš račun ni bil že dolgo uporabljen.</value>
+  </data>
   <data name="force_reactivation.reason.inactive_different_country" xml:space="preserve">
     <value>Tvoj račun že dlje časa ni bil uporabljen.</value>
   </data>
@@ -229,6 +235,27 @@
   <data name="login.beta.small" xml:space="preserve">
     <value>(osu!supporterji bodo kmalu imeli dostop)</value>
   </data>
+  <data name="multiplayer.index.active" xml:space="preserve">
+    <value>Aktivno</value>
+  </data>
+  <data name="multiplayer.index.ended" xml:space="preserve">
+    <value>Končano</value>
+  </data>
+  <data name="ogp.modding_description" xml:space="preserve">
+    <value>Mape {0}</value>
+  </data>
+  <data name="ogp.modding_description_empty" xml:space="preserve">
+    <value>Uporabnik nima map ...</value>
+  </data>
+  <data name="ogp.description._" xml:space="preserve">
+    <value>Položaj ({0}): {1} | {2}</value>
+  </data>
+  <data name="ogp.description.country" xml:space="preserve">
+    <value>V državi {0}</value>
+  </data>
+  <data name="ogp.description.global" xml:space="preserve">
+    <value>Na svetu {0}</value>
+  </data>
   <data name="posts.title" xml:space="preserve">
     <value>objave igralca {0}</value>
   </data>
@@ -271,8 +298,23 @@
   <data name="report.actions.cancel" xml:space="preserve">
     <value>Prekliči</value>
   </data>
+  <data name="report.dmca.message_1._" xml:space="preserve">
+    <value>Kršitve avtorskih pravic prijavite preko DMCA zahteve na {0} po {1}.</value>
+  </data>
+  <data name="report.dmca.message_1.policy" xml:space="preserve">
+    <value>osu! pravila o avtorskih pravicah</value>
+  </data>
+  <data name="report.dmca.message_2" xml:space="preserve">
+    <value>To se nanaša za primere ko so pesmi, vizualne podobe ali vsebina map uporabljene brez pravilnega dovoljenja. </value>
+  </data>
   <data name="report.options.cheating" xml:space="preserve">
     <value>Goljufanje</value>
+  </data>
+  <data name="report.options.copyright_infringement" xml:space="preserve">
+    <value>Kršitve avtorskih pravic</value>
+  </data>
+  <data name="report.options.inappropriate_chat" xml:space="preserve">
+    <value>Neprimerno obnašanje v klepetu</value>
   </data>
   <data name="report.options.insults" xml:space="preserve">
     <value>Žaljenje mene / drugih</value>
@@ -337,6 +379,12 @@
   <data name="show.plays_with" xml:space="preserve">
     <value>Igra z {0}</value>
   </data>
+  <data name="show.badge.pin.to_0" xml:space="preserve">
+    <value>Odpni broško</value>
+  </data>
+  <data name="show.badge.pin.to_1" xml:space="preserve">
+    <value>Pripni broško</value>
+  </data>
   <data name="show.comments_count._" xml:space="preserve">
     <value>Objavil {0}</value>
   </data>
@@ -349,11 +397,59 @@
   <data name="show.cover.to_1" xml:space="preserve">
     <value>Prikaži naslovno sliko</value>
   </data>
+  <data name="show.daily_challenge.daily" xml:space="preserve">
+    <value>Dnevni niz</value>
+  </data>
+  <data name="show.daily_challenge.daily_streak_best" xml:space="preserve">
+    <value>Najboljši dnevni niz</value>
+  </data>
+  <data name="show.daily_challenge.daily_streak_current" xml:space="preserve">
+    <value>Trenutni dnevni niz</value>
+  </data>
+  <data name="show.daily_challenge.playcount" xml:space="preserve">
+    <value>Skupna udeleženost</value>
+  </data>
+  <data name="show.daily_challenge.title" xml:space="preserve">
+    <value>Izziv\ndneva</value>
+  </data>
+  <data name="show.daily_challenge.top_10p_placements" xml:space="preserve">
+    <value>Položaji v najboljših 10%</value>
+  </data>
+  <data name="show.daily_challenge.top_50p_placements" xml:space="preserve">
+    <value>Položaji v najboljših 50%</value>
+  </data>
+  <data name="show.daily_challenge.weekly" xml:space="preserve">
+    <value>Tedenski niz</value>
+  </data>
+  <data name="show.daily_challenge.weekly_streak_best" xml:space="preserve">
+    <value>Najboljši tedenski niz</value>
+  </data>
+  <data name="show.daily_challenge.weekly_streak_current" xml:space="preserve">
+    <value>Trenuten tedenski niz</value>
+  </data>
+  <data name="show.daily_challenge.unit.day" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="show.daily_challenge.unit.week" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="show.detail_switch.to_v1" xml:space="preserve">
+    <value>Skrij</value>
+  </data>
+  <data name="show.detail_switch.to_v2" xml:space="preserve">
+    <value>Pokaži več</value>
+  </data>
   <data name="show.edit.cover.button" xml:space="preserve">
     <value>Spremeni naslovno sliko profila</value>
   </data>
   <data name="show.edit.cover.defaults_info" xml:space="preserve">
     <value>Več možnosti za naslovne slike bo na voljo v prihodnosti</value>
+  </data>
+  <data name="show.edit.cover.holdover_remove_confirm" xml:space="preserve">
+    <value>Izbrana naslovnica ni več na voljo. Če jo zamenjate zdaj je ne boste morali več izbrat.</value>
+  </data>
+  <data name="show.edit.cover.title" xml:space="preserve">
+    <value>Naslovnica</value>
   </data>
   <data name="show.edit.cover.upload.broken_file" xml:space="preserve">
     <value>Neuspešna obdelava slike. Preveri naloženo sliko in poskusi znova.</value>
@@ -388,6 +484,18 @@
   <data name="show.edit.default_playmode.set" xml:space="preserve">
     <value>izberi {0} kot privzeti način igre na profilu</value>
   </data>
+  <data name="show.edit.hue.reset_no_supporter" xml:space="preserve">
+    <value>Ponastavite na privzeto barvo? Da jo spet spremenite boste potrebovali Kolega značko.</value>
+  </data>
+  <data name="show.edit.hue.title" xml:space="preserve">
+    <value>Barva</value>
+  </data>
+  <data name="show.edit.hue.supporter._" xml:space="preserve">
+    <value>Barve po meri so na voljo samo za {0}.</value>
+  </data>
+  <data name="show.edit.hue.supporter.link" xml:space="preserve">
+    <value>osu!kolegi</value>
+  </data>
   <data name="show.extra.none" xml:space="preserve">
     <value>brez</value>
   </data>
@@ -419,16 +527,16 @@
     <value>Beatmape s sodelovanjem gostov</value>
   </data>
   <data name="show.extra.beatmaps.loved.title" xml:space="preserve">
-    <value>Loved beatmape</value>
+    <value>Ljubljene mape</value>
   </data>
   <data name="show.extra.beatmaps.nominated.title" xml:space="preserve">
-    <value>Nominirane rankirane beatmape</value>
+    <value>Nominirane Uvrščene Mape</value>
   </data>
   <data name="show.extra.beatmaps.pending.title" xml:space="preserve">
     <value>Beatmape v teku</value>
   </data>
   <data name="show.extra.beatmaps.ranked.title" xml:space="preserve">
-    <value>Rankirane beatmape</value>
+    <value>Uvrščene Mape</value>
   </data>
   <data name="show.extra.discussions.title" xml:space="preserve">
     <value>Razprave</value>
@@ -470,10 +578,13 @@
     <value>Zadnja igranja (24h)</value>
   </data>
   <data name="show.extra.historical.replays_watched_counts.title" xml:space="preserve">
-    <value>Zgodovina gledanih replayev</value>
+    <value>Zgodovina ogledanih posnetkov</value>
   </data>
   <data name="show.extra.historical.replays_watched_counts.count_label" xml:space="preserve">
-    <value>Gledanih replayev</value>
+    <value>Število ogledanih posnetkov</value>
+  </data>
+  <data name="show.extra.historical.score_replay_stats.title" xml:space="preserve">
+    <value>Najbolj gledani posnetki</value>
   </data>
   <data name="show.extra.kudosu.recent_entries" xml:space="preserve">
     <value>Nedavna zgodovina Kudosu točk</value>
@@ -553,6 +664,9 @@
   <data name="show.extra.posts.show_more" xml:space="preserve">
     <value>prikaži več objav</value>
   </data>
+  <data name="show.extra.ranked-play.title" xml:space="preserve">
+    <value>Tekmovalne Igre</value>
+  </data>
   <data name="show.extra.recent_activity.title" xml:space="preserve">
     <value>Nedavno</value>
   </data>
@@ -560,10 +674,10 @@
     <value>Večigralske igre</value>
   </data>
   <data name="show.extra.top_ranks.download_replay" xml:space="preserve">
-    <value>Prenesi replay</value>
+    <value>Prenesi posnetek</value>
   </data>
   <data name="show.extra.top_ranks.not_ranked" xml:space="preserve">
-    <value>Samo rankirane beatmape se nagrajujejo s pp</value>
+    <value>Samo uvrščene mape te nagradijo s pp</value>
   </data>
   <data name="show.extra.top_ranks.pp_weight" xml:space="preserve">
     <value>preračunano {0}</value>
@@ -631,6 +745,9 @@
   <data name="show.extra.account_standing.recent_infringements.length" xml:space="preserve">
     <value>trajanje</value>
   </data>
+  <data name="show.extra.account_standing.recent_infringements.length_indefinite" xml:space="preserve">
+    <value>Nedoločeno</value>
+  </data>
   <data name="show.extra.account_standing.recent_infringements.description" xml:space="preserve">
     <value>opis</value>
   </data>
@@ -660,6 +777,33 @@
   </data>
   <data name="show.info.website" xml:space="preserve">
     <value>Spletna stran</value>
+  </data>
+  <data name="show.matchmaking.losses" xml:space="preserve">
+    <value>Izgube</value>
+  </data>
+  <data name="show.matchmaking.plays" xml:space="preserve">
+    <value>Skupna količina iger</value>
+  </data>
+  <data name="show.matchmaking.rank" xml:space="preserve">
+    <value>Položaj</value>
+  </data>
+  <data name="show.matchmaking.rating" xml:space="preserve">
+    <value>Ocena</value>
+  </data>
+  <data name="show.matchmaking.recent_history" xml:space="preserve">
+    <value>Nedavna zgodovina iger</value>
+  </data>
+  <data name="show.matchmaking.recent_history_provisional" xml:space="preserve">
+    <value>Ni dovolj podatkov za natančno prikazovanje podatkov. Igraj več!</value>
+  </data>
+  <data name="show.matchmaking.tier" xml:space="preserve">
+    <value>Stopnja</value>
+  </data>
+  <data name="show.matchmaking.title" xml:space="preserve">
+    <value>Tekmovalno igranje</value>
+  </data>
+  <data name="show.matchmaking.wins" xml:space="preserve">
+    <value>Zmage</value>
   </data>
   <data name="show.not_found.reason_1" xml:space="preserve">
     <value>Morda si je spremenil svoje uporabniško ime.</value>
@@ -715,8 +859,38 @@
   <data name="show.rank.highest" xml:space="preserve">
     <value>Najvišja uvrstitev: {0} dne {1}</value>
   </data>
+  <data name="show.rank.kudosu_outside_top_1000" xml:space="preserve">
+    <value>Položaj je prikazan le za najboljših 1000</value>
+  </data>
+  <data name="show.rank.kudosu_simple" xml:space="preserve">
+    <value>Položaj kudosu</value>
+  </data>
+  <data name="show.score_processing.title" xml:space="preserve">
+    <value>Nov sistem za ocenjevanje / izračun PP je {0}.</value>
+  </data>
+  <data name="show.score_processing.title_link" xml:space="preserve">
+    <value>v delu</value>
+  </data>
+  <data name="show.score_processing.message" xml:space="preserve">
+    <value>Najnoveši rezultati morda ne bodo takoj prikazani na uporabniških profilih.</value>
+  </data>
+  <data name="show.season_stats.division_top_percentage" xml:space="preserve">
+    <value>Najboljših {0}</value>
+  </data>
+  <data name="show.season_stats.label" xml:space="preserve">
+    <value>Pod žarometom</value>
+  </data>
+  <data name="show.season_stats.total_score" xml:space="preserve">
+    <value>Skupni rezultat</value>
+  </data>
+  <data name="show.solo.title" xml:space="preserve">
+    <value>Samostojno</value>
+  </data>
   <data name="show.stats.hit_accuracy" xml:space="preserve">
     <value>Natančnost</value>
+  </data>
+  <data name="show.stats.hits_per_play" xml:space="preserve">
+    <value>Zadetkov Na Igro</value>
   </data>
   <data name="show.stats.level" xml:space="preserve">
     <value>Raven: {0}</value>
@@ -737,10 +911,10 @@
     <value>Skupni čas igranja</value>
   </data>
   <data name="show.stats.ranked_score" xml:space="preserve">
-    <value>Število rangiranih točk</value>
+    <value>Število tekmovalnih točk</value>
   </data>
   <data name="show.stats.replays_watched_by_others" xml:space="preserve">
-    <value>Ogledi</value>
+    <value>Število posnetkov, ki so si jih ogledali drugi</value>
   </data>
   <data name="show.stats.score_ranks" xml:space="preserve">
     <value>Razvrstitev po točkah</value>
@@ -754,14 +928,20 @@
   <data name="show.stats.graveyard_beatmapset_count" xml:space="preserve">
     <value>Graveyarded beatmape</value>
   </data>
+  <data name="show.stats.guest_beatmapset_count" xml:space="preserve">
+    <value>Gost na mapah</value>
+  </data>
   <data name="show.stats.loved_beatmapset_count" xml:space="preserve">
-    <value>Loved beatmape</value>
+    <value>Ljubljene mape</value>
+  </data>
+  <data name="show.stats.nominated_beatmapset_count" xml:space="preserve">
+    <value>Nominirane Uvrščene Mape</value>
   </data>
   <data name="show.stats.pending_beatmapset_count" xml:space="preserve">
     <value>Beatmape v teku</value>
   </data>
   <data name="show.stats.ranked_beatmapset_count" xml:space="preserve">
-    <value>Rankirane beatmape</value>
+    <value>Uvrščene Mape</value>
   </data>
   <data name="silenced_banner.title" xml:space="preserve">
     <value>Trenutno si utišan.</value>
@@ -773,10 +953,22 @@
     <value>Vse</value>
   </data>
   <data name="status.online" xml:space="preserve">
-    <value>Online</value>
+    <value>Dosegljiv</value>
   </data>
   <data name="status.offline" xml:space="preserve">
     <value>Offline</value>
+  </data>
+  <data name="relationship.title" xml:space="preserve">
+    <value>Prijateljstvo</value>
+  </data>
+  <data name="relationship.all" xml:space="preserve">
+    <value>Vse</value>
+  </data>
+  <data name="relationship.mutual" xml:space="preserve">
+    <value>Obojestransko</value>
+  </data>
+  <data name="relationship.non_mutual" xml:space="preserve">
+    <value>Enostransko</value>
   </data>
   <data name="store.from_client" xml:space="preserve">
     <value>namesto tega se registriraj prek odjemalca igre!</value>

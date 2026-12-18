@@ -59,7 +59,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="box.sent" xml:space="preserve">
-    <value>验证邮件已发送至 {0} ，请输入邮件中的验证码。</value>
+    <value>一封包含验证码的邮件已经发送到 {0} ，请输入该验证码。</value>
   </data>
   <data name="box.title" xml:space="preserve">
     <value>账户验证</value>
@@ -74,7 +74,7 @@
     <value>如果未能找到邮件，请检查垃圾邮件文件夹。</value>
   </data>
   <data name="box.info.recover" xml:space="preserve">
-    <value>无法访问或忘记了所使用的邮箱？请通过 {0} 以重设绑定邮箱地址和密码。</value>
+    <value>如果你无法访问或忘记了所使用的邮箱，请点击 {0}。</value>
   </data>
   <data name="box.info.recover_link" xml:space="preserve">
     <value>点击此处</value>
@@ -104,16 +104,16 @@
     <value>您可以使用电子邮件验证</value>
   </data>
   <data name="errors.expired" xml:space="preserve">
-    <value>该验证码已经过期，已重新发送新的验证邮件至绑定邮箱。</value>
+    <value>该验证码已经过期，新验证码已经重新发送。</value>
   </data>
   <data name="errors.incorrect_key" xml:space="preserve">
     <value>验证码错误。</value>
   </data>
   <data name="errors.retries_exceeded" xml:space="preserve">
-    <value>验证码错误且重试次数已达上限，已重新发送新的验证邮件至绑定邮箱。</value>
+    <value>验证码错误次数超过限定次数，新验证码已经重新发送。</value>
   </data>
   <data name="errors.reissued" xml:space="preserve">
-    <value>已重新发送新的验证邮件至绑定邮箱。</value>
+    <value>新验证码已经重新发送。</value>
   </data>
   <data name="errors.totp_used_key" xml:space="preserve">
     <value>验证码已被使用。请等待并使用新的验证码。</value>
@@ -122,6 +122,6 @@
     <value>身份验证器密钥已移除，将切换到电子邮件验证。已发送验证邮件。</value>
   </data>
   <data name="errors.unknown" xml:space="preserve">
-    <value>发生了未知的错误，已重新发送新的验证邮件至绑定邮箱。</value>
+    <value>发生了未知的错误，新验证码已经重新发送。</value>
   </data>
 </root>

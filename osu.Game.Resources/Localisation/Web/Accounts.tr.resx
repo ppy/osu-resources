@@ -71,10 +71,10 @@
     <value>sıfırla</value>
   </data>
   <data name="edit.avatar.rules" xml:space="preserve">
-    <value>Lütfen avatarınızın {0} uyduğundan emin olun.&lt;br/&gt;Bu, avatarın &lt;strong&gt;her yaş grubuna uygun olması&lt;/strong&gt; gerektiği anlamına gelir. Yani çıplaklık, küfür veya müstehcen içerik bulunmamalıdır.</value>
+    <value>Lütfen profil resminizin {0} uyduğundan emin olun.&lt;br/&gt;Bu, profil resminizin &lt;strong&gt;her yaş grubuna uygun olması&lt;/strong&gt; gerektiği anlamına gelir. Yani çıplaklık, küfür veya müstehcen içerik bulundurmamalıdır.</value>
   </data>
   <data name="edit.avatar.rules_link" xml:space="preserve">
-    <value>topluluk kurallarına</value>
+    <value>Görsel içerik kurallarına</value>
   </data>
   <data name="edit.email.new" xml:space="preserve">
     <value>yeni e-posta</value>
@@ -143,7 +143,7 @@
     <value>güncelle</value>
   </data>
   <data name="github_user.info" xml:space="preserve">
-    <value>Eğer osu!'nun açık kaynaklı repository'lerinde katkılıysanız, GitHub hesabınızı bağlamanız sizin değişim günlüğü girişleriniz, osu! profilinizle ilişkilendirilecektir. osu! repository'lerinde katkı geçmişi olmayan GitHub hesapları bağlanamaz.</value>
+    <value>Eğer osu!'nun açık kaynaklı repositorylerine katkıda bulunuyorsanız, GitHub hesabınızı bağlamak changelog girişlerinizi osu! profilinizle ilişkilendirecektir. osu!'ya hiç katkıda bulunmamış GitHub hesapları bağlanamaz.</value>
   </data>
   <data name="github_user.link" xml:space="preserve">
     <value>GitHub Hesabını Bağla</value>
@@ -152,13 +152,13 @@
     <value>GitHub</value>
   </data>
   <data name="github_user.unlink" xml:space="preserve">
-    <value>GitHub Hesabının bağlantısını Kaldır</value>
+    <value>GitHub Hesabının Bağlantısını Kaldır</value>
   </data>
   <data name="github_user.error.already_linked" xml:space="preserve">
     <value>Bu GitHub hesabı zaten başka bir kullanıcıya bağlı.</value>
   </data>
   <data name="github_user.error.no_contribution" xml:space="preserve">
-    <value>osu! repository'lerinde katkı geçmişi olmayan GitHub hesabı bağlanamaz.</value>
+    <value>osu! repositorylerine hiç katkıda bulunmamış GitHub hesabı bağlanamaz.</value>
   </data>
   <data name="github_user.error.unverified_email" xml:space="preserve">
     <value>Lütfen GitHub'daki ana e-postanızı doğrulayın, sonra hesabınızı tekrar bağlamayı deneyin.</value>
@@ -167,7 +167,7 @@
     <value>katılımcısı olduğun beatmap tartışmasında yeni bir yanıt olduğunda bildirimler al</value>
   </data>
   <data name="notifications.beatmapset_discussion_qualified_problem" xml:space="preserve">
-    <value>Doğrulanmış beatmapler'in belirtilen modlardaki yeni sorunlarının bildirimlerini al</value>
+    <value>belirtilen modlardaki nitelikli maplerin yeni sorunlarında bildirim al </value>
   </data>
   <data name="notifications.beatmapset_disqualify" xml:space="preserve">
     <value>belirtilen modların beatmapleri diskalifiye edildiğinde bildirim al</value>
@@ -277,6 +277,9 @@
   <data name="options.beatmapset_download.direct" xml:space="preserve">
     <value>osu!direct'de aç</value>
   </data>
+  <data name="options.beatmapset_download.lazer" xml:space="preserve">
+    <value>osu!'da aç!</value>
+  </data>
   <data name="options.beatmapset_download.no_video" xml:space="preserve">
     <value>video olmadan</value>
   </data>
@@ -300,6 +303,9 @@
   </data>
   <data name="privacy.friends_only" xml:space="preserve">
     <value>arkadaş listende olmayan kişilerden gelen mesajları engelle</value>
+  </data>
+  <data name="privacy.friends_only_info" xml:space="preserve">
+    <value>bu blok, osu!lazer çok oyunculu davetleri ve dereceli karşılaşma istekleri için de geçerlidir</value>
   </data>
   <data name="privacy.hide_online" xml:space="preserve">
     <value>çevrimiçi durumunu gizle</value>

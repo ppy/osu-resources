@@ -100,6 +100,9 @@
   <data name="action_type.news_post" xml:space="preserve">
     <value>novice</value>
   </data>
+  <data name="action_type.team" xml:space="preserve">
+    <value>ekipa</value>
+  </data>
   <data name="action_type.user" xml:space="preserve">
     <value>profil</value>
   </data>
@@ -120,6 +123,9 @@
   </data>
   <data name="filters.news_post" xml:space="preserve">
     <value>novice</value>
+  </data>
+  <data name="filters.team" xml:space="preserve">
+    <value>ekipa</value>
   </data>
   <data name="filters.user" xml:space="preserve">
     <value>profil</value>
@@ -169,6 +175,15 @@
   <data name="item.beatmapset.beatmapset_discussion.beatmapset_discussion_unlock_compact" xml:space="preserve">
     <value>Razprava je bila odklenjena</value>
   </data>
+  <data name="item.beatmapset.beatmapset_discussion.review_count.praises" xml:space="preserve">
+    <value>{0} pohvala|{0} pohvali|{0} pohvale|{0} pohval</value>
+  </data>
+  <data name="item.beatmapset.beatmapset_discussion.review_count.problems" xml:space="preserve">
+    <value>{0} problem|{0} problema|{0} problemi|{0} problemov</value>
+  </data>
+  <data name="item.beatmapset.beatmapset_discussion.review_count.suggestions" xml:space="preserve">
+    <value>{0} predlog|{0} predloga|{0} predlogi|{0} predlogov</value>
+  </data>
   <data name="item.beatmapset.beatmapset_problem._" xml:space="preserve">
     <value>Težava na kvalificirani beatmapi</value>
   </data>
@@ -194,10 +209,10 @@
     <value>Beatmapa je bila diskvalificirana</value>
   </data>
   <data name="item.beatmapset.beatmapset_state.beatmapset_love" xml:space="preserve">
-    <value>"{0}" je napredoval v loved</value>
+    <value>"{0}" je napredoval v ljubljene</value>
   </data>
   <data name="item.beatmapset.beatmapset_state.beatmapset_love_compact" xml:space="preserve">
-    <value>Beatmapa je napredovala v loved</value>
+    <value>Mapa je napredovala v ljubljene</value>
   </data>
   <data name="item.beatmapset.beatmapset_state.beatmapset_nominate" xml:space="preserve">
     <value>"{0}" je bil nominiran</value>
@@ -212,16 +227,16 @@
     <value>Beatmapa se je uvrstila v čakajoči seznam za rankiranje</value>
   </data>
   <data name="item.beatmapset.beatmapset_state.beatmapset_rank" xml:space="preserve">
-    <value>"{0}" je bil rankiran</value>
+    <value>"{0}" je bil uvrščen</value>
   </data>
   <data name="item.beatmapset.beatmapset_state.beatmapset_rank_compact" xml:space="preserve">
-    <value>Beatmapa je bila rankirana</value>
+    <value>Mapa je bila uvrščena</value>
   </data>
   <data name="item.beatmapset.beatmapset_state.beatmapset_remove_from_loved" xml:space="preserve">
-    <value>"{0}" je bil odstranjen iz Loved</value>
+    <value>"{0}" je bil odstranjen iz Ljubljenih</value>
   </data>
   <data name="item.beatmapset.beatmapset_state.beatmapset_remove_from_loved_compact" xml:space="preserve">
-    <value>Beatmapa je bila odstranjena iz Loved</value>
+    <value>Mapa je bila odstranjena iz Ljubljenih</value>
   </data>
   <data name="item.beatmapset.beatmapset_state.beatmapset_reset_nominations" xml:space="preserve">
     <value>Nominacija za "{0}" se je ponastavila</value>
@@ -271,6 +286,30 @@
   <data name="item.channel.channel.pm.channel_message_group" xml:space="preserve">
     <value>od {0}</value>
   </data>
+  <data name="item.channel.channel_mention._" xml:space="preserve">
+    <value>Omemba v klepetu</value>
+  </data>
+  <data name="item.channel.channel_mention.public.channel_mention" xml:space="preserve">
+    <value>{0} vas je omenil v {1} "{2}"</value>
+  </data>
+  <data name="item.channel.channel_mention.public.channel_mention_compact" xml:space="preserve">
+    <value>{0} "{1}"</value>
+  </data>
+  <data name="item.channel.channel_mention.public.channel_mention_group" xml:space="preserve">
+    <value>omenjen v {0}</value>
+  </data>
+  <data name="item.channel.channel_team._" xml:space="preserve">
+    <value>Novo sporočilo v ekipi</value>
+  </data>
+  <data name="item.channel.channel_team.team.channel_team" xml:space="preserve">
+    <value>{0} pravi "{1}"</value>
+  </data>
+  <data name="item.channel.channel_team.team.channel_team_compact" xml:space="preserve">
+    <value>{0} pravi "{1}"</value>
+  </data>
+  <data name="item.channel.channel_team.team.channel_team_group" xml:space="preserve">
+    <value>{0} pravi "{1}"</value>
+  </data>
   <data name="item.build._" xml:space="preserve">
     <value>Dnevnik sprememb</value>
   </data>
@@ -307,6 +346,15 @@
   <data name="item.news_post.comment.comment_reply_compact" xml:space="preserve">
     <value>{0} je odgovoril z "{1}"</value>
   </data>
+  <data name="item.news_post.news_post._" xml:space="preserve">
+    <value>Novice ({0})</value>
+  </data>
+  <data name="item.news_post.news_post.news_post_new" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="item.news_post.news_post.news_post_new_compact" xml:space="preserve">
+    <value>{0}</value>
+  </data>
   <data name="item.forum_topic._" xml:space="preserve">
     <value>Tema foruma</value>
   </data>
@@ -318,6 +366,30 @@
   </data>
   <data name="item.forum_topic.forum_topic_reply.forum_topic_reply_compact" xml:space="preserve">
     <value>{0} je odgovoril</value>
+  </data>
+  <data name="item.team.team_application._" xml:space="preserve">
+    <value>Prošnja za pridružitev ekipi</value>
+  </data>
+  <data name="item.team.team_application.team_application_accept" xml:space="preserve">
+    <value>Zdaj ste član ekipe {0}</value>
+  </data>
+  <data name="item.team.team_application.team_application_accept_compact" xml:space="preserve">
+    <value>Zdaj ste član ekipe {0}</value>
+  </data>
+  <data name="item.team.team_application.team_application_group" xml:space="preserve">
+    <value>Obvestila o prošnjah za pridružitev ekipi</value>
+  </data>
+  <data name="item.team.team_application.team_application_reject" xml:space="preserve">
+    <value>Vaša prošnja za pridružitev ekipi {0} je bila zavrnjena</value>
+  </data>
+  <data name="item.team.team_application.team_application_reject_compact" xml:space="preserve">
+    <value>Vaša prošnja za pridružitev ekipi {0} je bila zavrnjena</value>
+  </data>
+  <data name="item.team.team_application.team_application_store" xml:space="preserve">
+    <value>{0} se želi pridružiti vaši ekipi</value>
+  </data>
+  <data name="item.team.team_application.team_application_store_compact" xml:space="preserve">
+    <value>{0} se želi pridružiti vaši ekipi</value>
   </data>
   <data name="item.user.user_beatmapset_new._" xml:space="preserve">
     <value>Nova beatmapa</value>
@@ -352,6 +424,9 @@
   <data name="item.user_achievement.user_achievement_unlock.user_achievement_unlock_group" xml:space="preserve">
     <value>Odklenjene medalje!</value>
   </data>
+  <data name="mail.news" xml:space="preserve">
+    <value>Novice</value>
+  </data>
   <data name="mail.beatmapset.beatmap_owner_change.beatmap_owner_change" xml:space="preserve">
     <value>Sedaj si gost beatmape z naslovom "{0}"</value>
   </data>
@@ -371,7 +446,7 @@
     <value>"{0}" je bil diskvalificiran</value>
   </data>
   <data name="mail.beatmapset.beatmapset_state.beatmapset_love" xml:space="preserve">
-    <value>"{0}" je napredoval v loved</value>
+    <value>"{0}" je napredoval v ljubljene</value>
   </data>
   <data name="mail.beatmapset.beatmapset_state.beatmapset_nominate" xml:space="preserve">
     <value>"{0}" je bil nominiran</value>
@@ -380,16 +455,28 @@
     <value>"{0}" je pridobil dovolj nominacij in se je uvrstil na čakajoči seznam za rankiranje</value>
   </data>
   <data name="mail.beatmapset.beatmapset_state.beatmapset_rank" xml:space="preserve">
-    <value>"{0}" je bil rankiran</value>
+    <value>"{0}" je bil uvrščen</value>
   </data>
   <data name="mail.beatmapset.beatmapset_state.beatmapset_remove_from_loved" xml:space="preserve">
-    <value>"{0}" je bil odstranjen iz Loved</value>
+    <value>"{0}" je bil odstranjen iz Ljubljenih</value>
   </data>
   <data name="mail.beatmapset.beatmapset_state.beatmapset_reset_nominations" xml:space="preserve">
     <value>Nominacija za "{0}" se je ponastavila</value>
   </data>
   <data name="mail.beatmapset.comment.comment_new" xml:space="preserve">
     <value>Beatmapa "{0}" ima nove komentarje</value>
+  </data>
+  <data name="mail.channel.announcement.channel_announcement" xml:space="preserve">
+    <value>Novo obvestilo v "{0}"</value>
+  </data>
+  <data name="mail.channel.channel.channel_message" xml:space="preserve">
+    <value>Prejeli ste novo sporočilo od {0}</value>
+  </data>
+  <data name="mail.channel.channel_mention.channel_mention" xml:space="preserve">
+    <value>{0} vas je omenil v {1} "{2}"</value>
+  </data>
+  <data name="mail.channel.channel_team.channel_team" xml:space="preserve">
+    <value>V ekipi "{0}" je novo sporočilo</value>
   </data>
   <data name="mail.build.comment.comment_new" xml:space="preserve">
     <value>Dnevnik sprememb "{0}" ima nove komentarje</value>
@@ -399,6 +486,15 @@
   </data>
   <data name="mail.forum_topic.forum_topic_reply.forum_topic_reply" xml:space="preserve">
     <value>Imaš nove odgovore na "{0}"</value>
+  </data>
+  <data name="mail.team.team_application.team_application_accept" xml:space="preserve">
+    <value>Zdaj ste član ekipe {0}</value>
+  </data>
+  <data name="mail.team.team_application.team_application_reject" xml:space="preserve">
+    <value>Vaša prošnja za pridružitev ekipi {0} je bila zavrnjena</value>
+  </data>
+  <data name="mail.team.team_application.team_application_store" xml:space="preserve">
+    <value>{0} se želi pridružiti vaši ekipi</value>
   </data>
   <data name="mail.user.user_beatmapset_new.user_beatmapset_new" xml:space="preserve">
     <value>{0} je ustvaril nove beatmape</value>

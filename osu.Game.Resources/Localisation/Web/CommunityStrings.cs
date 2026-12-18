@@ -205,14 +205,14 @@ namespace osu.Game.Resources.Localisation.Web
         public static LocalisableString SupportPerksBeatmapFiltersDescription => new TranslatableString(getKey(@"support.perks.beatmap_filters.description"), @"Filter beatmap searches by played and unplayed maps, or by rank achieved.");
 
         /// <summary>
-        /// "Yellow Fellow"
+        /// "Colour Galore"
         /// </summary>
-        public static LocalisableString SupportPerksYellowFellowTitle => new TranslatableString(getKey(@"support.perks.yellow_fellow.title"), @"Yellow Fellow");
+        public static LocalisableString SupportPerksColourGaloreTitle => new TranslatableString(getKey(@"support.perks.colour_galore.title"), @"Colour Galore");
 
         /// <summary>
-        /// "Be recognised in-game with your new bright yellow chat username colour."
+        /// "Be recognised in-game with your new bright chat username colour."
         /// </summary>
-        public static LocalisableString SupportPerksYellowFellowDescription => new TranslatableString(getKey(@"support.perks.yellow_fellow.description"), @"Be recognised in-game with your new bright yellow chat username colour.");
+        public static LocalisableString SupportPerksColourGaloreDescription => new TranslatableString(getKey(@"support.perks.colour_galore.description"), @"Be recognised in-game with your new bright chat username colour.");
 
         /// <summary>
         /// "Speedy Downloads"

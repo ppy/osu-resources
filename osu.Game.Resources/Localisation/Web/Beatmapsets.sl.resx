@@ -68,7 +68,7 @@
     <value>Preveri tukaj za več informacij.</value>
   </data>
   <data name="availability.rule_violation" xml:space="preserve">
-    <value>Nekatera sredstva v tej beatmapi so bila odstranjena po presoditvi, ker niso primerna za uporabo v osu!.</value>
+    <value>Nekatera sredstva v tej mapa so bila odstranjena po presoji, ker niso primerna za uporabo v osu!.</value>
   </data>
   <data name="cover.deleted" xml:space="preserve">
     <value>Odstranjena beatmapa</value>
@@ -76,14 +76,23 @@
   <data name="download.limit_exceeded" xml:space="preserve">
     <value>Upočasni se, igraj več.</value>
   </data>
+  <data name="download.no_mirrors" xml:space="preserve">
+    <value>Nobenih strežnikov za nalaganje ni na voljo.</value>
+  </data>
   <data name="featured_artist_badge.label" xml:space="preserve">
-    <value>Predstavljeni ustvarjalec</value>
+    <value>Izpostavljeni izvajalci</value>
   </data>
   <data name="index.title" xml:space="preserve">
     <value>Seznam beatmap</value>
   </data>
   <data name="index.guest_title" xml:space="preserve">
     <value>Beatmape</value>
+  </data>
+  <data name="ogp.favourites" xml:space="preserve">
+    <value>{0} priljubljenost|{0} prilubljenosti</value>
+  </data>
+  <data name="ogp.playcount" xml:space="preserve">
+    <value>{0} igranje|{0} igranj</value>
   </data>
   <data name="panel.empty" xml:space="preserve">
     <value>ni beatmap</value>
@@ -100,17 +109,38 @@
   <data name="panel.download.direct" xml:space="preserve">
     <value>odpri v osu!direct</value>
   </data>
+  <data name="panel.download.lazer" xml:space="preserve">
+    <value>odpri v osu!</value>
+  </data>
+  <data name="nominate.bng_limited_too_many_rulesets" xml:space="preserve">
+    <value>Poskusni nominatorji ne morejo nominirati več pravilnikov.</value>
+  </data>
+  <data name="nominate.full_nomination_required" xml:space="preserve">
+    <value>Moraš biti polni nominator, da lahko opraviš končno nominacijo pravilnika.</value>
+  </data>
   <data name="nominate.hybrid_requires_modes" xml:space="preserve">
     <value>Hibridna beatmapa zahteva izbiro vsaj enega igralnega načina za nominacijo.</value>
   </data>
   <data name="nominate.incorrect_mode" xml:space="preserve">
     <value>Nimaš dovoljenja za nominacijo igralnega načina: {0}</value>
   </data>
+  <data name="nominate.invalid_limited_nomination" xml:space="preserve">
+    <value>Ta mapa ima neveljavne nominacije in ne more biti kvalificirana v tem stanju.</value>
+  </data>
+  <data name="nominate.invalid_ruleset" xml:space="preserve">
+    <value>Ta nominacija ima neveljavne pravilnike.</value>
+  </data>
   <data name="nominate.too_many" xml:space="preserve">
     <value>Pogoj za nominacijo je že izpolnjen.</value>
   </data>
+  <data name="nominate.too_many_non_main_ruleset" xml:space="preserve">
+    <value>Potreba po nominaciji za ne glavne pravilnike je že izpolnjena.</value>
+  </data>
   <data name="nominate.dialog.confirmation" xml:space="preserve">
     <value>Ali si prepričan za nominacijo te beatmape?</value>
+  </data>
+  <data name="nominate.dialog.different_nominator_warning" xml:space="preserve">
+    <value>Kvalificiranje te mape z drugimi nominatorji bo ponastavilo njeno kvalifikacijsko mesto v vrsti.</value>
   </data>
   <data name="nominate.dialog.header" xml:space="preserve">
     <value>Nominiraj beatmapo</value>
@@ -118,14 +148,26 @@
   <data name="nominate.dialog.hybrid_warning" xml:space="preserve">
     <value>opomba: nominiraš lahko le enkrat, zato poskrbi, da nominiraš za vse nameravane igralne načine</value>
   </data>
+  <data name="nominate.dialog.current_main_ruleset" xml:space="preserve">
+    <value>Glaven pravilnik je trenutno: {0}</value>
+  </data>
   <data name="nominate.dialog.which_modes" xml:space="preserve">
     <value>Nominacija katerih igralnih načinov?</value>
   </data>
   <data name="nsfw_badge.label" xml:space="preserve">
     <value>Eksplicitno</value>
   </data>
+  <data name="rate.invalid" xml:space="preserve">
+    <value>Nepravilna ocena.</value>
+  </data>
   <data name="show.discussion" xml:space="preserve">
     <value>Razprava</value>
+  </data>
+  <data name="show.admin.full_size_cover" xml:space="preserve">
+    <value>Poglej naslovnico v polni velikosti</value>
+  </data>
+  <data name="show.admin.page" xml:space="preserve">
+    <value>Poglej skrbniško stran</value>
   </data>
   <data name="show.deleted_banner.title" xml:space="preserve">
     <value>Ta beatmapa je bila izbrisana.</value>
@@ -149,7 +191,7 @@
     <value>mappal {0}</value>
   </data>
   <data name="show.details.mapped_by_guest" xml:space="preserve">
-    <value>gostiteljeva težavnost od {0}</value>
+    <value>težavnost od gosta: {0}</value>
   </data>
   <data name="show.details.unfavourite" xml:space="preserve">
     <value>Odstrani beatmapo iz priljubljenih</value>
@@ -159,6 +201,9 @@
   </data>
   <data name="show.details.download._" xml:space="preserve">
     <value>Prenesi</value>
+  </data>
+  <data name="show.details.download.lazer" xml:space="preserve">
+    <value>Odpri v osu!</value>
   </data>
   <data name="show.details.download.no-video" xml:space="preserve">
     <value>brez videoposnetka</value>
@@ -176,13 +221,13 @@
     <value>sprejeto {0}</value>
   </data>
   <data name="show.details_date.loved" xml:space="preserve">
-    <value>loved {0}</value>
+    <value>ljubljena {0}</value>
   </data>
   <data name="show.details_date.qualified" xml:space="preserve">
     <value>kvalificirano {0}</value>
   </data>
   <data name="show.details_date.ranked" xml:space="preserve">
-    <value>rankirano {0}</value>
+    <value>uvrščeno {0}</value>
   </data>
   <data name="show.details_date.submitted" xml:space="preserve">
     <value>objavljeno {0}</value>
@@ -194,7 +239,7 @@
     <value>Dosegel si največje število priljubljenih beatmap! Prosimo odstrani nekaj beatmap preden poskusiš znova.</value>
   </data>
   <data name="show.hype.action" xml:space="preserve">
-    <value>Če si užival v igranju te beatmape, hypaj to beatmapo in pomagaj doseči &lt;strong&gt;Rankirano&lt;/strong&gt; stanje.</value>
+    <value>Če si užival v igranju te mape, podpri to mapo in pomagaj doseči &lt;strong&gt;Uvrščeno&lt;/strong&gt; stanje.</value>
   </data>
   <data name="show.hype.current._" xml:space="preserve">
     <value>Ta beatmapa je trenutno v stanju {0}.</value>
@@ -229,6 +274,9 @@
   <data name="show.info.language" xml:space="preserve">
     <value>Jezik</value>
   </data>
+  <data name="show.info.mapper_tags" xml:space="preserve">
+    <value>Oznake mapperja</value>
+  </data>
   <data name="show.info.no_scores" xml:space="preserve">
     <value>Podatki v preračunavanju...</value>
   </data>
@@ -239,7 +287,10 @@
     <value>Eksplicitna vsebina</value>
   </data>
   <data name="show.info.offset" xml:space="preserve">
-    <value>Online odmik</value>
+    <value>Spletni odmik</value>
+  </data>
+  <data name="show.info.pack_tags" xml:space="preserve">
+    <value>Paketi beatmapov</value>
   </data>
   <data name="show.info.points-of-failure" xml:space="preserve">
     <value>Točke neuspehov</value>
@@ -248,13 +299,31 @@
     <value>Vir</value>
   </data>
   <data name="show.info.storyboard" xml:space="preserve">
-    <value>Ta beatmapa vsebuje storyboard</value>
+    <value>Ta mapa vsebuje storyboard</value>
   </data>
   <data name="show.info.success-rate" xml:space="preserve">
     <value>Stopnja uspešnosti</value>
   </data>
+  <data name="show.info.success_rate_plays" xml:space="preserve">
+    <value>{0} od {1} igranja|{0} od {1} igranja</value>
+  </data>
+  <data name="show.info.user_tags" xml:space="preserve">
+    <value>Uporabniške oznake</value>
+  </data>
   <data name="show.info.video" xml:space="preserve">
     <value>Ta beatmapa vsebuje videoposnetek</value>
+  </data>
+  <data name="show.lazer_only.title" xml:space="preserve">
+    <value>Samo v Lazer</value>
+  </data>
+  <data name="show.lazer_only.description" xml:space="preserve">
+    <value>Zaradi določenih mehanik je ta mapa na voljo samo v osu!lazer.</value>
+  </data>
+  <data name="show.lazer_only.scoreboard_switch_mode._" xml:space="preserve">
+    <value>{0} za vpogled v rezultate na tej mapi.</value>
+  </data>
+  <data name="show.lazer_only.scoreboard_switch_mode.enable_link" xml:space="preserve">
+    <value>Vklopi Lazer</value>
   </data>
   <data name="show.nsfw_warning.details" xml:space="preserve">
     <value>Ta beatmapa vsebuje eksplicitno, žaljivo ali neželeno vsebino. Ali si vseeno želiš ogledati beatmapo?</value>
@@ -292,6 +361,9 @@
   <data name="show.scoreboard.supporter-only" xml:space="preserve">
     <value>Za dostop do državnih, prijateljskih in mod specifičnih lestvic potrebuješ osu!supporter značko!</value>
   </data>
+  <data name="show.scoreboard.team" xml:space="preserve">
+    <value>Skupinski položaj</value>
+  </data>
   <data name="show.scoreboard.title" xml:space="preserve">
     <value>Točkovnik</value>
   </data>
@@ -314,7 +386,7 @@
     <value>Igralec</value>
   </data>
   <data name="show.scoreboard.headers.rank" xml:space="preserve">
-    <value>Rank</value>
+    <value>Položaj</value>
   </data>
   <data name="show.scoreboard.headers.score" xml:space="preserve">
     <value>Točke</value>
@@ -337,8 +409,11 @@
   <data name="show.scoreboard.no_scores.loading" xml:space="preserve">
     <value>Nalaganje rezultatov...</value>
   </data>
+  <data name="show.scoreboard.no_scores.team" xml:space="preserve">
+    <value>Nihče iz tvoje ekipe še ni dosegel rezultata na tej mapi!</value>
+  </data>
   <data name="show.scoreboard.no_scores.unranked" xml:space="preserve">
-    <value>Neuvrščena beatmapa.</value>
+    <value>Neuvrščena mapa.</value>
   </data>
   <data name="show.scoreboard.score.first" xml:space="preserve">
     <value>V vodstvu</value>
@@ -359,7 +434,7 @@
     <value>Število tipk</value>
   </data>
   <data name="show.stats.drain" xml:space="preserve">
-    <value>HP izguba</value>
+    <value>Upadanje življenja</value>
   </data>
   <data name="show.stats.accuracy" xml:space="preserve">
     <value>Natančnost</value>
@@ -380,10 +455,10 @@
     <value>Število Krogov</value>
   </data>
   <data name="show.stats.count_sliders" xml:space="preserve">
-    <value>Število Sliderjev</value>
+    <value>Število Drsnikov</value>
   </data>
   <data name="show.stats.offset" xml:space="preserve">
-    <value>Online zamik: {0}</value>
+    <value>Spletni odmik: {0}</value>
   </data>
   <data name="show.stats.user-rating" xml:space="preserve">
     <value>Igralčeva Ocena</value>
@@ -397,6 +472,12 @@
   <data name="show.stats.playcount" xml:space="preserve">
     <value>Število igranj</value>
   </data>
+  <data name="show.stats.favourites" xml:space="preserve">
+    <value>Priljubljenost</value>
+  </data>
+  <data name="show.stats.no_favourites" xml:space="preserve">
+    <value>Ni še priljubljenosti</value>
+  </data>
   <data name="show.status.ranked" xml:space="preserve">
     <value>Uvrščeno</value>
   </data>
@@ -404,7 +485,7 @@
     <value>Odobreno</value>
   </data>
   <data name="show.status.loved" xml:space="preserve">
-    <value>Loved</value>
+    <value>Ljubljeno</value>
   </data>
   <data name="show.status.qualified" xml:space="preserve">
     <value>Kvalificirano</value>

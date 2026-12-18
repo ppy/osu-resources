@@ -100,6 +100,12 @@
   <data name="judge_results.creator" xml:space="preserve">
     <value>yapımcı</value>
   </data>
+  <data name="judge_results.hosts_only" xml:space="preserve">
+    <value>Şu anda sonuçları yalnızca müsabaka düzenleyicileri ve yöneticileri görebilir.</value>
+  </data>
+  <data name="judge_results.provisional" xml:space="preserve">
+    <value>Değerlendirme henüz tamamlanmadı, ve skorlar doğru olmayabilir!</value>
+  </data>
   <data name="judge_results.score" xml:space="preserve">
     <value>Skor</value>
   </data>
@@ -111,6 +117,9 @@
   </data>
   <data name="judge_results.total_score_std" xml:space="preserve">
     <value>toplam standardize puan</value>
+  </data>
+  <data name="voting.host_link" xml:space="preserve">
+    <value>Bu müsabakanın düzenleyicilerinden birisin. Ön sonuçları buradan görüntüleyebilirsin!</value>
   </data>
   <data name="voting.judge_link" xml:space="preserve">
     <value>Bu yarışmanın jürisi sensin. Yapımları değerlendir!</value>
@@ -143,7 +152,7 @@
     <value>{0} / {1} oy kullanıldı</value>
   </data>
   <data name="voting.requirement.playlist_beatmapsets.incomplete_play" xml:space="preserve">
-    <value>Oylama yapabilmek için belirli playlistlerdeki bütün haritaları oynamanız gerekmektedir</value>
+    <value>Oylama yapabilmek için belirli playlistlerdeki bütün beatmapleri oynamanız gerekmektedir</value>
   </data>
   <data name="entry._" xml:space="preserve">
     <value>girdi</value>

@@ -545,6 +545,11 @@ namespace osu.Game.Resources.Localisation.Web
         public static LocalisableString ShowPlaysWith(LocalisableString devices) => new TranslatableString(getKey(@"show.plays_with"), @"Plays with {0}", devices);
 
         /// <summary>
+        /// "I voted!"
+        /// </summary>
+        public static LocalisableString ShowVotingBanner => new TranslatableString(getKey(@"show.voting_banner"), @"I voted!");
+
+        /// <summary>
         /// "Unpin badge"
         /// </summary>
         public static LocalisableString ShowBadgePinTo0 => new TranslatableString(getKey(@"show.badge.pin.to_0"), @"Unpin badge");
@@ -553,6 +558,16 @@ namespace osu.Game.Resources.Localisation.Web
         /// "Pin badge"
         /// </summary>
         public static LocalisableString ShowBadgePinTo1 => new TranslatableString(getKey(@"show.badge.pin.to_1"), @"Pin badge");
+
+        /// <summary>
+        /// "Beatmap counts will show here\nonce you submit beatmaps!"
+        /// </summary>
+        public static LocalisableString ShowBeatmapsetsEmpty => new TranslatableString(getKey(@"show.beatmapsets.empty"), @"Beatmap counts will show here\nonce you submit beatmaps!");
+
+        /// <summary>
+        /// "Beatmaps"
+        /// </summary>
+        public static LocalisableString ShowBeatmapsetsTitle => new TranslatableString(getKey(@"show.beatmapsets.title"), @"Beatmaps");
 
         /// <summary>
         /// "Posted {0}"
@@ -645,9 +660,9 @@ namespace osu.Game.Resources.Localisation.Web
         public static LocalisableString ShowDetailSwitchToV2 => new TranslatableString(getKey(@"show.detail_switch.to_v2"), @"Show more details");
 
         /// <summary>
-        /// "Change Profile Cover"
+        /// "Change Profile Cover and Colour"
         /// </summary>
-        public static LocalisableString ShowEditCoverButton => new TranslatableString(getKey(@"show.edit.cover.button"), @"Change Profile Cover");
+        public static LocalisableString ShowEditCoverButton => new TranslatableString(getKey(@"show.edit.cover.button"), @"Change Profile Cover and Colour");
 
         /// <summary>
         /// "More cover options will be available in the future"
@@ -1245,6 +1260,11 @@ namespace osu.Game.Resources.Localisation.Web
         public static LocalisableString ShowMatchmakingRecentHistory => new TranslatableString(getKey(@"show.matchmaking.recent_history"), @"Latest Match History");
 
         /// <summary>
+        /// "No plays yet!"
+        /// </summary>
+        public static LocalisableString ShowMatchmakingRecentHistoryEmpty => new TranslatableString(getKey(@"show.matchmaking.recent_history_empty"), @"No plays yet!");
+
+        /// <summary>
         /// "Not enough data to display accurate stats. Play more games!"
         /// </summary>
         public static LocalisableString ShowMatchmakingRecentHistoryProvisional => new TranslatableString(getKey(@"show.matchmaking.recent_history_provisional"), @"Not enough data to display accurate stats. Play more games!");
@@ -1263,6 +1283,11 @@ namespace osu.Game.Resources.Localisation.Web
         /// "Wins"
         /// </summary>
         public static LocalisableString ShowMatchmakingWins => new TranslatableString(getKey(@"show.matchmaking.wins"), @"Wins");
+
+        /// <summary>
+        /// "Modding"
+        /// </summary>
+        public static LocalisableString ShowModdingTitle => new TranslatableString(getKey(@"show.modding.title"), @"Modding");
 
         /// <summary>
         /// "They may have changed their username."
@@ -1465,6 +1490,16 @@ namespace osu.Game.Resources.Localisation.Web
         public static LocalisableString ShowStatsTotalScore => new TranslatableString(getKey(@"show.stats.total_score"), @"Total Score");
 
         /// <summary>
+        /// "Approved Beatmaps"
+        /// </summary>
+        public static LocalisableString ShowStatsApprovedBeatmapsetCount => new TranslatableString(getKey(@"show.stats.approved_beatmapset_count"), @"Approved Beatmaps");
+
+        /// <summary>
+        /// "Total Beatmaps Modded"
+        /// </summary>
+        public static LocalisableString ShowStatsBeatmapsModdedCount => new TranslatableString(getKey(@"show.stats.beatmaps_modded_count"), @"Total Beatmaps Modded");
+
+        /// <summary>
         /// "Graveyarded Beatmaps"
         /// </summary>
         public static LocalisableString ShowStatsGraveyardBeatmapsetCount => new TranslatableString(getKey(@"show.stats.graveyard_beatmapset_count"), @"Graveyarded Beatmaps");
@@ -1473,6 +1508,11 @@ namespace osu.Game.Resources.Localisation.Web
         /// "Guest Participation Beatmaps"
         /// </summary>
         public static LocalisableString ShowStatsGuestBeatmapsetCount => new TranslatableString(getKey(@"show.stats.guest_beatmapset_count"), @"Guest Participation Beatmaps");
+
+        /// <summary>
+        /// "Issues Resolved"
+        /// </summary>
+        public static LocalisableString ShowStatsIssuesResolvedCount => new TranslatableString(getKey(@"show.stats.issues_resolved_count"), @"Issues Resolved");
 
         /// <summary>
         /// "Loved Beatmaps"
@@ -1490,9 +1530,49 @@ namespace osu.Game.Resources.Localisation.Web
         public static LocalisableString ShowStatsPendingBeatmapsetCount => new TranslatableString(getKey(@"show.stats.pending_beatmapset_count"), @"Pending Beatmaps");
 
         /// <summary>
+        /// "Qualified Beatmaps"
+        /// </summary>
+        public static LocalisableString ShowStatsQualifiedBeatmapsetCount => new TranslatableString(getKey(@"show.stats.qualified_beatmapset_count"), @"Qualified Beatmaps");
+
+        /// <summary>
         /// "Ranked Beatmaps"
         /// </summary>
         public static LocalisableString ShowStatsRankedBeatmapsetCount => new TranslatableString(getKey(@"show.stats.ranked_beatmapset_count"), @"Ranked Beatmaps");
+
+        /// <summary>
+        /// "Work In Progress Beatmaps"
+        /// </summary>
+        public static LocalisableString ShowStatsWipBeatmapsetCount => new TranslatableString(getKey(@"show.stats.wip_beatmapset_count"), @"Work In Progress Beatmaps");
+
+        /// <summary>
+        /// "Less"
+        /// </summary>
+        public static LocalisableString ShowStatsActivityHeatmapLess => new TranslatableString(getKey(@"show.stats.activity_heatmap.less"), @"Less");
+
+        /// <summary>
+        /// "More"
+        /// </summary>
+        public static LocalisableString ShowStatsActivityHeatmapMore => new TranslatableString(getKey(@"show.stats.activity_heatmap.more"), @"More");
+
+        /// <summary>
+        /// "Nominations"
+        /// </summary>
+        public static LocalisableString ShowStatsActivityHeatmapNominations => new TranslatableString(getKey(@"show.stats.activity_heatmap.nominations"), @"Nominations");
+
+        /// <summary>
+        /// "Modding Activity"
+        /// </summary>
+        public static LocalisableString ShowStatsActivityHeatmapPosts => new TranslatableString(getKey(@"show.stats.activity_heatmap.posts"), @"Modding Activity");
+
+        /// <summary>
+        /// "Beatmap Ranks"
+        /// </summary>
+        public static LocalisableString ShowStatsActivityHeatmapRanks => new TranslatableString(getKey(@"show.stats.activity_heatmap.ranks"), @"Beatmap Ranks");
+
+        /// <summary>
+        /// "Activity Heatmap"
+        /// </summary>
+        public static LocalisableString ShowStatsActivityHeatmapTitle => new TranslatableString(getKey(@"show.stats.activity_heatmap.title"), @"Activity Heatmap");
 
         /// <summary>
         /// "You are currently silenced."

@@ -59,19 +59,19 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="edit.title_compact" xml:space="preserve">
-    <value>nastavitve</value>
+    <value>nastavitve računa</value>
   </data>
   <data name="edit.username" xml:space="preserve">
     <value>uporabniško ime</value>
   </data>
   <data name="edit.avatar.title" xml:space="preserve">
-    <value>Avatar</value>
+    <value>Profilna slika</value>
   </data>
   <data name="edit.avatar.reset" xml:space="preserve">
     <value>ponastavi</value>
   </data>
   <data name="edit.avatar.rules" xml:space="preserve">
-    <value>Prosimo, da naj se tvoj avatar drži {0}.&lt;br/&gt;To pomeni, da mora biti &lt;strong&gt;primerno za vse starosti&lt;/strong&gt;. t.j. Nič golote, kletvic ali druge neželene vsebine.</value>
+    <value>Prosimo, da naj se tvoja profilna slika drži {0}.&lt;br/&gt;To pomeni, da mora biti &lt;strong&gt;primerno za vse starosti&lt;/strong&gt;. t.j. Nič golote, kletvic ali druge neželene vsebine.</value>
   </data>
   <data name="edit.avatar.rules_link" xml:space="preserve">
     <value>pravila skupnosti</value>
@@ -84,6 +84,12 @@
   </data>
   <data name="edit.email.title" xml:space="preserve">
     <value>E-pošta</value>
+  </data>
+  <data name="edit.email.locked._" xml:space="preserve">
+    <value>Kontaktirajte {0} če želite posodobiti e-pošto.</value>
+  </data>
+  <data name="edit.email.locked.accounts" xml:space="preserve">
+    <value>ekipa za pomoč z profilom</value>
   </data>
   <data name="edit.legacy_api.api" xml:space="preserve">
     <value>api</value>
@@ -106,8 +112,17 @@
   <data name="edit.password.title" xml:space="preserve">
     <value>Geslo</value>
   </data>
+  <data name="edit.profile.country" xml:space="preserve">
+    <value>država</value>
+  </data>
   <data name="edit.profile.title" xml:space="preserve">
     <value>Profil</value>
+  </data>
+  <data name="edit.profile.country_change._" xml:space="preserve">
+    <value>Zdi se kot da se vaša država računa ne sklada z vašo državo prebivališča. {0}.</value>
+  </data>
+  <data name="edit.profile.country_change.update_link" xml:space="preserve">
+    <value>Posodobite v {0}</value>
   </data>
   <data name="edit.profile.user.user_from" xml:space="preserve">
     <value>trenutna lokacija</value>
@@ -127,6 +142,30 @@
   <data name="edit.signature.update" xml:space="preserve">
     <value>posodobi</value>
   </data>
+  <data name="github_user.info" xml:space="preserve">
+    <value>Če prispevate v osu! repozitorije lahko povežete svoj GitHub račun in vaši prispevki bodo vidni na vašem osu! profilu. Računa brez prispevkov ne morate povezati.</value>
+  </data>
+  <data name="github_user.link" xml:space="preserve">
+    <value>Poveži GitHub račun</value>
+  </data>
+  <data name="github_user.title" xml:space="preserve">
+    <value>GitHub</value>
+  </data>
+  <data name="github_user.unlink" xml:space="preserve">
+    <value>Prekini povezavo z GitHub računom</value>
+  </data>
+  <data name="github_user.error.already_linked" xml:space="preserve">
+    <value>Ta GitHub račun je že povezan z drugim uporabnikom.</value>
+  </data>
+  <data name="github_user.error.no_contribution" xml:space="preserve">
+    <value>Ni mogoče povezati GitHub računa brez prispevkov na osu! repozitorije.</value>
+  </data>
+  <data name="github_user.error.unverified_email" xml:space="preserve">
+    <value>Potrdi primarni e-poštni naslov na GitHubu, nato znova poskusi povezati račun.</value>
+  </data>
+  <data name="notifications.beatmapset_discussion_reply" xml:space="preserve">
+    <value>Prejemaj obvestila o odgovorih v razpravah o beatmapih, v katerih sodeluješ.</value>
+  </data>
   <data name="notifications.beatmapset_discussion_qualified_problem" xml:space="preserve">
     <value>prejmi obvestila o novih težavah na kvalificiranih beatmapah pri naslednjih modifikatorjih</value>
   </data>
@@ -135,6 +174,9 @@
   </data>
   <data name="notifications.comment_reply" xml:space="preserve">
     <value>prejmi obvestila, ko nekdo odgovori na tvoj komentar</value>
+  </data>
+  <data name="notifications.news_post" xml:space="preserve">
+    <value>prejemaj obvestila o novicah</value>
   </data>
   <data name="notifications.title" xml:space="preserve">
     <value>Obvestila</value>
@@ -151,8 +193,14 @@
   <data name="notifications.options.beatmapset:modding" xml:space="preserve">
     <value>modificiranje beatmape</value>
   </data>
+  <data name="notifications.options.channel_mention" xml:space="preserve">
+    <value>omemba v klepetu</value>
+  </data>
   <data name="notifications.options.channel_message" xml:space="preserve">
     <value>zasebna sporočila</value>
+  </data>
+  <data name="notifications.options.channel_team" xml:space="preserve">
+    <value>sporočila v ekipnem klepetu</value>
   </data>
   <data name="notifications.options.comment_new" xml:space="preserve">
     <value>novi komentarji</value>
@@ -166,8 +214,38 @@
   <data name="notifications.options.mapping" xml:space="preserve">
     <value>ustvarjalec beatmap</value>
   </data>
+  <data name="notifications.options.news_post" xml:space="preserve">
+    <value>novice</value>
+  </data>
   <data name="notifications.options.push" xml:space="preserve">
     <value>potisno</value>
+  </data>
+  <data name="notifications.tooltips.beatmap_owner_change" xml:space="preserve">
+    <value>ko si dodan kot gost na mapi za določeno težavnost</value>
+  </data>
+  <data name="notifications.tooltips.beatmapset:modding" xml:space="preserve">
+    <value>ko je problem ali novost v razprava o tvojem beatmapu, ali pa beatmapu ki ga gledaš  </value>
+  </data>
+  <data name="notifications.tooltips.channel_mention" xml:space="preserve">
+    <value>ko si omenjen v javnem kanalu</value>
+  </data>
+  <data name="notifications.tooltips.channel_message" xml:space="preserve">
+    <value>ko dobiš novo zasebno sporočilo</value>
+  </data>
+  <data name="notifications.tooltips.channel_team" xml:space="preserve">
+    <value>ko ima tvoj ekipni klepet novo sporočilo</value>
+  </data>
+  <data name="notifications.tooltips.comment_new" xml:space="preserve">
+    <value>ko je objavljen nov komentar na predmet ki mu slediš</value>
+  </data>
+  <data name="notifications.tooltips.forum_topic_reply" xml:space="preserve">
+    <value>ko teme na forumu, katerim slediš, dobijo nov odgovor</value>
+  </data>
+  <data name="notifications.tooltips.mapping" xml:space="preserve">
+    <value>ko mapper, ki mu slediš, objavi novo mapo</value>
+  </data>
+  <data name="notifications.tooltips.news_post" xml:space="preserve">
+    <value>ko so nove novice</value>
   </data>
   <data name="oauth.authorized_clients" xml:space="preserve">
     <value>pooblaščene stranke</value>
@@ -177,6 +255,9 @@
   </data>
   <data name="oauth.title" xml:space="preserve">
     <value>OAuth</value>
+  </data>
+  <data name="options.beatmapset_show_anime_cover" xml:space="preserve">
+    <value>prikaži anime naslovnice</value>
   </data>
   <data name="options.beatmapset_show_nsfw" xml:space="preserve">
     <value>skrij opozorila za eksplicitno vsebino v beatmapah</value>
@@ -196,8 +277,14 @@
   <data name="options.beatmapset_download.direct" xml:space="preserve">
     <value>odpri v osu!direct</value>
   </data>
+  <data name="options.beatmapset_download.lazer" xml:space="preserve">
+    <value>odpri v osu!</value>
+  </data>
   <data name="options.beatmapset_download.no_video" xml:space="preserve">
     <value>brez videoposnetka</value>
+  </data>
+  <data name="playstyles.default_ruleset" xml:space="preserve">
+    <value>privzet način igre</value>
   </data>
   <data name="playstyles.keyboard" xml:space="preserve">
     <value>tipkovnica</value>
@@ -217,8 +304,14 @@
   <data name="privacy.friends_only" xml:space="preserve">
     <value>blokiranje zasebnih sporočil ljudi, ki niso na vašem seznamu prijateljev</value>
   </data>
+  <data name="privacy.friends_only_info" xml:space="preserve">
+    <value>ta blokada velja tudi za povabila v večigralski način osu!lazer in zahteve za tekmovalni dvoboj</value>
+  </data>
   <data name="privacy.hide_online" xml:space="preserve">
     <value>skrij svojo prisotnost</value>
+  </data>
+  <data name="privacy.hide_online_info" xml:space="preserve">
+    <value>to je enakovredno izbiri "Zakrij povezavo" v osu!lazer</value>
   </data>
   <data name="privacy.title" xml:space="preserve">
     <value>Zasebnost</value>
@@ -246,6 +339,27 @@
   </data>
   <data name="update_password.update" xml:space="preserve">
     <value>posodobi</value>
+  </data>
+  <data name="user_totp.title" xml:space="preserve">
+    <value>Aplikacija za overitev</value>
+  </data>
+  <data name="user_totp.usage_note" xml:space="preserve">
+    <value>Uporabi aplikacijo za overtiev namesto e-pošte. E-pošta ostane na voljo.</value>
+  </data>
+  <data name="user_totp.button.remove" xml:space="preserve">
+    <value>Odstrani</value>
+  </data>
+  <data name="user_totp.button.setup" xml:space="preserve">
+    <value>Dodaj aplikacijo za overitev</value>
+  </data>
+  <data name="user_totp.status.label" xml:space="preserve">
+    <value>stanje</value>
+  </data>
+  <data name="user_totp.status.not_set" xml:space="preserve">
+    <value>Ni nastavljeno</value>
+  </data>
+  <data name="user_totp.status.set" xml:space="preserve">
+    <value>Nastavljeno</value>
   </data>
   <data name="verification_completed.text" xml:space="preserve">
     <value>Zdaj lahko zapreš ta zavihek/okno</value>

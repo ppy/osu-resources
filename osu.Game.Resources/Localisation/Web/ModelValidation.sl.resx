@@ -229,6 +229,30 @@
   <data name="oauth.client.attributes.redirect" xml:space="preserve">
     <value>Callback URL aplikacije</value>
   </data>
+  <data name="team.invalid_characters" xml:space="preserve">
+    <value>Ta {0} vsebuje neveljavne znake.</value>
+  </data>
+  <data name="team.used" xml:space="preserve">
+    <value>Ta izbira {0} je že uporabljana.</value>
+  </data>
+  <data name="team.word_not_allowed" xml:space="preserve">
+    <value>Ta izbira {0} ni dovoljena.</value>
+  </data>
+  <data name="team.attributes.default_ruleset_id" xml:space="preserve">
+    <value>Privzet pravilnik</value>
+  </data>
+  <data name="team.attributes.is_open" xml:space="preserve">
+    <value>Prijava na ekipo</value>
+  </data>
+  <data name="team.attributes.name" xml:space="preserve">
+    <value>Ime</value>
+  </data>
+  <data name="team.attributes.short_name" xml:space="preserve">
+    <value>Kratko ime</value>
+  </data>
+  <data name="team.attributes.url" xml:space="preserve">
+    <value>URL</value>
+  </data>
   <data name="user.contains_username" xml:space="preserve">
     <value>Geslo naj ne vsebuje uporabniškega imena.</value>
   </data>
@@ -323,10 +347,13 @@
     <value>To uporabniško ime je že tvoje!</value>
   </data>
   <data name="user_report.no_ranked_beatmapset" xml:space="preserve">
-    <value>Rankiranih beatmap ni možno prijaviti </value>
+    <value>Uvrščenih map ni možno prijaviti </value>
   </data>
   <data name="user_report.not_in_channel" xml:space="preserve">
     <value>Nisi v tem kanalu.</value>
+  </data>
+  <data name="user_report.in_team" xml:space="preserve">
+    <value>Si del ekipe</value>
   </data>
   <data name="user_report.reason_not_valid" xml:space="preserve">
     <value>{0} ni veljaven tip prijave.</value>

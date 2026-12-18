@@ -58,6 +58,9 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="show.non_preserved" xml:space="preserve">
+    <value>Ta rezultat je označen za izbris in bo kmalu izginil.</value>
+  </data>
   <data name="show.title" xml:space="preserve">
     <value>{0} na {1} [{2}]</value>
   </data>
@@ -67,8 +70,17 @@
   <data name="show.player.by" xml:space="preserve">
     <value>Igral</value>
   </data>
+  <data name="show.player.played_on" xml:space="preserve">
+    <value>Igrano na</value>
+  </data>
   <data name="show.player.submitted_on" xml:space="preserve">
     <value>Objavljeno</value>
+  </data>
+  <data name="show.player.watched" xml:space="preserve">
+    <value>Gledano</value>
+  </data>
+  <data name="show.player.watched_count" xml:space="preserve">
+    <value>{0} krat|{0} krat|{0} krat|{0} krat|</value>
   </data>
   <data name="show.player.rank.country" xml:space="preserve">
     <value>Državna uvrstitev</value>
@@ -79,7 +91,13 @@
   <data name="status.non_best" xml:space="preserve">
     <value>Samo osebni rekordi se nagrajujejo s pp</value>
   </data>
+  <data name="status.no_pp" xml:space="preserve">
+    <value>pp ni podeljen za ta rezultat</value>
+  </data>
   <data name="status.processing" xml:space="preserve">
     <value>Ta rezultat se še preračunava in bo prikazan kmalu </value>
+  </data>
+  <data name="status.no_rank" xml:space="preserve">
+    <value>Ta rezultat nima položaja, saj je neuvrščen ali označen za izbris</value>
   </data>
 </root>

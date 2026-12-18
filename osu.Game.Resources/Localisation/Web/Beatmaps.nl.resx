@@ -70,9 +70,6 @@
   <data name="discussions.allow_kudosu" xml:space="preserve">
     <value>kudosu toestaan</value>
   </data>
-  <data name="discussions.beatmap_information" xml:space="preserve">
-    <value>Beatmap Pagina</value>
-  </data>
   <data name="discussions.delete" xml:space="preserve">
     <value>verwijder</value>
   </data>
@@ -93,6 +90,9 @@
   </data>
   <data name="discussions.kudosu_denied" xml:space="preserve">
     <value>Verkrijgen van kudosu ontzegd.</value>
+  </data>
+  <data name="discussions.include_replies" xml:space="preserve">
+    <value>Zet antwoorden erbij</value>
   </data>
   <data name="discussions.message_placeholder_deleted_beatmap" xml:space="preserve">
     <value>Deze moeilijkheidsgraad is verwijderd en mag niet meer besproken worden.</value>
@@ -126,6 +126,9 @@
   </data>
   <data name="discussions.show_deleted" xml:space="preserve">
     <value>Toon verwijderde</value>
+  </data>
+  <data name="discussions.show_other_replies" xml:space="preserve">
+    <value>Laat andere antwoorden zien</value>
   </data>
   <data name="discussions.title" xml:space="preserve">
     <value>Discussies</value>
@@ -281,7 +284,10 @@
     <value>Posts op "All difficulties" kunnen niet worden getimestamped.</value>
   </data>
   <data name="discussions.review.embed.timestamp.diff" xml:space="preserve">
-    <value>Als {0} begint met een tijdstempel, dan wordt deze getoond onder de tijdlijn.</value>
+    <value>Als deze post begint met een tijdstempel, dan wordt deze getoond onder de tijdlijn.</value>
+  </data>
+  <data name="discussions.review.insert-block.mapper_note" xml:space="preserve">
+    <value>voeg notitie toe</value>
   </data>
   <data name="discussions.review.insert-block.paragraph" xml:space="preserve">
     <value>paragraaf invoegen</value>
@@ -296,7 +302,7 @@
     <value>suggestie toevoegen</value>
   </data>
   <data name="discussions.show.title" xml:space="preserve">
-    <value>Beatmapdiscussie</value>
+    <value>{0} gemapt door {1}</value>
   </data>
   <data name="discussions.sort.created_at" xml:space="preserve">
     <value>Gemaakt op</value>
@@ -446,7 +452,7 @@
     <value>Reden voor het verwijderen uit Loved:</value>
   </data>
   <data name="nominations.required_text" xml:space="preserve">
-    <value>Nimonaties: {0}/{1}</value>
+    <value>Nominaties: {0}/{1}</value>
   </data>
   <data name="nominations.reset_message_deleted" xml:space="preserve">
     <value>verwijderd</value>
@@ -626,7 +632,7 @@
     <value>Mijn Mappen</value>
   </data>
   <data name="status.pending" xml:space="preserve">
-    <value>Pending &amp; WIP</value>
+    <value>Pending</value>
   </data>
   <data name="status.wip" xml:space="preserve">
     <value>WIP</value>

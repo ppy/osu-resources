@@ -82,6 +82,9 @@
   <data name="beatmap_discussion.destroy.has_reply" xml:space="preserve">
     <value>Não é possível excluir uma discussão com respostas</value>
   </data>
+  <data name="beatmap_discussion.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Não é possível deletar uma discussão que causou uma desqualificação ou reinício de nominação.</value>
+  </data>
   <data name="beatmap_discussion.nominate.exhausted" xml:space="preserve">
     <value>Você atingiu o limite de nomeações diárias, tente novamente amanhã.</value>
   </data>
@@ -121,6 +124,9 @@
   <data name="beatmap_discussion_post.destroy.system_generated" xml:space="preserve">
     <value>Publicações geradas automaticamente não podem ser excluídas.</value>
   </data>
+  <data name="beatmap_discussion_post.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Não é possível deletar uma publicação que causou uma desqualificação ou reinício de nominação.</value>
+  </data>
   <data name="beatmap_discussion_post.edit.not_owner" xml:space="preserve">
     <value>Somente o autor pode editar a publicação.</value>
   </data>
@@ -129,6 +135,9 @@
   </data>
   <data name="beatmap_discussion_post.edit.system_generated" xml:space="preserve">
     <value>Publicações geradas automaticamente não podem ser editadas.</value>
+  </data>
+  <data name="beatmap_discussion_post.edit.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Não é possível editar uma publicação que causou uma desqualificação ou reinício de nominação.</value>
   </data>
   <data name="beatmapset.discussion_locked" xml:space="preserve">
     <value>Este beatmap está trancado para discussão.</value>

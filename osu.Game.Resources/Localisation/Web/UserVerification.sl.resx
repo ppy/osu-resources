@@ -88,6 +88,21 @@
   <data name="box.info.logout_link" xml:space="preserve">
     <value>se izpišeš</value>
   </data>
+  <data name="box_totp.heading" xml:space="preserve">
+    <value>Vnesite kodo iz aplikacije za overitev.</value>
+  </data>
+  <data name="box_totp.info.logout._" xml:space="preserve">
+    <value>Lahko tudi {0}.</value>
+  </data>
+  <data name="box_totp.info.logout.link" xml:space="preserve">
+    <value>odjavite se</value>
+  </data>
+  <data name="box_totp.info.mail_fallback._" xml:space="preserve">
+    <value>Če ne morate odstopati do aplikacije, {0}.</value>
+  </data>
+  <data name="box_totp.info.mail_fallback.link" xml:space="preserve">
+    <value>Potrdite lahko tudi preko e-pošte</value>
+  </data>
   <data name="errors.expired" xml:space="preserve">
     <value>Verifikacijska koda je potekla, poslano je bilo novo e-poštno sporočilo z verifikacijsko kodo.</value>
   </data>
@@ -99,6 +114,12 @@
   </data>
   <data name="errors.reissued" xml:space="preserve">
     <value>Verifikacijska koda je bila ponovno izdana, poslano je bilo novo e-poštno sporočilo z verifikacijsko kodo.</value>
+  </data>
+  <data name="errors.totp_used_key" xml:space="preserve">
+    <value>Koda za preverjanje je že bila uporabljena. Počakajte in uporabite novo.</value>
+  </data>
+  <data name="errors.totp_gone" xml:space="preserve">
+    <value>Žeton za overitev je bil odstranjen, potrditvena e-pošta je poslana.</value>
   </data>
   <data name="errors.unknown" xml:space="preserve">
     <value>Zgodila se je neznana napaka, poslano je bilo novo e-poštno sporočilo z verifikacijsko kodo.</value>
