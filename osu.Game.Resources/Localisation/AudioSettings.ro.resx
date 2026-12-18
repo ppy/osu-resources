@@ -85,6 +85,9 @@
   <data name="music_volume" xml:space="preserve">
     <value>Muzică</value>
   </data>
+  <data name="hitsound_volume" xml:space="preserve">
+    <value>Hitsound</value>
+  </data>
   <data name="offset_header" xml:space="preserve">
     <value>Ajustare Decalaj</value>
   </data>
@@ -95,10 +98,10 @@
     <value>Joacă niște beatmap-uri pentru a primi un decalaj sugerat!</value>
   </data>
   <data name="suggested_offset_correct" xml:space="preserve">
-    <value>Bazat pe ultimul/ultimele {0} play(uri), decalajul tău este setat corect!</value>
+    <value>Pe baza ultimei {0} redări, decalajul tău este setat corect!|Pe baza ultimelor {0} redări, decalajul tău este setat corect!</value>
   </data>
   <data name="suggested_offset_value_received" xml:space="preserve">
-    <value>Pe baza ultimei (ultimelor) {0} încercări, decalajul sugerat este de {1} ms.</value>
+    <value>Pe baza ultimei {0} redări, decalajul sugerat este de {1} ms.|Pe baza ultimelor {0} redări, decalajul sugerat este de {1} ms.</value>
   </data>
   <data name="apply_suggested_offset" xml:space="preserve">
     <value>Aplică decalajul sugerat</value>
@@ -110,15 +113,12 @@
     <value>Ajustează decalajul mapei automat</value>
   </data>
   <data name="adjust_beatmap_offset_automatically_tooltip" xml:space="preserve">
-    <value>Dacă este activat, decalajul sugerat de la ultima mapă va fi aplicat automat.</value>
+    <value>Dacă activată, decalajul sugerat pe baza ultimei redări a unei beatmap-uri este aplicat automat.</value>
   </data>
-  <data name="wasapi_label" xml:space="preserve">
-    <value>Utilizați modul audio experimental</value>
+  <data name="legacy_audio_label" xml:space="preserve">
+    <value>Utilizați modul audio tradițional</value>
   </data>
-  <data name="wasapi_tooltip" xml:space="preserve">
-    <value>Aceasta va încerca inițializarea motorului audio într-un mod de latență mai mică.</value>
-  </data>
-  <data name="wasapi_notice" xml:space="preserve">
-    <value>Din cauza latenței reduse, va trebui ajustat offset-ul audio atunci când activați această setare. În general, așteptați-vă să scădeți 20 - 60 ms din valoarea cunoscută.</value>
+  <data name="legacy_audio_tooltip" xml:space="preserve">
+    <value>Folosiți această dacă întâmpinați probleme cu sunetul. Observați că latența audio va fi mai mare când este activată.</value>
   </data>
 </root>

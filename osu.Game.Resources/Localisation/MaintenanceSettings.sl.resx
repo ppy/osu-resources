@@ -71,31 +71,28 @@
     <value>To lahko traja nekaj minut, odvisno od hitrosti tvojega diska.</value>
   </data>
   <data name="prohibited_interact_during_migration" xml:space="preserve">
-    <value>Prosimo, da se izogibaš interakciji z igro!</value>
-  </data>
-  <data name="failed_cleanup_notification" xml:space="preserve">
-    <value>Nekaterih datotek med migracijo ni bilo mogoče očistiti. S klikom na to obvestilo se bo odprla mapa, tako da lahko stvari ročno počistiš.</value>
+    <value>Prosimo, da se izogibaš interakcijie z igro!</value>
   </data>
   <data name="select_new_location" xml:space="preserve">
-    <value>Prosimo izberi novo lokacijo</value>
+    <value>Prosimo, izberi novo lokacijo</value>
   </data>
   <data name="target_directory_already_installed_osu" xml:space="preserve">
-    <value>Zdi se, da je v ciljni mapi že nameščen osu! Uporabimo te podatke?</value>
-  </data>
-  <data name="restart_and_re_open_required_for_completion" xml:space="preserve">
-    <value>Za dokončanje te operacije se bo osu! zaprl. Ponovno ga odpri in uporabi novo lokacijo za podatke.</value>
+    <value>V ciljni mapi je očitno že nameščen osu!. Želiš namesto tega uporabiti te podatke? osu! se bo znova zagnal.</value>
   </data>
   <data name="delete_all_beatmaps" xml:space="preserve">
-    <value>Odstrani VSE beatmape</value>
+    <value>Odstrani VSE mape</value>
   </data>
   <data name="delete_all_beatmap_videos" xml:space="preserve">
-    <value>Odstrani VSE beatmap videoposnetke</value>
+    <value>Odstrani VSE videoposnetke map</value>
+  </data>
+  <data name="reset_all_offsets" xml:space="preserve">
+    <value>Ponastavi VSE odmike map</value>
   </data>
   <data name="delete_all_scores" xml:space="preserve">
     <value>Odstrani VSE rezultate</value>
   </data>
   <data name="delete_all_skins" xml:space="preserve">
-    <value>Odstrani VSE skin-e</value>
+    <value>Odstrani VSE preobleke</value>
   </data>
   <data name="delete_all_collections" xml:space="preserve">
     <value>Odstrani VSE zbirke</value>
@@ -104,24 +101,39 @@
     <value>Povrni vse skrite težavnosti</value>
   </data>
   <data name="restore_all_recently_deleted_beatmaps" xml:space="preserve">
-    <value>Povrni vse nedavno odstranjene beatmape</value>
+    <value>Povrni vse nedavno odstranjene mape</value>
   </data>
   <data name="delete_all_mod_presets" xml:space="preserve">
-    <value>Odstrani VSE prednastavitve modifikatorjev</value>
+    <value>Odstrani VSE predloge modifikacij</value>
   </data>
   <data name="restore_all_recently_deleted_mod_presets" xml:space="preserve">
-    <value>Povrni vse nedavno odstranjene prednastavitve modifikatorjev</value>
+    <value>Povrni vse nedavno odstranjene predloge modifikacij</value>
   </data>
   <data name="deleted_all_collections" xml:space="preserve">
     <value>Vse zbirke so bile odstranjene!</value>
   </data>
+  <data name="no_collections_found_to_delete" xml:space="preserve">
+    <value>Ni zbirke za brisanje!</value>
+  </data>
   <data name="deleted_all_mod_presets" xml:space="preserve">
-    <value>Vse prednastavitve modifikatorjev so bile odstranjene!</value>
+    <value>Vse predloge modifikacij so bile odstranjene!</value>
+  </data>
+  <data name="no_mod_presets_found_to_delete" xml:space="preserve">
+    <value>Ni predloge modifikacij za brisanje!</value>
   </data>
   <data name="restored_all_deleted_mod_presets" xml:space="preserve">
-    <value>Vse odstranjene prednastavitve modifikatorjev so bile povrnjene!</value>
+    <value>Vse odstranjene predloge modifikacij so bile povrnjene!</value>
+  </data>
+  <data name="no_mod_presets_found_to_restore" xml:space="preserve">
+    <value>Ni predloge modifikacij za obnovitev!</value>
   </data>
   <data name="stable_directory_select_header" xml:space="preserve">
     <value>Prosimo izberi lokacijo namestitve osu!stable</value>
+  </data>
+  <data name="all_offsets_reset" xml:space="preserve">
+    <value>Vsi odmiki so bili ponastavljeni!</value>
+  </data>
+  <data name="no_videos_found_to_delete" xml:space="preserve">
+    <value>Ni videov za brisanje!</value>
   </data>
 </root>

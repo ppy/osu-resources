@@ -62,16 +62,16 @@
     <value>导入</value>
   </data>
   <data name="description" xml:space="preserve">
-    <value>如果已经安装了旧版本的 osu! ，您可以选择迁移现有的游戏数据。 注意，这丝毫不会影响已安装版本的文件。</value>
+    <value>如果已经安装了以前版本的 osu!，您可以选择迁移现有的游戏内容。已安装的游戏版本将不受任何影响。</value>
   </data>
   <data name="locate_directory_label" xml:space="preserve">
-    <value>旧版本 osu!</value>
+    <value>以前版本的 osu!</value>
   </data>
   <data name="locate_directory_placeholder" xml:space="preserve">
-    <value>点击定位旧版本 osu!</value>
+    <value>点击定位以前版本的 osu! 安装位置</value>
   </data>
   <data name="import_button" xml:space="preserve">
-    <value>导入之前的游戏数据</value>
+    <value>导入以前版本的 osu! 内容</value>
   </data>
   <data name="import_in_progress" xml:space="preserve">
     <value>导入工作会在后台进行，您可以在侧边栏中查看导入进度！</value>
@@ -80,18 +80,18 @@
     <value>计算中...</value>
   </data>
   <data name="data_migration_no_extra_space" xml:space="preserve">
-    <value>数据迁移将使用硬链接。这不会占用额外磁盘空间，你可以在任何时候删掉其中一个安装版本，其他版本将不受影响。</value>
+    <value>数据迁移将使用硬链接技术。这不会额外占用任何磁盘空间，而且你可以随时删掉任何一份数据文件夹，另一份游戏将不受影响。</value>
   </data>
   <data name="learn_about_hard_links" xml:space="preserve">
     <value>了解“硬链接”的原理</value>
   </data>
   <data name="lightweight_linking_not_supported" xml:space="preserve">
-    <value>您的操作系统不支持轻量文件链接，因此，导入时会生成一份所有文件的副本。</value>
+    <value>您的操作系统暂不支持轻量文件链接，因此导入时会重新复制所有文件。</value>
   </data>
   <data name="second_copy_will_be_made_windows" xml:space="preserve">
-    <value>在导入时会复制并生成第二份文件。如果你想避免这种情况，请确保 lazer 数据文件夹和先前安装的 osu! 文件夹，在相同的逻辑驱动器内（即盘符完全一致，且使用 NTFS 文件系统）。</value>
+    <value>在导入时，所有文件将会被再次复制。如果你想避免这种情况，请确保 lazer 数据文件夹和先前安装的 osu! 文件夹处于同一磁盘内（且文件系统为 NTFS）。</value>
   </data>
   <data name="second_copy_will_be_made_other_platforms" xml:space="preserve">
-    <value>在导入时会复制并生成第二份文件。如果你想避免这种情况，请确保 lazer 数据文件夹和先前安装的 osu! 文件夹，在相同的逻辑驱动器内（即盘符完全一致，且文件系统支持硬链接）。</value>
+    <value>在导入时，所有文件将会被再次复制。如果你想避免这种情况，请确保 lazer 数据文件夹和先前安装的 osu! 文件夹处于同一磁盘内（且文件系统支持硬链接）。</value>
   </data>
 </root>

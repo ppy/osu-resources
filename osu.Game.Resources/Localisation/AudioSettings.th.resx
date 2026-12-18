@@ -85,6 +85,9 @@
   <data name="music_volume" xml:space="preserve">
     <value>เสียงเพลง</value>
   </data>
+  <data name="hitsound_volume" xml:space="preserve">
+    <value>เสียงกด</value>
+  </data>
   <data name="offset_header" xml:space="preserve">
     <value>การแก้ไขความคลาดเคลื่อน</value>
   </data>
@@ -112,13 +115,10 @@
   <data name="adjust_beatmap_offset_automatically_tooltip" xml:space="preserve">
     <value>หากเปิด ออฟเซ็ตที่แนะนำจากการเล่นครั้งก่อนของบีทแมพนั้นๆ จะถูกใช้งานโดยอัตโนมัติ</value>
   </data>
-  <data name="wasapi_label" xml:space="preserve">
-    <value>ทดลองใช้ระบบเสียงแบบใหม่</value>
+  <data name="legacy_audio_label" xml:space="preserve">
+    <value>ใช้โหมดเสียงแบบดั้งเดิม</value>
   </data>
-  <data name="wasapi_tooltip" xml:space="preserve">
-    <value>จะเริ่มต้นระบบเสียงในโหมดความหน่วงตํ่า</value>
-  </data>
-  <data name="wasapi_notice" xml:space="preserve">
-    <value>จำเป็นต้องปรับออฟเซ็ตของคุณ เนื่องจากการเปิดตั้งค่านี้ทำให้มีความหน่วงที่ตํ่ากว่าเดิม เบื้องต้นคือนำออฟเซ็ตปกติของคุณไปลบประมาณ 20-60 มิลลิวินาที</value>
+  <data name="legacy_audio_tooltip" xml:space="preserve">
+    <value>ใช้ตัวเลือกนี้หากคุณกำลังประสบปัญหาเกี่ยวกับเสียง จงจำไว้ว่าเมื่อเปิดใช้งานตัวเลือกนี้ความหน่วงของเสียงจะสูงขึ้น</value>
   </data>
 </root>

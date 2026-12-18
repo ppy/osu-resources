@@ -58,8 +58,14 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="beatmap_editor" xml:space="preserve">
+    <value>Urejevalnik map</value>
+  </data>
   <data name="waveform_opacity" xml:space="preserve">
     <value>Motnost valovne oblike</value>
+  </data>
+  <data name="show_storyboard" xml:space="preserve">
+    <value>Pokaži storyboard</value>
   </data>
   <data name="show_hit_markers" xml:space="preserve">
     <value>Prikaz oznak zadetkov</value>
@@ -73,6 +79,21 @@
   <data name="set_preview_point_to_current" xml:space="preserve">
     <value>Nastavi točko predogleda na trenutni čas</value>
   </data>
+  <data name="snap_all_notes_to_current_snap_divisor" xml:space="preserve">
+    <value>Pripni vse note na trenutni delilnik takta…</value>
+  </data>
+  <data name="adjust_existing_objects_on_timing_changes" xml:space="preserve">
+    <value>Premakni vse že postavljene objekte ob spremembi ritma</value>
+  </data>
+  <data name="export_for_editing" xml:space="preserve">
+    <value>Za urejanje (.olz)</value>
+  </data>
+  <data name="export_for_compatibility" xml:space="preserve">
+    <value>Za združljivost (.osz)</value>
+  </data>
+  <data name="export_guest_difficulty" xml:space="preserve">
+    <value>Gostujoča težavnost (.osu)</value>
+  </data>
   <data name="create_new_difficulty" xml:space="preserve">
     <value>Ustvari novo težavnost</value>
   </data>
@@ -81,6 +102,12 @@
   </data>
   <data name="delete_difficulty" xml:space="preserve">
     <value>Izbriši težavnost</value>
+  </data>
+  <data name="edit_externally" xml:space="preserve">
+    <value>Uredi z zunanjim programom...</value>
+  </data>
+  <data name="submit_beatmap" xml:space="preserve">
+    <value>Oddaj mapo...</value>
   </data>
   <data name="setup_screen" xml:space="preserve">
     <value>nastavi</value>
@@ -103,16 +130,181 @@
   <data name="test_beatmap" xml:space="preserve">
     <value>Testiraj!</value>
   </data>
-  <data name="timeline_waveform" xml:space="preserve">
-    <value>Valovna oblika</value>
-  </data>
-  <data name="timeline_ticks" xml:space="preserve">
-    <value>Kljukice</value>
-  </data>
   <data name="rotation_unsnapped" xml:space="preserve">
     <value>{0:0.0}°</value>
   </data>
   <data name="rotation_snapped" xml:space="preserve">
     <value>{0:0.0}° (fiksno)</value>
+  </data>
+  <data name="limit_placement_to_current_time" xml:space="preserve">
+    <value>Omeji namestitev na trenutni čas</value>
+  </data>
+  <data name="contract_sidebars" xml:space="preserve">
+    <value>Skrči stranski plošči, kadar nista pod kazalcem</value>
+  </data>
+  <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
+    <value>Za odpiranje povezav urejevalnika moraš biti v načinu urejanja</value>
+  </data>
+  <data name="failed_to_parse_edtior_link" xml:space="preserve">
+    <value>Razčlenitev povezave urejevalnika je spodletela</value>
+  </data>
+  <data name="timeline" xml:space="preserve">
+    <value>Časovnica</value>
+  </data>
+  <data name="timeline_show_timing_changes" xml:space="preserve">
+    <value>Prikaži spremembe v ritmu</value>
+  </data>
+  <data name="Finish editing and import changes" xml:space="preserve">
+    <value>Zaključi urejanje ter uvozi spremembe</value>
+  </data>
+  <data name="timeline_show_breaks" xml:space="preserve">
+    <value>Pokaži odmore</value>
+  </data>
+  <data name="timeline_show_ticks" xml:space="preserve">
+    <value>Pokaži takte</value>
+  </data>
+  <data name="bookmarks" xml:space="preserve">
+    <value>Zaznamki</value>
+  </data>
+  <data name="add_bookmark" xml:space="preserve">
+    <value>Dodaj zaznamek</value>
+  </data>
+  <data name="remove_closest_bookmark" xml:space="preserve">
+    <value>Odstrani najbližji zaznamek</value>
+  </data>
+  <data name="seek_to_previous_bookmark" xml:space="preserve">
+    <value>Skoči na prejšnji zaznamek</value>
+  </data>
+  <data name="seek_to_next_bookmark" xml:space="preserve">
+    <value>Skoči na naslednji zaznamek</value>
+  </data>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>Ponastavi zaznamke...</value>
+  </data>
+  <data name="open_info_page" xml:space="preserve">
+    <value>Odpri stran s podatki o mapi</value>
+  </data>
+  <data name="open_discussion_page" xml:space="preserve">
+    <value>Odpri stran pogovora o mapi</value>
+  </data>
+  <data name="check_current_difficulty" xml:space="preserve">
+    <value>Trenutna težavnost</value>
+  </data>
+  <data name="check_entire_beatmap_set" xml:space="preserve">
+    <value>Celotni set map</value>
+  </data>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>Shranjevanje za ta igralni način žal še ni podprto!</value>
+  </data>
+  <data name="export_failed" xml:space="preserve">
+    <value>Izvoz je spodletel!</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>Uvoz je spodletel!</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>Odpri direktorij</value>
+  </data>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>Čiščenje...</value>
+  </data>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>Izvažanje za urejanje...</value>
+  </data>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>Mapa je priklopljena zunanje</value>
+  </data>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>Vse spremembe v izvoznem direktoriju bodo uvožene v igro. To vsebuje dodatke datotekam, modifikacije in izbrisi.</value>
+  </data>
+  <data name="new_combo" xml:space="preserve">
+    <value>Nov kombo</value>
+  </data>
+  <data name="bank" xml:space="preserve">
+    <value>Zvočna banka</value>
+  </data>
+  <data name="normal_bank" xml:space="preserve">
+    <value>Navadna banka</value>
+  </data>
+  <data name="addition_bank" xml:space="preserve">
+    <value>Dodatna banka</value>
+  </data>
+  <data name="sample_volume" xml:space="preserve">
+    <value>Glasnost</value>
+  </data>
+  <data name="sample" xml:space="preserve">
+    <value>Vzorec</value>
+  </data>
+  <data name="sample_set" xml:space="preserve">
+    <value>Vzorčni nabor</value>
+  </data>
+  <data name="select_tool" xml:space="preserve">
+    <value>Izberi</value>
+  </data>
+  <data name="synchronise" xml:space="preserve">
+    <value>Sinhroniziraj...</value>
+  </data>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>Skoči nazaj</value>
+  </data>
+  <data name="seek_forwards" xml:space="preserve">
+    <value>Skoči naprej</value>
+  </data>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>Skoči na prejšnjo ritmično točko</value>
+  </data>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>Skoči na naslednjo ritmično točko</value>
+  </data>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>Skoči na prvi objekt / začetek pesmi</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>Predvajaj od začetka pesmi</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>Preklopi premor</value>
+  </data>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>Skoči na zadnji objekt / konec pesmi</value>
+  </data>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>Preklopi nov kombo</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>Preklopi zvok piščalke</value>
+  </data>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>Preklopi zvok konca</value>
+  </data>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>Preklopi zvok ploskanja</value>
+  </data>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>Nastavi navadno banko vzorcev na avtomatsko</value>
+  </data>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>Nastavi navadno banko vzorcev na navadno</value>
+  </data>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>Nastavi navadno banko vzorcev na mehko</value>
+  </data>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>Nastavi navadno banko vzorcev na boben</value>
+  </data>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>Nastavi dodatno banko vzorcev na avtomatsko</value>
+  </data>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>Nastavi dodatno banko vzorcev na navadno</value>
+  </data>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>Nastavi dodatno banko vzorcev na mehko</value>
+  </data>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>Nastavi dodatno banko vzorcev na boben</value>
+  </data>
+  <data name="toggle_distance_snap" xml:space="preserve">
+    <value>Preklopi distančno pripenjanje na mrežo</value>
   </data>
 </root>

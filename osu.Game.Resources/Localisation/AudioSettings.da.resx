@@ -85,6 +85,9 @@
   <data name="music_volume" xml:space="preserve">
     <value>Musik</value>
   </data>
+  <data name="hitsound_volume" xml:space="preserve">
+    <value>Tryklyd</value>
+  </data>
   <data name="offset_header" xml:space="preserve">
     <value>Universel lydforskydning</value>
   </data>
@@ -112,13 +115,10 @@
   <data name="adjust_beatmap_offset_automatically_tooltip" xml:space="preserve">
     <value>Hvis aktiveret, vil forskydningen fra den sidste gennemspilning af et beatmap automatisk anvendes.</value>
   </data>
-  <data name="wasapi_label" xml:space="preserve">
-    <value>Brug eksperimentel lydtilstand</value>
+  <data name="legacy_audio_label" xml:space="preserve">
+    <value>Brug ældre lydtilstand</value>
   </data>
-  <data name="wasapi_tooltip" xml:space="preserve">
-    <value>Dette vil forsøge at initialisere lydmotoren in en lavere latenstidstilstand.</value>
-  </data>
-  <data name="wasapi_notice" xml:space="preserve">
-    <value>Grundet lavere latenstid skal dit lydforskydning justeres, når denne indstilling anvendes. Forvent generelt at trække 20 - 60 millisekunder fra din kendte værdi.</value>
+  <data name="legacy_audio_tooltip" xml:space="preserve">
+    <value>Brug dette, hvis du oplever lydproblemer. Bemærk at forsinkelsen på lyd vil være højere, når dette slås til.</value>
   </data>
 </root>

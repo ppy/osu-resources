@@ -59,13 +59,16 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="beatmap_setup" xml:space="preserve">
-    <value>إعداد الخريطة</value>
+    <value>إعداد الماب</value>
   </data>
   <data name="beatmap_setup_description" xml:space="preserve">
     <value>تغيير إعدادات الخريطة العامة</value>
   </data>
   <data name="colours_header" xml:space="preserve">
     <value>الألوان</value>
+  </data>
+  <data name="accent_colours_in_beatmap_background" xml:space="preserve">
+    <value>الألوان المميّزة المستخرجة من خلفية ماب:</value>
   </data>
   <data name="hit_circle_slider_combos" xml:space="preserve">
     <value>كومبو الدوائر \ السلايدرات</value>
@@ -77,7 +80,7 @@
     <value>تمكين العد التنازلي</value>
   </data>
   <data name="countdown_description" xml:space="preserve">
-    <value>في حالة تمكينه، سيُوضع عد تنازلي كـ"جاهز؟ 3، 2، 1، العب!" في بداية الخريطة بشرط وجود مجال كافٍ.</value>
+    <value>إذا كان هذا الخيار مفعلًا, فسيتم إدراج عد تنازلي في بداية ماب بعنوان هل أنت مستعد؟ 3، 2، 1، انطلاق! بشرط توفر وقت كاف لذلك.</value>
   </data>
   <data name="countdown_speed" xml:space="preserve">
     <value>سرعة العد التنازلي</value>
@@ -160,11 +163,38 @@
   <data name="audio_track" xml:space="preserve">
     <value>المقطع الصوتي</value>
   </data>
+  <data name="video" xml:space="preserve">
+    <value>فيديو</value>
+  </data>
+  <data name="video_hint" xml:space="preserve">
+    <value>سيتم استخدام الفيديو بدلًا من الخلفية الثابتة, إن وُجد. تتوفر تنزيلات ماب بنسختين: مع الفيديو وبدونه. لذلك, إذا أضفت فيديو, يُفضّل أيضًا توفير خلفية مطابقة له.</value>
+  </data>
+  <data name="custom_sample_sets" xml:space="preserve">
+    <value>مجموعات العينات الصوتية المخصّصة.</value>
+  </data>
   <data name="click_to_select_track" xml:space="preserve">
     <value>اضغط لاختيار مقطع</value>
   </data>
+  <data name="click_to_select_video" xml:space="preserve">
+    <value>انقر لاختيار فيديو</value>
+  </data>
   <data name="click_to_select_background" xml:space="preserve">
     <value>اضغط لاختيار صورة خلفية</value>
+  </data>
+  <data name="application_scope_selection_title" xml:space="preserve">
+    <value>هل تريد تطبيق هذا التغيير على جميع مستويات الصعوبة؟</value>
+  </data>
+  <data name="apply_to_all_difficulties" xml:space="preserve">
+    <value>تطبيق على جميع مستويات الصعوبة</value>
+  </data>
+  <data name="apply_to_this_difficulty" xml:space="preserve">
+    <value>يطبق على مستوى الصعوبة الحالية فقط</value>
+  </data>
+  <data name="sync_metadata_with_all_difficulties" xml:space="preserve">
+    <value>مزامنة البيانات الوصفية مع جميع مستويات الصعوبة</value>
+  </data>
+  <data name="sync_metadata_with_all_difficulties_tooltip" xml:space="preserve">
+    <value>ينسخ اسم الفنان, والعنوان, والمصدر, والوسوم إلى جميع مستويات الصعوبة.</value>
   </data>
   <data name="ruleset" xml:space="preserve">
     <value>نمط اللعبة ({0})</value>
@@ -183,5 +213,8 @@
   </data>
   <data name="drag_to_set_background" xml:space="preserve">
     <value>اسحب صورة هنا لتعيينها كخلفية للخريطة!</value>
+  </data>
+  <data name="drag_to_set_video" xml:space="preserve">
+    <value>اسحب الفيديو إلى هنا لتعيينه كفيديو ماب!</value>
   </data>
 </root>

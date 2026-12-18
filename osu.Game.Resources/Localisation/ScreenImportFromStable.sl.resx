@@ -62,7 +62,7 @@
     <value>Uvozi</value>
   </data>
   <data name="description" xml:space="preserve">
-    <value>Če imaš nameščeno prejšnjo različico programa osu!, lahko migriraš obstoječo vsebino. Upoštevaj, da to na noben način ne bo vplivalo na datoteke tvoje obstoječe namestitve.</value>
+    <value>Če imaš nameščeno prejšnjo različico programa osu!, lahko preseliš obstoječo vsebino. Upoštevaj, da to na noben način ne bo vplivalo na datoteke tvoje obstoječe namestitve.</value>
   </data>
   <data name="locate_directory_label" xml:space="preserve">
     <value>prejšnja namestitev osu!</value>
@@ -79,7 +79,19 @@
   <data name="calculating" xml:space="preserve">
     <value>izračunavanje…</value>
   </data>
-  <data name="items" xml:space="preserve">
-    <value>{0} element(ov)</value>
+  <data name="data_migration_no_extra_space" xml:space="preserve">
+    <value>Za selitev podatkov bodo uporabljene "trde povezave". Dodaten prostor na disku ne bo porabljen, katerokoli podatkovno mapo pa lahko kadarkoli izbrišeš, ne da bi to vplivalo na drugo namestitev.</value>
+  </data>
+  <data name="learn_about_hard_links" xml:space="preserve">
+    <value>Več o tem, kako delujejo "trde povezave"</value>
+  </data>
+  <data name="lightweight_linking_not_supported" xml:space="preserve">
+    <value>Lahko povezovanje datotek na tvojem operacijskem sistemu še ni podprto, zato bo med uvozom ustvarjena kopija vseh datotek.</value>
+  </data>
+  <data name="second_copy_will_be_made_windows" xml:space="preserve">
+    <value>Med uvozom bo ustvarjena še druga kopija vseh datotek. Da se temu izogneš, poskrbi, da bo podatkovna mapa za lazer na istem pogonu kot prejšnja namestitev osu! (in da bo datotečni sistem NTFS).</value>
+  </data>
+  <data name="second_copy_will_be_made_other_platforms" xml:space="preserve">
+    <value>Med uvozom bo ustvarjena še druga kopija vseh datotek. Da se temu izogneš, poskrbi, da bo podatkovna mapa za lazer na istem pogonu kot prejšnja namestitev osu! (in da datotečni sistem podpira trde povezave).</value>
   </data>
 </root>
