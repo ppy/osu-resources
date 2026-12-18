@@ -59,7 +59,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="achieved_on_date" xml:space="preserve">
-    <value>Achieved on {0:g}</value>
+    <value>Achieved on {0}</value>
   </data>
   <data name="no_pp_for_unranked_beatmaps" xml:space="preserve">
     <value>Performance points are not granted for this score because the beatmap is not ranked.</value>
@@ -73,6 +73,9 @@
   <data name="performance_points_header" xml:space="preserve">
     <value>Performance</value>
   </data>
+  <data name="perfect_performance_points_header" xml:space="preserve">
+    <value>Perfect performance</value>
+  </data>
   <data name="personal_best" xml:space="preserve">
     <value>Personal best</value>
   </data>
@@ -83,5 +86,62 @@ Unstable Rate: {2:0.00}</value>
   </data>
   <data name="legacy_online_ranking_button_text" xml:space="preserve">
     <value>▼ Online Ranking ▼</value>
+  </data>
+  <data name="ranking_footer_button_text" xml:space="preserve">
+    <value>Ranking</value>
+  </data>
+  <data name="more_statistics_footer_button_text" xml:space="preserve">
+    <value>More statistics</value>
+  </data>
+  <data name="catalogue_footer_button_text" xml:space="preserve">
+    <value>Catalogue</value>
+  </data>
+  <data name="watch_replay_footer_button_text" xml:space="preserve">
+    <value>Watch replay</value>
+  </data>
+  <data name="play_again_footer_button_text" xml:space="preserve">
+    <value>Play again</value>
+  </data>
+  <data name="mod_score_multiplier_caption" xml:space="preserve">
+    <value>Multiplier</value>
+  </data>
+  <data name="no_replay_data_placeholder" xml:space="preserve">
+    <value>Extended statistics are only available after watching a replay!</value>
+  </data>
+  <data name="global_statistics_update_panel_header" xml:space="preserve">
+    <value>Overall Ranking</value>
+  </data>
+  <data name="timing_statistics_panel_header" xml:space="preserve">
+    <value>Timing</value>
+  </data>
+  <data name="timing_distribution_graph_panel_header" xml:space="preserve">
+    <value>Timing Distribution</value>
+  </data>
+  <data name="health_graph_panel_header" xml:space="preserve">
+    <value>Health</value>
+  </data>
+  <data name="performance_breakdown_panel_header" xml:space="preserve">
+    <value>Performance Breakdown</value>
+  </data>
+  <data name="performance_breakdown_achieved_pp" xml:space="preserve">
+    <value>Achieved PP</value>
+  </data>
+  <data name="rate_beatmap_panel_header" xml:space="preserve">
+    <value>Rate the beatmap</value>
+  </data>
+  <data name="rate_beatmap_panel_like" xml:space="preserve">
+    <value>Like</value>
+  </data>
+  <data name="rate_beatmap_panel_dislike" xml:space="preserve">
+    <value>Dislike</value>
+  </data>
+  <data name="rate_beatmap_panel_favourite" xml:space="preserve">
+    <value>Favourite</value>
+  </data>
+  <data name="rate_beatmap_panel_cannot_rate_offline" xml:space="preserve">
+    <value>Cannot rate or favourite beatmaps which are not in a submitted state.</value>
+  </data>
+  <data name="no_available_replay" xml:space="preserve">
+    <value>There is no available replay for this score.</value>
   </data>
 </root>
