@@ -58,13 +58,90 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="achieved_on_date" xml:space="preserve">
+    <value>达成于 {0:g}</value>
+  </data>
   <data name="no_pp_for_unranked_beatmaps" xml:space="preserve">
-    <value>因为谱面未上架，所以此成绩无法获取表现分。</value>
+    <value>此成绩无法获取表现分，因为谱面未上架。</value>
   </data>
   <data name="no_pp_for_unranked_mods" xml:space="preserve">
-    <value>因为使用了不计表现分模组，所以无法在此成绩内获取表现分。</value>
+    <value>此成绩无法获取表现分，因为使用了不计表现分的模组。</value>
   </data>
   <data name="no_pp_for_failed_scores" xml:space="preserve">
-    <value>失败成绩不会获得表现分。</value>
+    <value>此成绩无法获取表现分，因为其失败了。</value>
+  </data>
+  <data name="performance_points_header" xml:space="preserve">
+    <value>表现分</value>
+  </data>
+  <data name="perfect_performance_points_header" xml:space="preserve">
+    <value>最大表现分</value>
+  </data>
+  <data name="personal_best" xml:space="preserve">
+    <value>个人最佳</value>
+  </data>
+  <data name="legacy_health_graph_tooltip_text" xml:space="preserve">
+    <value>准确率：
+偏差：平均 {0:0.00}ms ~ {1:0.00}ms
+不稳定率 (UR)：{2:0.00}</value>
+  </data>
+  <data name="legacy_online_ranking_button_text" xml:space="preserve">
+    <value>▼ 在线排名 ▼</value>
+  </data>
+  <data name="ranking_footer_button_text" xml:space="preserve">
+    <value>排名</value>
+  </data>
+  <data name="more_statistics_footer_button_text" xml:space="preserve">
+    <value>更多统计信息</value>
+  </data>
+  <data name="catalogue_footer_button_text" xml:space="preserve">
+    <value>谱面操作</value>
+  </data>
+  <data name="watch_replay_footer_button_text" xml:space="preserve">
+    <value>观看回放</value>
+  </data>
+  <data name="play_again_footer_button_text" xml:space="preserve">
+    <value>再次游玩</value>
+  </data>
+  <data name="mod_score_multiplier_caption" xml:space="preserve">
+    <value>分数倍率</value>
+  </data>
+  <data name="no_replay_data_placeholder" xml:space="preserve">
+    <value>观看回放后才能查看更多统计数据！</value>
+  </data>
+  <data name="global_statistics_update_panel_header" xml:space="preserve">
+    <value>总体排名</value>
+  </data>
+  <data name="timing_statistics_panel_header" xml:space="preserve">
+    <value>时间轴</value>
+  </data>
+  <data name="timing_distribution_graph_panel_header" xml:space="preserve">
+    <value>判定误差分布</value>
+  </data>
+  <data name="health_graph_panel_header" xml:space="preserve">
+    <value>血量</value>
+  </data>
+  <data name="performance_breakdown_panel_header" xml:space="preserve">
+    <value>技能明细</value>
+  </data>
+  <data name="performance_breakdown_achieved_pp" xml:space="preserve">
+    <value>当前 PP</value>
+  </data>
+  <data name="rate_beatmap_panel_header" xml:space="preserve">
+    <value>评价谱面</value>
+  </data>
+  <data name="rate_beatmap_panel_like" xml:space="preserve">
+    <value>喜欢</value>
+  </data>
+  <data name="rate_beatmap_panel_dislike" xml:space="preserve">
+    <value>不喜欢</value>
+  </data>
+  <data name="rate_beatmap_panel_favourite" xml:space="preserve">
+    <value>收藏</value>
+  </data>
+  <data name="rate_beatmap_panel_cannot_rate_offline" xml:space="preserve">
+    <value>无法对尚未提交的谱面进行评分或收藏。</value>
+  </data>
+  <data name="no_available_replay" xml:space="preserve">
+    <value>此成绩没有可用的回放。</value>
   </data>
 </root>

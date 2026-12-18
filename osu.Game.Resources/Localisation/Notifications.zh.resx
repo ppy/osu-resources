@@ -146,7 +146,7 @@
     <value>与在线服务的连接被中断。osu! 将在功能受限的情况下运行。</value>
   </data>
   <data name="another_device_disconnect" xml:space="preserve">
-    <value>由于您已经在另一台设备上登录，该设备已登出。</value>
+    <value>你已在此设备上被登出，因为你的账号已在其他设备上登录。</value>
   </data>
   <data name="account_change_disconnect" xml:space="preserve">
     <value>由于您的账户信息有更改，账号已登出。请重新登录。</value>
@@ -194,7 +194,7 @@
     <value>已导出日志！点击此处以查看。</value>
   </data>
   <data name="elevated_privileges" xml:space="preserve">
-    <value>将 osu! 在 {0} 下运行并不会提升性能，可能会破坏集成并造成安全风险。请以普通用户身份运行游戏。</value>
+    <value>以 {0} 身份运行 osu! 不会提升性能，且可能会破坏第三方平台关联，同时也有安全风险。请以普通用户身份运行游戏。</value>
   </data>
   <data name="macos_app_location" xml:space="preserve">
     <value>在 macOS 中，将 osu! 安装至 /Applications 或 {0}/Applications 以外的路径下，可能导致游戏在更新时出现异常。请将游戏移至上述任一目录下。</value>
@@ -225,5 +225,35 @@
   </data>
   <data name="collection_beatmaps_added" xml:space="preserve">
     <value>已添加 {0} 张谱面到收藏夹 “{1}”。</value>
+  </data>
+  <data name="cannot_start_play" xml:space="preserve">
+    <value>无法开始游戏</value>
+  </data>
+  <data name="score_will_not_be_submitted" xml:space="preserve">
+    <value>分数将不会提交</value>
+  </data>
+  <data name="failed_to_retrieve_score_submission_token" xml:space="preserve">
+    <value>无法获取成绩提交令牌。</value>
+  </data>
+  <data name="prevent_submitting_with_outdated_client" xml:space="preserve">
+    <value>请确保您使用的是官方版本游戏的最新版。</value>
+  </data>
+  <data name="prevent_submitting_with_invalid_beatmap_hash" xml:space="preserve">
+    <value>此谱面与在线版本不一致。请更新或重新下载。</value>
+  </data>
+  <data name="prevent_submitting_with_expired_token" xml:space="preserve">
+    <value>您的系统时钟设置不正确。请检查您的系统时间、日期和时区。</value>
+  </data>
+  <data name="online_functionality_is_not_available" xml:space="preserve">
+    <value>在线功能不可用。</value>
+  </data>
+  <data name="server_outage_in_progress" xml:space="preserve">
+    <value>服务器故障</value>
+  </data>
+  <data name="server_outage_explanation" xml:space="preserve">
+    <value>由于服务器故障，在线功能暂时无法使用。敬请谅解。</value>
+  </data>
+  <data name="user_challenged_you_to_duel" xml:space="preserve">
+    <value>{0} 向你发起了对决（{1}）。点击即可接受。</value>
   </data>
 </root>

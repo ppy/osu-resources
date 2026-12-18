@@ -58,6 +58,27 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="multiplayer_screen_title" xml:space="preserve">
+    <value>多人游戏</value>
+  </data>
+  <data name="playlists_screen_title" xml:space="preserve">
+    <value>歌单模式</value>
+  </data>
+  <data name="lounge_title" xml:space="preserve">
+    <value>大厅</value>
+  </data>
+  <data name="room_title" xml:space="preserve">
+    <value>房间</value>
+  </data>
+  <data name="playlist_title" xml:space="preserve">
+    <value>歌单</value>
+  </data>
+  <data name="song_selection_title" xml:space="preserve">
+    <value>选择歌曲</value>
+  </data>
+  <data name="style_selection_title" xml:space="preserve">
+    <value>选择游玩方式</value>
+  </data>
   <data name="supporter_only_duration_notice" xml:space="preserve">
     <value>发布持续时间超过 2 周的歌单需要 osu! 支持者标签。</value>
   </data>
@@ -65,10 +86,28 @@
     <value>无法邀请该玩家，有可能是你屏蔽了他，或者他屏蔽了你。</value>
   </data>
   <data name="cant_invite_this_user_as1" xml:space="preserve">
-    <value>因为对方关闭了非好友私聊功能，无法邀请该玩家。</value>
+    <value>无法邀请该玩家，因为对方不接受陌生人的消息。</value>
   </data>
   <data name="footer_button_playlist_add" xml:space="preserve">
     <value>添加到游玩列表</value>
+  </data>
+  <data name="footer_button_playlist_close_past_grace_period" xml:space="preserve">
+    <value>歌单仅能在创建后的 5 分钟内关闭。</value>
+  </data>
+  <data name="footer_button_playlist_close_already_closed" xml:space="preserve">
+    <value>该歌单已被关闭。</value>
+  </data>
+  <data name="footer_button_playlist_play" xml:space="preserve">
+    <value>开始游戏！</value>
+  </data>
+  <data name="footer_button_beatmap_not_downloaded" xml:space="preserve">
+    <value>谱面未下载</value>
+  </data>
+  <data name="footer_button_playlist_play_no_time" xml:space="preserve">
+    <value>剩余时间不足！</value>
+  </data>
+  <data name="footer_button_playlist_play_no_attempts" xml:space="preserve">
+    <value>尝试次数已用尽！</value>
   </data>
   <data name="footer_button_freemods" xml:space="preserve">
     <value>自选模组</value>
