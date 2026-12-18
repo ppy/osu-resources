@@ -82,6 +82,9 @@
   <data name="beatmap_discussion.destroy.has_reply" xml:space="preserve">
     <value>Ni možno izbrisati razprave z odgovori</value>
   </data>
+  <data name="beatmap_discussion.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Razprave, ki je povzročila diskvalifikacijo ali izključitev nominacije ni mogoče izbrisati.</value>
+  </data>
   <data name="beatmap_discussion.nominate.exhausted" xml:space="preserve">
     <value>Dosegli ste svojo dnevno omejitev nominacij. Prosimo, poskusite zopet jutri.</value>
   </data>
@@ -121,6 +124,9 @@
   <data name="beatmap_discussion_post.destroy.system_generated" xml:space="preserve">
     <value>Avtomatsko generirane objave ni možno odstraniti.</value>
   </data>
+  <data name="beatmap_discussion_post.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Objave, ki je povzročila diskvalifikacijo ali izključitev nominacije ni mogoče izbrisati.</value>
+  </data>
   <data name="beatmap_discussion_post.edit.not_owner" xml:space="preserve">
     <value>Samo avtor lahko ureja objavo.</value>
   </data>
@@ -130,11 +136,23 @@
   <data name="beatmap_discussion_post.edit.system_generated" xml:space="preserve">
     <value>Samodejno generirane objave ni mogoče urejati.</value>
   </data>
+  <data name="beatmap_discussion_post.edit.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Objave, ki je povzročila diskvalifikacijo ali izključitev ni mogoče urejati.</value>
+  </data>
   <data name="beatmapset.discussion_locked" xml:space="preserve">
     <value>Ta beatmapa je zaklenjena za razpravo.</value>
   </data>
   <data name="beatmapset.metadata.nominated" xml:space="preserve">
     <value>Urejanje metadata nominirane beatmape ni mogoče. Kontaktiraj člana BN ali NAT če misliš, da je ta narobe nastavljen.</value>
+  </data>
+  <data name="beatmapset.rate.owner" xml:space="preserve">
+    <value>Ne moreš oceniti seta map, pri katerem sodeluješ.</value>
+  </data>
+  <data name="beatmapset.rate.status" xml:space="preserve">
+    <value>Ne moreš oceniti seta map s tem statusom.</value>
+  </data>
+  <data name="beatmap_tag.store.no_score" xml:space="preserve">
+    <value>Pred dodajanjem ozanke morate na mapi postaviti rezultat.</value>
   </data>
   <data name="chat.blocked" xml:space="preserve">
     <value>Ni možno klepetati z igralcem, ki te je blokiral ali si ga ti blokiral.</value>
@@ -147,6 +165,9 @@
   </data>
   <data name="chat.no_access" xml:space="preserve">
     <value>Nimaš dostopa do tega kanala.</value>
+  </data>
+  <data name="chat.no_announce" xml:space="preserve">
+    <value>Nimate dovoljena za objavo obvestilo.</value>
   </data>
   <data name="chat.receive_friends_only" xml:space="preserve">
     <value>Igralec morda ne bo mogel odgovoriti, ker lahko sprejemaš le sporočila od igralcev s seznama prijateljev.</value>
@@ -162,6 +183,9 @@
   </data>
   <data name="comment.update.deleted" xml:space="preserve">
     <value>Izbrisane objave ni možno urejati.</value>
+  </data>
+  <data name="contest.judging_not_active" xml:space="preserve">
+    <value>Sodenje tega tekmovanja ni aktivno.</value>
   </data>
   <data name="contest.voting_over" xml:space="preserve">
     <value>Ne morete spremeniti glasu, potem ko se je glasovanje za to tekmovanje končalo.</value>
@@ -195,6 +219,9 @@
   </data>
   <data name="forum.post.edit.no_forum_access" xml:space="preserve">
     <value>Zahtevan je dostop do željenega foruma.</value>
+  </data>
+  <data name="forum.post.edit.no_permission" xml:space="preserve">
+    <value>Nimate dovoljenj za urejanje.</value>
   </data>
   <data name="forum.post.edit.not_owner" xml:space="preserve">
     <value>Samo avtor lahko ureja objavo.</value>
@@ -274,11 +301,44 @@
   <data name="forum.view.admin_only" xml:space="preserve">
     <value>Samo administrator si lahko ogleda ta forum.</value>
   </data>
+  <data name="room.destroy.not_owner" xml:space="preserve">
+    <value>Sobo lahko zapre le njen lastnik.</value>
+  </data>
+  <data name="score.pin.disabled_type" xml:space="preserve">
+    <value>Takšnega tipa rezultata ni mogoče pripeti.</value>
+  </data>
+  <data name="score.pin.failed" xml:space="preserve">
+    <value>Neuspešnega rezultata ni mogoče pripeti.</value>
+  </data>
   <data name="score.pin.not_owner" xml:space="preserve">
     <value>Samo lastnik rezultata lahko pripne rezultat.</value>
   </data>
   <data name="score.pin.too_many" xml:space="preserve">
     <value>Pripeto je preveč rezultatov.</value>
+  </data>
+  <data name="team.application.store.already_member" xml:space="preserve">
+    <value>Ste že del te ekipe.</value>
+  </data>
+  <data name="team.application.store.already_other_member" xml:space="preserve">
+    <value>Ste že del druge ekipe.</value>
+  </data>
+  <data name="team.application.store.currently_applying" xml:space="preserve">
+    <value>Imate prošnjo za pridružitev ekipi na čakanju.</value>
+  </data>
+  <data name="team.application.store.team_closed" xml:space="preserve">
+    <value>Ekipa trenutno ne dovoli prošenj za pridružitev.</value>
+  </data>
+  <data name="team.application.store.team_full" xml:space="preserve">
+    <value>Ekipa je polna in ne mora prejeti novih članov.</value>
+  </data>
+  <data name="team.part.is_leader" xml:space="preserve">
+    <value>Vodja ekipe je ne mora zapustiti.</value>
+  </data>
+  <data name="team.part.not_member" xml:space="preserve">
+    <value>Ni član ekipe.</value>
+  </data>
+  <data name="team.store.require_supporter_tag" xml:space="preserve">
+    <value>Za ustvarjanje ekipe rabite osu!supporter oznako.</value>
   </data>
   <data name="user.page.edit.locked" xml:space="preserve">
     <value>Uporabniška stran je zaklenjena.</value>
@@ -288,5 +348,8 @@
   </data>
   <data name="user.page.edit.require_supporter_tag" xml:space="preserve">
     <value>Potrebna je osu!supporter značka.</value>
+  </data>
+  <data name="user.update_email.locked" xml:space="preserve">
+    <value>e-pošta je zakljenjena</value>
   </data>
 </root>

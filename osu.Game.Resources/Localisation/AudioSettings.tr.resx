@@ -71,7 +71,7 @@
     <value>Çıkış aygıtı</value>
   </data>
   <data name="positional_hitsound_audio_level" xml:space="preserve">
-    <value>Konumsal vuruş sesi seviyesi</value>
+    <value>Hitsound stereo ayrımı</value>
   </data>
   <data name="master_volume" xml:space="preserve">
     <value>Ana ses</value>
@@ -85,37 +85,40 @@
   <data name="music_volume" xml:space="preserve">
     <value>Müzik</value>
   </data>
+  <data name="hitsound_volume" xml:space="preserve">
+    <value>Hitsound</value>
+  </data>
   <data name="offset_header" xml:space="preserve">
-    <value>Ofset ayarlaması</value>
+    <value>Offset Ayarlama</value>
   </data>
   <data name="audio_offset" xml:space="preserve">
-    <value>Ses gecikmesi</value>
+    <value>Ses offseti</value>
   </data>
   <data name="suggested_offset_note" xml:space="preserve">
-    <value>Bir gecikme önerisi almak için birkaç harita oyna!</value>
+    <value>Önerilen bir offset almak için birkaç beatmap oyna!</value>
   </data>
   <data name="suggested_offset_correct" xml:space="preserve">
-    <value>Son {0} oynanışa göre, ofsetin doğru ayarlanmış!</value>
+    <value>Son {0} oynamaya göre, offsetin doğru ayarlanmış!|Son {0} oynamaya göre, offsetin doğru ayarlanmış!</value>
   </data>
   <data name="suggested_offset_value_received" xml:space="preserve">
-    <value>Son {0} oynanışa göre, önerilen ofset {1} ms.</value>
+    <value>Son {0} oynamaya göre, önerilen offset {1} ms.|Son {0} oynamaya göre, önerilen offset {1} ms.</value>
   </data>
   <data name="apply_suggested_offset" xml:space="preserve">
-    <value>Önerilen zamanlamayı uygula</value>
+    <value>Önerilen offseti uygula</value>
   </data>
   <data name="offset_wizard" xml:space="preserve">
-    <value>Zamanlama sihirbazı</value>
+    <value>Offset sihirbazı</value>
   </data>
   <data name="adjust_beatmap_offset_automatically" xml:space="preserve">
-    <value>Harita zamanlamasını otomatik ayarla</value>
+    <value>Beatmap offsetini otomatik ayarla</value>
   </data>
   <data name="adjust_beatmap_offset_automatically_tooltip" xml:space="preserve">
-    <value>Etkinleştirildiğinde, son oynanan haritadan önerilen zamanlama uygulanacak.</value>
+    <value>Etkinleştirilirse bir beatmap'teki son oynamaya göre önerilen offset otomatik uygulanır.</value>
   </data>
   <data name="legacy_audio_label" xml:space="preserve">
-    <value>Desteklenmeyen ses modunu kullan</value>
+    <value>Eski ses modunu kullan</value>
   </data>
   <data name="legacy_audio_tooltip" xml:space="preserve">
-    <value>Ses sorunları yaşıyorsanız bunu kullanın. Bu özellik açıldığında ses gecikmesinin daha yüksek olacağını unutmayın.</value>
+    <value>Bunu ses sorunları yaşıyorsan kullan. Bu özellik açıldığında ses gecikmesinin daha yüksek olacağını bil.</value>
   </data>
 </root>

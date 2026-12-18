@@ -79,6 +79,9 @@
   <data name="set_preview_point_to_current" xml:space="preserve">
     <value>Vorschau auf aktuelle Zeit setzen</value>
   </data>
+  <data name="snap_all_notes_to_current_snap_divisor" xml:space="preserve">
+    <value>Alle Noten am aktuellen Taktteiler ausrichten...</value>
+  </data>
   <data name="adjust_existing_objects_on_timing_changes" xml:space="preserve">
     <value>Verschiebe bereits platzierte Objekte beim Verändern des Timings</value>
   </data>
@@ -98,13 +101,13 @@
     <value>Schwierigkeitsgrad wechseln</value>
   </data>
   <data name="delete_difficulty" xml:space="preserve">
-    <value>Schwierigkeitsgrad löschen</value>
+    <value>Schwierigkeitsgrad löschen...</value>
   </data>
   <data name="edit_externally" xml:space="preserve">
-    <value>Extern bearbeiten</value>
+    <value>Extern bearbeiten...</value>
   </data>
   <data name="submit_beatmap" xml:space="preserve">
-    <value>Beatmap hochladen</value>
+    <value>Beatmap hochladen...</value>
   </data>
   <data name="setup_screen" xml:space="preserve">
     <value>einrichten</value>
@@ -133,8 +136,8 @@
   <data name="rotation_snapped" xml:space="preserve">
     <value>{0:0}° (in 15°-Schritten)</value>
   </data>
-  <data name="limited_distance_snap_grid" xml:space="preserve">
-    <value>Beschränke die Platzierung im Distanzraster auf die aktuelle Zeit</value>
+  <data name="limit_placement_to_current_time" xml:space="preserve">
+    <value>Platzierung auf die aktuelle Zeit beschränken</value>
   </data>
   <data name="contract_sidebars" xml:space="preserve">
     <value>Seitenleisten verkleinern, wenn der Mauszeiger nicht darüber gehalten wird</value>
@@ -175,8 +178,8 @@
   <data name="seek_to_next_bookmark" xml:space="preserve">
     <value>Zum nächsten Lesezeichen springen</value>
   </data>
-  <data name="reset_bookmarks" xml:space="preserve">
-    <value>Lesezeichen zurücksetzen</value>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>Lesezeichen zurücksetzen...</value>
   </data>
   <data name="open_info_page" xml:space="preserve">
     <value>Beatmap-Informationsseite öffnen</value>
@@ -189,5 +192,119 @@
   </data>
   <data name="check_entire_beatmap_set" xml:space="preserve">
     <value>Gesamtes Beatmap-Set</value>
+  </data>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>Speichern wird für diesen Spielmodus noch nicht unterstützt, sorry!</value>
+  </data>
+  <data name="export_failed" xml:space="preserve">
+    <value>Export fehlgeschlagen!</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>Importvorgang fehlgeschlagen!</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>Verzeichnis öffnen</value>
+  </data>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>Aufräumen...</value>
+  </data>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>Zur externen Bearbeitung exportieren...</value>
+  </data>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>Beatmap ist extern eingebunden</value>
+  </data>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>Jegliche Änderungen im exportierten Verzeichnis werden in das Spiel importiert. Dazu zählen auch neue Dateien, Modifikationen und Löschungen.</value>
+  </data>
+  <data name="new_combo" xml:space="preserve">
+    <value>Neue Combo</value>
+  </data>
+  <data name="bank" xml:space="preserve">
+    <value>Bank</value>
+  </data>
+  <data name="normal_bank" xml:space="preserve">
+    <value>Normale Bank</value>
+  </data>
+  <data name="addition_bank" xml:space="preserve">
+    <value>Zusätzliche Bank</value>
+  </data>
+  <data name="sample_volume" xml:space="preserve">
+    <value>Lautstärke</value>
+  </data>
+  <data name="sample" xml:space="preserve">
+    <value>Sample</value>
+  </data>
+  <data name="sample_set" xml:space="preserve">
+    <value>Sampleset</value>
+  </data>
+  <data name="select_tool" xml:space="preserve">
+    <value>Auswahl</value>
+  </data>
+  <data name="synchronise" xml:space="preserve">
+    <value>Synchronisieren...</value>
+  </data>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>Rückwärts springen</value>
+  </data>
+  <data name="seek_forwards" xml:space="preserve">
+    <value>Vorwärts springen</value>
+  </data>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>Zum vorherigen Timing-Punkt springen</value>
+  </data>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>Zum nächsten Timing-Punkt springen</value>
+  </data>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>Zum ersten Objekt/Liedanfang springen</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>Vom Anfang abspielen</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>Pause umschalten</value>
+  </data>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>Zum letzten Objekt/Liedende springen</value>
+  </data>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>Neue Combo</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>Pfeif-Sound umschalten</value>
+  </data>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>Finish-Sound umschalten</value>
+  </data>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>Klatsch-Sound umschalten</value>
+  </data>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>Basis-Sample-Bank auf Auto setzen</value>
+  </data>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>Basis-Sample-Bank auf Normal setzen</value>
+  </data>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>Basis-Sample-Bank auf Soft setzen</value>
+  </data>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>Basis-Sample-Bank auf Drum setzen</value>
+  </data>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>Zusatz-Sample-Bank auf Auto setzen</value>
+  </data>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>Zusatz-Sample-Bank auf Normal setzen</value>
+  </data>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>Zusatz-Sample-Bank auf Soft setzen</value>
+  </data>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>Zusatz-Sample-Bank auf Drum setzen</value>
+  </data>
+  <data name="toggle_distance_snap" xml:space="preserve">
+    <value>Distanzraster umschalten</value>
   </data>
 </root>

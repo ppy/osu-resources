@@ -58,14 +58,17 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="invalid_ruleset" xml:space="preserve">
+    <value>Izbran neveljaven pravilnik.</value>
+  </data>
+  <data name="change_owner.too_many" xml:space="preserve">
+    <value>Preveč gostov na mapi.</value>
+  </data>
   <data name="discussion-votes.update.error" xml:space="preserve">
     <value>Neuspešna posodobitev glasovanja</value>
   </data>
   <data name="discussions.allow_kudosu" xml:space="preserve">
     <value>dovoli kudosu</value>
-  </data>
-  <data name="discussions.beatmap_information" xml:space="preserve">
-    <value>Stran beatmap</value>
   </data>
   <data name="discussions.delete" xml:space="preserve">
     <value>odstrani</value>
@@ -88,6 +91,9 @@
   <data name="discussions.kudosu_denied" xml:space="preserve">
     <value>Zavrnjena pridobitev kudosu.</value>
   </data>
+  <data name="discussions.include_replies" xml:space="preserve">
+    <value>Vključi odgovore.</value>
+  </data>
   <data name="discussions.message_placeholder_deleted_beatmap" xml:space="preserve">
     <value>Ta težavnost je bila odstranjena in razprava ni več mogoča.</value>
   </data>
@@ -102,6 +108,9 @@
   </data>
   <data name="discussions.reply_notice" xml:space="preserve">
     <value>Pritisni enter za odgovor.</value>
+  </data>
+  <data name="discussions.reply_resolve_notice" xml:space="preserve">
+    <value>Za odgovor pritisnite enter, ctrl+enter pa za odgovor in razrešitev. </value>
   </data>
   <data name="discussions.reply_placeholder" xml:space="preserve">
     <value>Vnesi svoj odgovor tukaj</value>
@@ -118,8 +127,14 @@
   <data name="discussions.show_deleted" xml:space="preserve">
     <value>Prikaži izbrisano</value>
   </data>
+  <data name="discussions.show_other_replies" xml:space="preserve">
+    <value>Prikaži druge odgovore.</value>
+  </data>
   <data name="discussions.title" xml:space="preserve">
     <value>Razprave</value>
+  </data>
+  <data name="discussions.unresolved_count" xml:space="preserve">
+    <value>{0} nerazrešena napaka|{0} nerazrešenih napak</value>
   </data>
   <data name="discussions.collapse.all-collapse" xml:space="preserve">
     <value>Strni vse</value>
@@ -190,6 +205,33 @@
   <data name="discussions.message_type.suggestion" xml:space="preserve">
     <value>Predlog</value>
   </data>
+  <data name="discussions.message_type_title.disqualify" xml:space="preserve">
+    <value>Objavi diskvalifikacijo</value>
+  </data>
+  <data name="discussions.message_type_title.hype" xml:space="preserve">
+    <value>Objavi hype.</value>
+  </data>
+  <data name="discussions.message_type_title.mapper_note" xml:space="preserve">
+    <value>Objavi opombo</value>
+  </data>
+  <data name="discussions.message_type_title.nomination_reset" xml:space="preserve">
+    <value>Odstrani vse nominacije</value>
+  </data>
+  <data name="discussions.message_type_title.praise" xml:space="preserve">
+    <value>Objavi pohvalo</value>
+  </data>
+  <data name="discussions.message_type_title.problem" xml:space="preserve">
+    <value>Objavi težavo</value>
+  </data>
+  <data name="discussions.message_type_title.problem_warning" xml:space="preserve">
+    <value>Težava z objavo</value>
+  </data>
+  <data name="discussions.message_type_title.review" xml:space="preserve">
+    <value>Objavi oceno</value>
+  </data>
+  <data name="discussions.message_type_title.suggestion" xml:space="preserve">
+    <value>Objavi predlog</value>
+  </data>
   <data name="discussions.mode.events" xml:space="preserve">
     <value>Zgodovina</value>
   </data>
@@ -244,6 +286,9 @@
   <data name="discussions.review.embed.timestamp.diff" xml:space="preserve">
     <value>Če se {0} začne s časovno oznako, bo prikazan pod časovnico.</value>
   </data>
+  <data name="discussions.review.insert-block.mapper_note" xml:space="preserve">
+    <value>Vstavi opombo</value>
+  </data>
   <data name="discussions.review.insert-block.paragraph" xml:space="preserve">
     <value>vstavi odstavek</value>
   </data>
@@ -296,10 +341,10 @@
     <value>Ta beatmapa je bila postavljena v grob, ker ni bila posodobljena od {0}...</value>
   </data>
   <data name="discussions.status-messages.loved" xml:space="preserve">
-    <value>Ta beatmapa je bila dodana v loved dne {0}!</value>
+    <value>Ta mapa je bila dodana med ljubljene dne {0}!</value>
   </data>
   <data name="discussions.status-messages.ranked" xml:space="preserve">
-    <value>Ta beatmapa je bila rangirana dne {0}!</value>
+    <value>Ta mapa je bila uvrščena dne {0}!</value>
   </data>
   <data name="discussions.status-messages.wip" xml:space="preserve">
     <value>Opomba: Lastnik je označil to beatmapo kot delo v teku.</value>
@@ -383,7 +428,7 @@
     <value>Love</value>
   </data>
   <data name="nominations.love_choose" xml:space="preserve">
-    <value>Izberi težavnost za loved</value>
+    <value>Izberi težavnost za ljubljene</value>
   </data>
   <data name="nominations.love_confirm" xml:space="preserve">
     <value>Obožuješ to beatmapo?</value>
@@ -401,10 +446,10 @@
     <value>Ni dovolj hype točk.</value>
   </data>
   <data name="nominations.remove_from_loved" xml:space="preserve">
-    <value>Odstrani iz Loved</value>
+    <value>Odstrani iz Ljubljenih</value>
   </data>
   <data name="nominations.remove_from_loved_prompt" xml:space="preserve">
-    <value>Razlog za odstranitev iz Loved:</value>
+    <value>Razlog za odstranitev iz ljubljenega:</value>
   </data>
   <data name="nominations.required_text" xml:space="preserve">
     <value>Nominacije: {0}/{1}</value>
@@ -419,7 +464,13 @@
     <value>Tukaj so nerešene težave, ki morajo biti najprej obravnavane.</value>
   </data>
   <data name="nominations.rank_estimate._" xml:space="preserve">
-    <value>Ta beatmapa bo približno rankirana {0} če ne bo najdenih težav. Trenutno je #{1} v {2}.</value>
+    <value>Ta mapa bo približno uvrščena {0} če ne bo najdenih težav. Trenutno je #{1} v {2}.</value>
+  </data>
+  <data name="nominations.rank_estimate.unresolved_problems" xml:space="preserve">
+    <value>Mapa bo bila označena kot kvalificirana dokler niso razrešeni vsi problemi.</value>
+  </data>
+  <data name="nominations.rank_estimate.problems" xml:space="preserve">
+    <value>ti problemi</value>
   </data>
   <data name="nominations.rank_estimate.on" xml:space="preserve">
     <value>na {0}</value>
@@ -453,6 +504,9 @@
   </data>
   <data name="listing.search.options" xml:space="preserve">
     <value>Več Možnosti Iskanja</value>
+  </data>
+  <data name="listing.search.rank_filter_note" xml:space="preserve">
+    <value>Najvišji položaji in rezultati so vezani na največji "standardiziran" (tj. "lazer") dosežek na beatmap-i.</value>
   </data>
   <data name="listing.search.supporter_filter" xml:space="preserve">
     <value>Filtriranje po {0} je potrebna aktivna osu!supporter značka</value>
@@ -526,11 +580,17 @@
   <data name="listing.search.supporter_filter_quote.link_text" xml:space="preserve">
     <value>osu!supporter značka</value>
   </data>
+  <data name="listing.search.tag_picker.tooltip" xml:space="preserve">
+    <value>brskaj po uporabniških oznakah</value>
+  </data>
+  <data name="listing.search.tag_picker.prompt" xml:space="preserve">
+    <value>tipkajte za iskanje</value>
+  </data>
   <data name="general.converts" xml:space="preserve">
     <value>Vključi pretvorjene beatmape</value>
   </data>
   <data name="general.featured_artists" xml:space="preserve">
-    <value>Predstavljeni ustvarjalci</value>
+    <value>Izpostavljeni izvajalci</value>
   </data>
   <data name="general.follows" xml:space="preserve">
     <value>Naročeni mapperji</value>
@@ -546,6 +606,9 @@
   </data>
   <data name="mode.any" xml:space="preserve">
     <value>Vse</value>
+  </data>
+  <data name="mode.undefined" xml:space="preserve">
+    <value>nenastavljeno</value>
   </data>
   <data name="status.any" xml:space="preserve">
     <value>Vse</value>
@@ -563,7 +626,7 @@
     <value>Vsebuje lestvico najboljših</value>
   </data>
   <data name="status.loved" xml:space="preserve">
-    <value>Loved</value>
+    <value>Ljubljeno</value>
   </data>
   <data name="status.mine" xml:space="preserve">
     <value>Moje beatmape</value>

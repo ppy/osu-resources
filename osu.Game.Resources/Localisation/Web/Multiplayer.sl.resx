@@ -58,8 +58,17 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="empty.active" xml:space="preserve">
+    <value>Trenutno nisi v nobeni {0}  osu!(lazer) igri, ki se trenutno izvaja!</value>
+  </data>
+  <data name="empty.ended" xml:space="preserve">
+    <value>Nisi še v nobeni končani osu!(lazer) {0} igri!</value>
+  </data>
   <data name="empty.playlists" xml:space="preserve">
     <value>seznam pesmi</value>
+  </data>
+  <data name="empty.ranked-play" xml:space="preserve">
+    <value>tekmovalna igra</value>
   </data>
   <data name="empty.realtime" xml:space="preserve">
     <value>večigralski način</value>
@@ -79,8 +88,20 @@
   <data name="room.time_left" xml:space="preserve">
     <value>še {0}</value>
   </data>
+  <data name="room.view_history" xml:space="preserve">
+    <value>Poglej Zgodovino</value>
+  </data>
+  <data name="room.view_summary" xml:space="preserve">
+    <value>Poglej Povzetek</value>
+  </data>
   <data name="room.errors.duration_too_long" xml:space="preserve">
     <value>Dolžina je predolga.</value>
+  </data>
+  <data name="room.errors.name_too_long" xml:space="preserve">
+    <value>Ime sobe je predolgo.</value>
+  </data>
+  <data name="room.errors.too_many_playlist_items" xml:space="preserve">
+    <value>Preveč predmetov na seznamu predvajanja.</value>
   </data>
   <data name="room.status.active" xml:space="preserve">
     <value>aktivno</value>

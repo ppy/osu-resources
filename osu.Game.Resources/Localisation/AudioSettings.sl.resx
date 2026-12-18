@@ -71,7 +71,7 @@
     <value>Izhodna naprava</value>
   </data>
   <data name="positional_hitsound_audio_level" xml:space="preserve">
-    <value>Razdelitev stereo hitsound-ov</value>
+    <value>Razdelitev stereo zvokov zadetka</value>
   </data>
   <data name="master_volume" xml:space="preserve">
     <value>Glavni</value>
@@ -85,13 +85,40 @@
   <data name="music_volume" xml:space="preserve">
     <value>Glasba</value>
   </data>
+  <data name="hitsound_volume" xml:space="preserve">
+    <value>Zvok zadetka</value>
+  </data>
   <data name="offset_header" xml:space="preserve">
     <value>Prilagoditev odmika</value>
   </data>
   <data name="audio_offset" xml:space="preserve">
     <value>Odmik zvoka</value>
   </data>
+  <data name="suggested_offset_note" xml:space="preserve">
+    <value>Igraj par map, da dobiš predlagan odmik!</value>
+  </data>
+  <data name="suggested_offset_correct" xml:space="preserve">
+    <value>Glede na zadnjo {0} igro, je tvoj odmik pravilno nastavljen!|Glede na zadnji {0} igri, je tvoj odmik pravilno nastavljen!|Glede na zadnje {0} igre, je tvoj odmik pravilno nastavljen!|Glede na zadnjih {0} iger, je tvoj odmik pravilno nastavljen!</value>
+  </data>
+  <data name="suggested_offset_value_received" xml:space="preserve">
+    <value>Glede na zadnjo {0} igro, je predlagan odmik {1} ms.|Glede na zadnji {0} igri, je predlagan odmik {1} ms.|Glede na zadnje {0} igre, je predlagan odmik {1} ms.|Glede na zadnjih {0} iger, je predlagan odmik {1} ms.</value>
+  </data>
+  <data name="apply_suggested_offset" xml:space="preserve">
+    <value>Nastavi predlagan odmik</value>
+  </data>
   <data name="offset_wizard" xml:space="preserve">
     <value>Čarovnik za odmik</value>
+  </data>
+  <data name="adjust_beatmap_offset_automatically" xml:space="preserve">
+    <value>Avtomatsko nastavi odmik mape</value>
+  </data>
+  <data name="adjust_beatmap_offset_automatically_tooltip" xml:space="preserve">
+    <value>Če je to omogočeno, bo odmik, ki je bil predlagan pri prejšnjem igranju mape, avtomatsko uporabljen.</value>
+  </data>
+  <data name="legacy_audio_label" xml:space="preserve">
+    <value>Uporabljaj opuščen zvočni način</value>
+  </data>
+  <data name="legacy_audio_tooltip" xml:space="preserve">
+    <value>Uporabi to, če doživljaš težave z zvokom. Razumi, da bo v tem primeru zvočna zakasnitev višja.</value>
   </data>
 </root>

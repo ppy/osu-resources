@@ -30,11 +30,6 @@ namespace osu.Game.Resources.Localisation.Web
         public static LocalisableString DiscussionsAllowKudosu => new TranslatableString(getKey(@"discussions.allow_kudosu"), @"allow kudosu");
 
         /// <summary>
-        /// "Beatmap Page"
-        /// </summary>
-        public static LocalisableString DiscussionsBeatmapInformation => new TranslatableString(getKey(@"discussions.beatmap_information"), @"Beatmap Page");
-
-        /// <summary>
         /// "delete"
         /// </summary>
         public static LocalisableString DiscussionsDelete => new TranslatableString(getKey(@"discussions.delete"), @"delete");

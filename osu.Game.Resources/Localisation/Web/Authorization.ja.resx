@@ -82,6 +82,9 @@
   <data name="beatmap_discussion.destroy.has_reply" xml:space="preserve">
     <value>返信の付いているディスカッションは削除できません。</value>
   </data>
+  <data name="beatmap_discussion.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Disqualification（Qualifyの取り消し）やノミネートのリセットの原因となったディスカッションは削除できません。</value>
+  </data>
   <data name="beatmap_discussion.nominate.exhausted" xml:space="preserve">
     <value>一日のノミネーションの上限に達しました。明日もう一度お試しください。</value>
   </data>
@@ -121,6 +124,9 @@
   <data name="beatmap_discussion_post.destroy.system_generated" xml:space="preserve">
     <value>自動生成された投稿は削除できません。</value>
   </data>
+  <data name="beatmap_discussion_post.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Disqualification（Qualifyの取り消し）やノミネートのリセットの原因となった投稿は削除できません。</value>
+  </data>
   <data name="beatmap_discussion_post.edit.not_owner" xml:space="preserve">
     <value>投稿者のみ編集できます。</value>
   </data>
@@ -129,6 +135,9 @@
   </data>
   <data name="beatmap_discussion_post.edit.system_generated" xml:space="preserve">
     <value>自動生成された投稿は編集できません。</value>
+  </data>
+  <data name="beatmap_discussion_post.edit.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Disqualification（Qualifyの取り消し）やノミネートのリセットの原因となった投稿は編集できません。</value>
   </data>
   <data name="beatmapset.discussion_locked" xml:space="preserve">
     <value>このビートマップはディスカッションのためにロックされています。</value>

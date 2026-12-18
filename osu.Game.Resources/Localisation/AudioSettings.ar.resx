@@ -85,6 +85,9 @@
   <data name="music_volume" xml:space="preserve">
     <value>الموسيقى</value>
   </data>
+  <data name="hitsound_volume" xml:space="preserve">
+    <value>نقر الصوت </value>
+  </data>
   <data name="offset_header" xml:space="preserve">
     <value>ضبط الإزاحة</value>
   </data>
@@ -92,15 +95,30 @@
     <value>إزاحة الصوت</value>
   </data>
   <data name="suggested_offset_note" xml:space="preserve">
-    <value>العب بعض الخرائط لتحصل على إزاحة مقترحة!</value>
+    <value>العب بعض مابات للحصول على إزاحة مقترحة!</value>
+  </data>
+  <data name="suggested_offset_correct" xml:space="preserve">
+    <value>بناء على آخر {0}  محاولة لعب, تم ضبط الإزاحة بشكل صحيح!|بناء على آخر {0}  محاولات لعب, تم ضبط الإزاحة بشكل صحيح!</value>
   </data>
   <data name="suggested_offset_value_received" xml:space="preserve">
-    <value>بناءً على آخر {0} قيمز، الإزاحة المقترحة هي {1} ملي ثانية.</value>
+    <value>بناء على آخر {0} محاولة لعب,الإزاحة المقترحة هي {1} مللي ثانية.|بناء على آخر {0} محاولات لعب، الإزاحة المقترحة هي {1} مللي ثانية.</value>
   </data>
   <data name="apply_suggested_offset" xml:space="preserve">
     <value>تطبيق الإزاحة المقترحة</value>
   </data>
   <data name="offset_wizard" xml:space="preserve">
     <value>مُعالج الإزاحة</value>
+  </data>
+  <data name="adjust_beatmap_offset_automatically" xml:space="preserve">
+    <value>ضبط إزاحة ماب الإيقاع تلقائيًا</value>
+  </data>
+  <data name="adjust_beatmap_offset_automatically_tooltip" xml:space="preserve">
+    <value>عند تفعيل هذا الخيار، يتم تطبيق الإزاحة المقترحة تلقائيًا بناءً على آخر محاولة لعب ماب الإيقاع.</value>
+  </data>
+  <data name="legacy_audio_label" xml:space="preserve">
+    <value>استخدام وضع الصوت القديم</value>
+  </data>
+  <data name="legacy_audio_tooltip" xml:space="preserve">
+    <value>استخدم هذا الخيار إذا كنت تواجه مشكلات في الصوت. لاحظ أن زمن تأخير الصوت سيكون أطول عند تفعيل هذا الخيار.</value>
   </data>
 </root>

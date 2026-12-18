@@ -64,14 +64,101 @@
   <data name="countries.title" xml:space="preserve">
     <value>Država</value>
   </data>
+  <data name="daily_challenge.beatmap" xml:space="preserve">
+    <value>Težavnost</value>
+  </data>
+  <data name="daily_challenge.theme" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="daily_challenge.top_10p" xml:space="preserve">
+    <value>Rezultat najboljših 10% </value>
+  </data>
+  <data name="daily_challenge.top_50p" xml:space="preserve">
+    <value>Rezultat najboljših 50%r</value>
+  </data>
+  <data name="daily_challenge.unavailable.future" xml:space="preserve">
+    <value>Za izbran datum še ni izziva dneva!</value>
+  </data>
+  <data name="daily_challenge.unavailable.past" xml:space="preserve">
+    <value>Za izbran datum ni izziva dneva!</value>
+  </data>
   <data name="filter.title" xml:space="preserve">
     <value>Prikaži</value>
   </data>
   <data name="filter.variant.title" xml:space="preserve">
     <value>Različica</value>
   </data>
+  <data name="kudosu.total" xml:space="preserve">
+    <value>Doseženi</value>
+  </data>
+  <data name="kudosu.available" xml:space="preserve">
+    <value>Na voljo</value>
+  </data>
+  <data name="kudosu.used" xml:space="preserve">
+    <value>Zapravljeni</value>
+  </data>
+  <data name="matchmaking.plays" xml:space="preserve">
+    <value>Igranj</value>
+  </data>
+  <data name="matchmaking.points" xml:space="preserve">
+    <value>Točke</value>
+  </data>
+  <data name="matchmaking.provisional" xml:space="preserve">
+    <value>Ocena je okvirna zaradi premajhnega števila nedavnih iger</value>
+  </data>
+  <data name="matchmaking.rating" xml:space="preserve">
+    <value>Ocena</value>
+  </data>
+  <data name="matchmaking.wins" xml:space="preserve">
+    <value>Zmage</value>
+  </data>
+  <data name="multiplayer.room_name" xml:space="preserve">
+    <value>Ime sobe</value>
+  </data>
+  <data name="performance.insufficient_history" xml:space="preserve">
+    <value>Uporabnik ima manj kot 30 dni zgodovine tekmovalnega igranja.</value>
+  </data>
+  <data name="top_plays.empty" xml:space="preserve">
+    <value>Podatki se računajo ...</value>
+  </data>
+  <data name="top_plays.last_updated" xml:space="preserve">
+    <value>Nazadnje posodobljeno</value>
+  </data>
+  <data name="playlists.charts" xml:space="preserve">
+    <value>pod žarometi (staro)</value>
+  </data>
+  <data name="playlists.featured" xml:space="preserve">
+    <value>Izpostavljeno</value>
+  </data>
+  <data name="playlists.season_room" xml:space="preserve">
+    <value>sezonska soba</value>
+  </data>
+  <data name="playlists.seasons" xml:space="preserve">
+    <value>sezone</value>
+  </data>
   <data name="type.country" xml:space="preserve">
     <value>država</value>
+  </data>
+  <data name="type.daily_challenge" xml:space="preserve">
+    <value>izziv dneva</value>
+  </data>
+  <data name="type.global" xml:space="preserve">
+    <value>svet</value>
+  </data>
+  <data name="type.kudosu" xml:space="preserve">
+    <value>kudosu</value>
+  </data>
+  <data name="type.matchmaking" xml:space="preserve">
+    <value>tekmovalno igranje</value>
+  </data>
+  <data name="type.playlists" xml:space="preserve">
+    <value>seznami predvajanja</value>
+  </data>
+  <data name="type.team" xml:space="preserve">
+    <value>ekipa</value>
+  </data>
+  <data name="type.top_plays" xml:space="preserve">
+    <value>najboljše igre</value>
   </data>
   <data name="seasons.empty" xml:space="preserve">
     <value>V tej sezoni še ni nobenih sob.</value>
@@ -82,8 +169,14 @@
   <data name="seasons.room_count" xml:space="preserve">
     <value>Število seznamov</value>
   </data>
+  <data name="seasons.summary" xml:space="preserve">
+    <value>Poglej povzetek sezone</value>
+  </data>
   <data name="seasons.url" xml:space="preserve">
     <value>Prikaži več informacij o tej sezoni.</value>
+  </data>
+  <data name="seasons.validation.not_enough_factors" xml:space="preserve">
+    <value>ni dovolj podatkov o rezultatih za izračun</value>
   </data>
   <data name="spotlight.end_date" xml:space="preserve">
     <value>Datum konca</value>
@@ -106,6 +199,12 @@
   <data name="stat.country" xml:space="preserve">
     <value>Država</value>
   </data>
+  <data name="stat.division" xml:space="preserve">
+    <value>Divizija</value>
+  </data>
+  <data name="stat.members" xml:space="preserve">
+    <value>Člani</value>
+  </data>
   <data name="stat.play_count" xml:space="preserve">
     <value>Število igranj</value>
   </data>
@@ -116,7 +215,7 @@
     <value>Skupaj točk</value>
   </data>
   <data name="stat.ranked_score" xml:space="preserve">
-    <value>Število rangiranih točk</value>
+    <value>Število tekmovalnih točk</value>
   </data>
   <data name="stat.average_score" xml:space="preserve">
     <value>Povpr. rezultat</value>

@@ -82,6 +82,54 @@
   <data name="match.winner_by" xml:space="preserve">
     <value>{0} za {1}</value>
   </data>
+  <data name="match.events.game_aborted" xml:space="preserve">
+    <value>igra je bila prekinjena</value>
+  </data>
+  <data name="match.events.game_aborted_no_user" xml:space="preserve">
+    <value>igra je bila prekinjena</value>
+  </data>
+  <data name="match.events.game_completed" xml:space="preserve">
+    <value>igra se je končala</value>
+  </data>
+  <data name="match.events.game_completed_no_user" xml:space="preserve">
+    <value>igra se je končala</value>
+  </data>
+  <data name="match.events.host_changed" xml:space="preserve">
+    <value>{0} je postal gostitelj</value>
+  </data>
+  <data name="match.events.host_changed_no_user" xml:space="preserve">
+    <value>gostitelj se je spremenil</value>
+  </data>
+  <data name="match.events.player_joined" xml:space="preserve">
+    <value>{0} se je pridružil igri</value>
+  </data>
+  <data name="match.events.player_joined_no_user" xml:space="preserve">
+    <value>igralec se je pridružil igri</value>
+  </data>
+  <data name="match.events.player_kicked" xml:space="preserve">
+    <value>{0} je bil brcnjen iz igre</value>
+  </data>
+  <data name="match.events.player_kicked_no_user" xml:space="preserve">
+    <value>igralec je bil brcnjen iz igre</value>
+  </data>
+  <data name="match.events.player_left" xml:space="preserve">
+    <value>{0} je zapustil igro</value>
+  </data>
+  <data name="match.events.player_left_no_user" xml:space="preserve">
+    <value>igralec je zapustil igro</value>
+  </data>
+  <data name="match.events.room_created" xml:space="preserve">
+    <value>{0} je ustvaril igro</value>
+  </data>
+  <data name="match.events.room_created_no_user" xml:space="preserve">
+    <value>igra je bila ustvarjena</value>
+  </data>
+  <data name="match.events.room_disbanded" xml:space="preserve">
+    <value>igra je bila zapuščena</value>
+  </data>
+  <data name="match.events.room_disbanded_no_user" xml:space="preserve">
+    <value>igra je bila zapuščena</value>
+  </data>
   <data name="match.score.stats.accuracy" xml:space="preserve">
     <value>Natančnost</value>
   </data>
@@ -91,11 +139,26 @@
   <data name="match.score.stats.score" xml:space="preserve">
     <value>Rezultat</value>
   </data>
+  <data name="match.team_types.head_to_head" xml:space="preserve">
+    <value>Z glavo ob glavi</value>
+  </data>
+  <data name="match.team_types.tag_coop" xml:space="preserve">
+    <value>Lov v dvoje</value>
+  </data>
+  <data name="match.team_types.tag_team_versus" xml:space="preserve">
+    <value>Ekipni lov VS</value>
+  </data>
+  <data name="match.team_types.team_versus" xml:space="preserve">
+    <value>Ekipni VS</value>
+  </data>
   <data name="match.teams.blue" xml:space="preserve">
     <value>Modra Ekipa</value>
   </data>
   <data name="match.teams.red" xml:space="preserve">
     <value>Rdeča Ekipa</value>
+  </data>
+  <data name="game.freestyle" xml:space="preserve">
+    <value>Prosti slog</value>
   </data>
   <data name="game.scoring-type.score" xml:space="preserve">
     <value>Najvišji rezulatat</value>

@@ -62,7 +62,7 @@
     <value>Igranje</value>
   </data>
   <data name="beatmap_header" xml:space="preserve">
-    <value>Beatmapa</value>
+    <value>Mapa</value>
   </data>
   <data name="audio" xml:space="preserve">
     <value>Zvok</value>
@@ -89,20 +89,31 @@
     <value>Vidnost HUD</value>
   </data>
   <data name="show_health_display_when_cant_fail" xml:space="preserve">
-    <value>Prikaži health tudi če ne moreš izgubiti</value>
+    <value>Prikaži vrstico življenja tudi, ko poraz ni mogoč</value>
   </data>
-  
+  <data name="show_replay_settings_overlay" xml:space="preserve">
+    <value>Prikaži nastavitve posnetka</value>
+  </data>
   <data name="fade_playfield_when_health_low" xml:space="preserve">
-    <value>Ko je health nizek, se igralno polje obarva rdeče</value>
+    <value>Postopoma obarvaj igralno polje rdeče, ko je življenje nizko</value>
+  </data>
+  <data name="star_fountains" xml:space="preserve">
+    <value>Fontane zvezd</value>
   </data>
   <data name="key_overlay" xml:space="preserve">
-    <value>Vedno prikaži pritisnjene tipke</value>
+    <value>Vedno prikaži prikaz tipk</value>
   </data>
   <data name="gameplay_leaderboard" xml:space="preserve">
     <value>Vedno prikaži igralno lestvico</value>
   </data>
+  <data name="always_show_hold_for_menu_button" xml:space="preserve">
+    <value>Vedno prikaži gumb "Pridrži za meni"</value>
+  </data>
+  <data name="require_holding_key_to_pause_gameplay" xml:space="preserve">
+    <value>Zahtevaj držanje tipke za premor igranja</value>
+  </data>
   <data name="always_play_first_combo_break" xml:space="preserve">
-    <value>Vedno predvajaj prvi combo break zvok</value>
+    <value>Vedno predvajaj zvok prve prekinitve kombota</value>
   </data>
   <data name="score_display_mode" xml:space="preserve">
     <value>Način prikaza rezultata</value>
@@ -114,7 +125,7 @@
     <value>Modifikatorji</value>
   </data>
   <data name="increase_first_object_visibility" xml:space="preserve">
-    <value>Povečanje vidljivosti prvega predmeta, ko so omogočeni modifikatorji za spreminjanje vidnosti objektov</value>
+    <value>Povečaj vidnost prvega predmeta pri modifikcijah z zmanjšano vidnostjo</value>
   </data>
   <data name="hide_during_gameplay" xml:space="preserve">
     <value>Skrij med igranjem</value>

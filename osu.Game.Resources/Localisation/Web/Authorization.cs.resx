@@ -82,6 +82,9 @@
   <data name="beatmap_discussion.destroy.has_reply" xml:space="preserve">
     <value>Nelze odstranit diskusi s odpověďmi</value>
   </data>
+  <data name="beatmap_discussion.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Nelze odstranit diskusi, která způsobila diskvalifikaci nebo resetování nominace.</value>
+  </data>
   <data name="beatmap_discussion.nominate.exhausted" xml:space="preserve">
     <value>Dosáhl jsi dnešního limitu nominací, zkus to prosím zítra.</value>
   </data>
@@ -121,6 +124,9 @@
   <data name="beatmap_discussion_post.destroy.system_generated" xml:space="preserve">
     <value>Automaticky generované příspěvky nelze odstranit.</value>
   </data>
+  <data name="beatmap_discussion_post.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Nelze odstranit příspěvek, který způsobil diskvalifikaci nebo resetování nominace.</value>
+  </data>
   <data name="beatmap_discussion_post.edit.not_owner" xml:space="preserve">
     <value>Pouze autor může příspěvek upravovat.</value>
   </data>
@@ -129,6 +135,9 @@
   </data>
   <data name="beatmap_discussion_post.edit.system_generated" xml:space="preserve">
     <value>Nelze upravovat automaticky generovaný příspěvek.</value>
+  </data>
+  <data name="beatmap_discussion_post.edit.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Nelze upravit příspěvek, který způsobil diskvalifikaci nebo resetování nominace.</value>
   </data>
   <data name="beatmapset.discussion_locked" xml:space="preserve">
     <value>Tato beatmapa je k diskuzi uzamčena.</value>
@@ -176,7 +185,7 @@
     <value>Nemůžete editovat již odstraněný příspěvek.</value>
   </data>
   <data name="contest.judging_not_active" xml:space="preserve">
-    <value>Souzení pro tuto soutěž není aktivní.</value>
+    <value>Posuzování pro tuto soutěž není aktivní.</value>
   </data>
   <data name="contest.voting_over" xml:space="preserve">
     <value>Po skončení hlasovací doby pro tuto soutěž již nemůžeš změnit svůj hlas.</value>

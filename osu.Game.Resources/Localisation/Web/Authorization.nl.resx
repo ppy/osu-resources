@@ -82,6 +82,9 @@
   <data name="beatmap_discussion.destroy.has_reply" xml:space="preserve">
     <value>Je kan geen discussie met reacties verwijderen</value>
   </data>
+  <data name="beatmap_discussion.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Kan een discussie waar een diskwalificatie of nominatie reset van is gekomen niet verwijderen.</value>
+  </data>
   <data name="beatmap_discussion.nominate.exhausted" xml:space="preserve">
     <value>Je hebt je dagelijkse nominatie-limiet bereikt, probeer het morgen opnieuw.</value>
   </data>
@@ -121,6 +124,9 @@
   <data name="beatmap_discussion_post.destroy.system_generated" xml:space="preserve">
     <value>Automatisch gegenereerd bericht kan niet worden verwijderd.</value>
   </data>
+  <data name="beatmap_discussion_post.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Kan een post waar een diskwalificatie of nominatie reset van is gekomen niet verwijderen.</value>
+  </data>
   <data name="beatmap_discussion_post.edit.not_owner" xml:space="preserve">
     <value>Alleen de eigenaar kan deze post bewerken.</value>
   </data>
@@ -130,11 +136,20 @@
   <data name="beatmap_discussion_post.edit.system_generated" xml:space="preserve">
     <value>Automatisch gegenereerde posts kunnen niet worden bewerkt.</value>
   </data>
+  <data name="beatmap_discussion_post.edit.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Je kan een post waar een diskwalificatie of nominatie reset door is gekomen niet wijzigen.</value>
+  </data>
   <data name="beatmapset.discussion_locked" xml:space="preserve">
     <value>Deze beatmap is gesloten voor discussie.</value>
   </data>
   <data name="beatmapset.metadata.nominated" xml:space="preserve">
     <value>U kunt metagegevens van een nominale kaart niet wijzigen. Neem contact op met een BN of NAT lid als u denkt dat deze onjuist is ingesteld.</value>
+  </data>
+  <data name="beatmapset.rate.owner" xml:space="preserve">
+    <value>Je kan een beatmapset die je zelf hebt gemaakt niet raten.</value>
+  </data>
+  <data name="beatmapset.rate.status" xml:space="preserve">
+    <value>Je kan een beatmapset met deze status niet raten.</value>
   </data>
   <data name="beatmap_tag.store.no_score" xml:space="preserve">
     <value>Je moet een score behalen op een beatmap om een label toe te voegen.</value>

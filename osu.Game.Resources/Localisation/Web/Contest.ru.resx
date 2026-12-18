@@ -100,6 +100,12 @@
   <data name="judge_results.creator" xml:space="preserve">
     <value>создатель</value>
   </data>
+  <data name="judge_results.hosts_only" xml:space="preserve">
+    <value>Сейчас результаты доступны только организаторам конкурса и администраторам.</value>
+  </data>
+  <data name="judge_results.provisional" xml:space="preserve">
+    <value>Судейство ещё не завершено, результаты могут оказаться неточными!</value>
+  </data>
   <data name="judge_results.score" xml:space="preserve">
     <value>Баллы</value>
   </data>
@@ -111,6 +117,9 @@
   </data>
   <data name="judge_results.total_score_std" xml:space="preserve">
     <value>всего стандартизированных очков</value>
+  </data>
+  <data name="voting.host_link" xml:space="preserve">
+    <value>Вы являетесь организатором этого конкурса. Здесь вы можете ознакомиться с предварительными результатами!</value>
   </data>
   <data name="voting.judge_link" xml:space="preserve">
     <value>Вы — судья этого конкурса. Нажмите сюда, чтобы начать оценивать заявки!</value>
@@ -173,7 +182,7 @@
     <value>Скачать .osz</value>
   </data>
   <data name="entry.wrong_file_type" xml:space="preserve">
-    <value>Для этого конкурса принимаются только файлы формата {0}</value>
+    <value>Для этого конкурса принимаются исключительно файлы {0}.</value>
   </data>
   <data name="entry.wrong_dimensions" xml:space="preserve">
     <value>Размеры заявки для этого конкурса должны быть {0}{1}</value>

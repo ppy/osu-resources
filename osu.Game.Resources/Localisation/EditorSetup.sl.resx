@@ -59,40 +59,43 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="beatmap_setup" xml:space="preserve">
-    <value>Nastavitev beatmape</value>
+    <value>Nastavitev mape</value>
   </data>
   <data name="beatmap_setup_description" xml:space="preserve">
-    <value>spremeni glavne nastavitve tvoje beatmape</value>
+    <value>spremeni glavne nastavitve svoje mape</value>
   </data>
   <data name="colours_header" xml:space="preserve">
     <value>Barve</value>
   </data>
+  <data name="accent_colours_in_beatmap_background" xml:space="preserve">
+    <value>Barve poudarkov iz ozadja mape:</value>
+  </data>
   <data name="hit_circle_slider_combos" xml:space="preserve">
-    <value>Zadeti krogi / Slider combo-ji</value>
+    <value>Zadeti krogi / Komboti Drsnikov</value>
   </data>
   <data name="design_header" xml:space="preserve">
-    <value>Oblika</value>
+    <value>Oblikovanje</value>
   </data>
   <data name="enable_countdown" xml:space="preserve">
     <value>Omogoči odštevanje</value>
   </data>
   <data name="countdown_description" xml:space="preserve">
-    <value>Če je omogočeno, se prikaže sporočilo "Are you ready? 3, 2, 1, GO!" se bo odštevanje vstavilo na začetek beatmap, če bo za to dovolj časa.</value>
+    <value>Če je omogočeno, se bo na začetku mape prikazalo odštevanje "Pripravljeni? 3, 2, 1, GREMO!", če je za to dovolj časa.</value>
   </data>
   <data name="countdown_speed" xml:space="preserve">
-    <value>Hitrost odštevalnika</value>
+    <value>Hitrost odštevanja</value>
   </data>
   <data name="countdown_offset_description" xml:space="preserve">
-    <value>Če se odštevanje ne sliši pravočasno, ga s tem ukazom spremeniš za en ali več taktov prej.</value>
+    <value>Če odštevanje zveni izven ritma, s tem poskrbi, da se prikaže enega ali več udarcev prej.</value>
   </data>
   <data name="countdown_offset" xml:space="preserve">
-    <value>Odmik odštevalnika</value>
+    <value>Odmik odštevanja</value>
   </data>
   <data name="widescreen_support" xml:space="preserve">
     <value>Podpora za široke zaslone</value>
   </data>
   <data name="widescreen_support_description" xml:space="preserve">
-    <value>Storyboard-om omogoča uporabo celotnega prostora na zaslonu, namesto da bi bile omejene na območje 4:3.</value>
+    <value>Storyboardom omogoča uporabo celotnega prostora na zaslonu, namesto da bi bile omejene na območje 4:3.</value>
   </data>
   <data name="epilepsy_warning" xml:space="preserve">
     <value>Opozorilo za epilepsijo</value>
@@ -101,10 +104,10 @@
     <value>Priporočljivo, če storyboard ali videoposnetek vsebujeta prizore s hitro utripajočimi barvami.</value>
   </data>
   <data name="letterbox_during_breaks" xml:space="preserve">
-    <value>Letterbox med premori</value>
+    <value>Kinematografski robovi med premori</value>
   </data>
   <data name="letterbox_during_breaks_description" xml:space="preserve">
-    <value>Doda vodoravni letterboxing za kinematografski videz med premori.</value>
+    <value>Doda vodoravne črne robove za kinematografski videz med premori.</value>
   </data>
   <data name="samples_match_playback_rate" xml:space="preserve">
     <value>Vzorci se ujemajo s hitrostjo predvajanja</value>
@@ -116,25 +119,25 @@
     <value>Velikost vseh objektov</value>
   </data>
   <data name="drain_rate_description" xml:space="preserve">
-    <value>Stopnja pasivnega zmanjšanja health-a v času igranja</value>
+    <value>Hitrost pasivnega upadanja življenja med časom igranja</value>
   </data>
   <data name="approach_rate_description" xml:space="preserve">
     <value>Hitrost, s katero se objekti prikažejo igralcu</value>
   </data>
   <data name="overall_difficulty_description" xml:space="preserve">
-    <value>Ostrost oken objektov in težavnost posebnih objektov (npr. spinner-jev)</value>
+    <value>Strogost časovnih oken za zadetke in zahtevnost posebnih predmetov (npr. vrtavk)</value>
   </data>
   <data name="tick_rate" xml:space="preserve">
-    <value>Takt</value>
+    <value>Frekvenca taktov</value>
   </data>
   <data name="tick_rate_description" xml:space="preserve">
-    <value>Določa, koliko 'taktov' je generirano znotraj dolgih objektov. Hitrost taktiranja 1 bo generirala takte ob vsakem udarcu, 2 bi bilo dvakrat na udarec itd.</value>
+    <value>Določa, koliko 'taktov' je generiranih znotraj dolgih objektov. Hitrost taktiranja 1 bo generirala takte ob vsakem udarcu, 2 bi bilo dvakrat na udarec itd.</value>
   </data>
   <data name="base_velocity" xml:space="preserve">
     <value>Osnovna hitrost</value>
   </data>
   <data name="base_velocity_description" xml:space="preserve">
-    <value>Osnovna hitrost beatmape, ki vpliva na stvari, kot so hitrost drsnikov in hitrost premikanja v nekaterih pravilih igre.</value>
+    <value>Osnovna hitrost mape, ki vpliva na stvari, kot so hitrost drsnikov in hitrost premikanja v nekaterih pravilnikih.</value>
   </data>
   <data name="metadata_header" xml:space="preserve">
     <value>Metapodatki</value>
@@ -148,6 +151,9 @@
   <data name="creator" xml:space="preserve">
     <value>Ustvarjalec</value>
   </data>
+  <data name="source" xml:space="preserve">
+    <value>Vir</value>
+  </data>
   <data name="difficulty_name" xml:space="preserve">
     <value>Ime težavnosti</value>
   </data>
@@ -157,20 +163,47 @@
   <data name="audio_track" xml:space="preserve">
     <value>Zvočna sled</value>
   </data>
+  <data name="video" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="video_hint" xml:space="preserve">
+    <value>Ta video bo uporabljen namesto statičnega ozadja. Mape lahko naložite tako z videom ali brez, tako da vedno dodajte tudi statično ozadje.</value>
+  </data>
+  <data name="custom_sample_sets" xml:space="preserve">
+    <value>Nabori vzorcev po meri</value>
+  </data>
   <data name="click_to_select_track" xml:space="preserve">
     <value>Klikni za izbiro skladbe</value>
+  </data>
+  <data name="click_to_select_video" xml:space="preserve">
+    <value>Klikni, da zbereš video</value>
   </data>
   <data name="click_to_select_background" xml:space="preserve">
     <value>Klikni za izbiro slike ozadja</value>
   </data>
+  <data name="application_scope_selection_title" xml:space="preserve">
+    <value>Uveljavim to spremembo za vse težavnosti?</value>
+  </data>
+  <data name="apply_to_all_difficulties" xml:space="preserve">
+    <value>Uveljavi za vse težavnosti</value>
+  </data>
+  <data name="apply_to_this_difficulty" xml:space="preserve">
+    <value>Uveljavi samo za to težavnost</value>
+  </data>
+  <data name="sync_metadata_with_all_difficulties" xml:space="preserve">
+    <value>Uskladi metapodatke z vsemi težavnostmi</value>
+  </data>
+  <data name="sync_metadata_with_all_difficulties_tooltip" xml:space="preserve">
+    <value>Prekopira izvajalca, naslov, vir in oznake na vse težavnosti.</value>
+  </data>
   <data name="ruleset" xml:space="preserve">
-    <value>Ruleset ({0})</value>
+    <value>Pravilnik ({0})</value>
   </data>
   <data name="combo_colour_prefix" xml:space="preserve">
-    <value>Combo</value>
+    <value>Kombo</value>
   </data>
   <data name="artist" xml:space="preserve">
-    <value>Ustvarjalec</value>
+    <value>Izvajalec</value>
   </data>
   <data name="title" xml:space="preserve">
     <value>Naslov</value>
@@ -180,5 +213,8 @@
   </data>
   <data name="drag_to_set_background" xml:space="preserve">
     <value>Povlecite sliko sem, da nastavite ozadje beatmape!</value>
+  </data>
+  <data name="drag_to_set_video" xml:space="preserve">
+    <value>Povleci video sem, da nastaviš video mape!</value>
   </data>
 </root>

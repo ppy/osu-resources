@@ -67,6 +67,66 @@
   <data name="index.nav_title" xml:space="preserve">
     <value>seznam</value>
   </data>
+  <data name="judge.comments" xml:space="preserve">
+    <value>komentarji</value>
+  </data>
+  <data name="judge.hide_judged" xml:space="preserve">
+    <value>skrij obravnavane vnose</value>
+  </data>
+  <data name="judge.nav_title" xml:space="preserve">
+    <value>obravnavaj</value>
+  </data>
+  <data name="judge.no_current_vote" xml:space="preserve">
+    <value>nisi še podal glasov.</value>
+  </data>
+  <data name="judge.update" xml:space="preserve">
+    <value>posodobi</value>
+  </data>
+  <data name="judge.unsaved_changes" xml:space="preserve">
+    <value>neshranjene spremembe</value>
+  </data>
+  <data name="judge.validation.missing_score" xml:space="preserve">
+    <value>manjkajoč rezultat</value>
+  </data>
+  <data name="judge.validation.contest_vote_judged" xml:space="preserve">
+    <value>glasovanje ni mogoče v tekmovanjih s sojenjem</value>
+  </data>
+  <data name="judge.voted" xml:space="preserve">
+    <value>Si že dal glas na ta vnos.</value>
+  </data>
+  <data name="judge_results._" xml:space="preserve">
+    <value>Rezultati sojenja</value>
+  </data>
+  <data name="judge_results.creator" xml:space="preserve">
+    <value>ustvarjalec</value>
+  </data>
+  <data name="judge_results.hosts_only" xml:space="preserve">
+    <value>Samo gostitelj in skrbniki tekmovanja lahko trenutno vidijo rezultate.</value>
+  </data>
+  <data name="judge_results.provisional" xml:space="preserve">
+    <value>Sojenje še ni bilo dokončano, rezultati morda niso natančni!</value>
+  </data>
+  <data name="judge_results.score" xml:space="preserve">
+    <value>Rezultati</value>
+  </data>
+  <data name="judge_results.score_std" xml:space="preserve">
+    <value>Standarden rezultat</value>
+  </data>
+  <data name="judge_results.total_score" xml:space="preserve">
+    <value>skupen rezultat</value>
+  </data>
+  <data name="judge_results.total_score_std" xml:space="preserve">
+    <value>skupen standarden rezultat</value>
+  </data>
+  <data name="voting.host_link" xml:space="preserve">
+    <value>Ti si gostitelj tega tekmovanja. Poglej predhodne rezultate tukaj!</value>
+  </data>
+  <data name="voting.judge_link" xml:space="preserve">
+    <value>Ti si sodnik v tem tekmovanju. Sodi vnose tukaj!</value>
+  </data>
+  <data name="voting.judged_notice" xml:space="preserve">
+    <value>Tekmovanje uporablja sistem sojenja. Sodniki trenutno pregledujejo vnose.</value>
+  </data>
   <data name="voting.login_required" xml:space="preserve">
     <value>Prosimo vpiši se za glasovanje.</value>
   </data>
@@ -109,8 +169,20 @@
   <data name="entry.drop_here" xml:space="preserve">
     <value>Svojo prijavo oddaj tukaj</value>
   </data>
+  <data name="entry.allowed_extensions" xml:space="preserve">
+    <value>dovoljene so samo datoteke {0}</value>
+  </data>
+  <data name="entry.max_size" xml:space="preserve">
+    <value>Največja dovoljena velikost: {0}</value>
+  </data>
+  <data name="entry.required_dimensions" xml:space="preserve">
+    <value>Dimenzije morajo biti {0}{1}</value>
+  </data>
   <data name="entry.download" xml:space="preserve">
     <value>Prenesi .osz</value>
+  </data>
+  <data name="entry.wrong_file_type" xml:space="preserve">
+    <value>Samo datoteke tipa {0} so dovoljene v tem tekmovanju.</value>
   </data>
   <data name="entry.wrong_dimensions" xml:space="preserve">
     <value>Prijave za to tekmovanje morajo biti {0}{1}</value>
@@ -129,6 +201,9 @@
   </data>
   <data name="vote.points" xml:space="preserve">
     <value>{0} točka|{0} točk</value>
+  </data>
+  <data name="vote.points_float" xml:space="preserve">
+    <value>{0} točk</value>
   </data>
   <data name="dates.ended" xml:space="preserve">
     <value>Zaključeno {0}</value>
@@ -150,5 +225,8 @@
   </data>
   <data name="states.results" xml:space="preserve">
     <value>Rezultati objavljeni</value>
+  </data>
+  <data name="show.admin.page" xml:space="preserve">
+    <value>Preglej informacije in vnose</value>
   </data>
 </root>

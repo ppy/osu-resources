@@ -58,6 +58,9 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="hidden_replies" xml:space="preserve">
+    <value>{0} odgovor je skrit.|{0} odgovora sta skrita.|{0} odgovorov je skritih.</value>
+  </data>
   <data name="authorizations.update.null_user" xml:space="preserve">
     <value>Za urejanje morate biti prijavljeni.</value>
   </data>
@@ -69,6 +72,27 @@
   </data>
   <data name="events.empty" xml:space="preserve">
     <value>Nič se ni zgodilo ... zaenkrat.</value>
+  </data>
+  <data name="formatting.blockquote" xml:space="preserve">
+    <value>Citat</value>
+  </data>
+  <data name="formatting.bold" xml:space="preserve">
+    <value>Krepko</value>
+  </data>
+  <data name="formatting.code_block" xml:space="preserve">
+    <value>Odlomek kode</value>
+  </data>
+  <data name="formatting.code_inline" xml:space="preserve">
+    <value>Znotrajvrstična koda</value>
+  </data>
+  <data name="formatting.image" xml:space="preserve">
+    <value>Slika</value>
+  </data>
+  <data name="formatting.italic" xml:space="preserve">
+    <value>Ležeče</value>
+  </data>
+  <data name="formatting.link" xml:space="preserve">
+    <value>Povezava</value>
   </data>
   <data name="index.deleted_beatmap" xml:space="preserve">
     <value>izbrisano</value>
@@ -90,6 +114,9 @@
   </data>
   <data name="index.form.only_unresolved" xml:space="preserve">
     <value>Prikaži le nerešene razprave</value>
+  </data>
+  <data name="index.form.show_review_embeds" xml:space="preserve">
+    <value>Pokaži objave ocen</value>
   </data>
   <data name="index.form.types" xml:space="preserve">
     <value>Vrste sporočil</value>
@@ -113,7 +140,7 @@
     <value>Kvalificirano</value>
   </data>
   <data name="index.form.beatmapset_status.ranked" xml:space="preserve">
-    <value>Ranked</value>
+    <value>Uvrščeno</value>
   </data>
   <data name="index.form.user.label" xml:space="preserve">
     <value>Uporabnik</value>
@@ -153,6 +180,18 @@
   </data>
   <data name="owner_editor.version" xml:space="preserve">
     <value>Težavnost</value>
+  </data>
+  <data name="refresh.checking" xml:space="preserve">
+    <value>Preverjanje za posodobitve ...</value>
+  </data>
+  <data name="refresh.has_updates" xml:space="preserve">
+    <value>Razprava ima novosti, kliknite za osvežitev.</value>
+  </data>
+  <data name="refresh.no_updates" xml:space="preserve">
+    <value>Ni posodobitev.</value>
+  </data>
+  <data name="refresh.updating" xml:space="preserve">
+    <value>Posodabljanje ...</value>
   </data>
   <data name="reply.open.guest" xml:space="preserve">
     <value>Prijavite se, da odgovorite</value>
@@ -210,5 +249,8 @@
   </data>
   <data name="user_filter.label" xml:space="preserve">
     <value>Filtriraj po uporabnikih</value>
+  </data>
+  <data name="user_filter.multiple" xml:space="preserve">
+    <value>{0} izbran uporabnik|{0} izbrana uporabnika|{0} izbranih uporabnikov</value>
   </data>
 </root>

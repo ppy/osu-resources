@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="todays_daily_challenge_has_concluded" xml:space="preserve">
+    <value>انتهى تحدي اليوم! شكرًا لمشاركتك!
+
+يجري الآن إعداد تحدي الغد, وسيظهر قريبًا.</value>
+  </data>
+  <data name="todays_daily_challenge_is_now" xml:space="preserve">
+    <value>تحدي اليوم متاح الآن! اضغط هنا للعب.</value>
+  </data>
+  <data name="todays_challenge" xml:space="preserve">
+    <value>تحدي اليوم
+</value>
+  </data>
+  <data name="difficulty_info" xml:space="preserve">
+    <value>الصعوبة: {0}</value>
+  </data>
+  <data name="section_time_remaining" xml:space="preserve">
+    <value>الوقت المتبقي</value>
+  </data>
+  <data name="section_score_breakdown" xml:space="preserve">
+    <value>تفاصيل النتيجة</value>
+  </data>
+  <data name="section_total_passes" xml:space="preserve">
+    <value>إجمالي عدد مرات الاجتياز</value>
+  </data>
+  <data name="section_cumulative_score" xml:space="preserve">
+    <value>إجمالي النقاط التراكمي</value>
+  </data>
+  <data name="section_events" xml:space="preserve">
+    <value>الفعاليات</value>
+  </data>
+  <data name="you" xml:space="preserve">
+    <value>أنت</value>
+  </data>
+  <data name="score_breakdown_bar_tooltip" xml:space="preserve">
+    <value>{0:N0} عمليات الاجتياز {1:N0} - {2:N0} ضمن النطاق</value>
+  </data>
+</root>

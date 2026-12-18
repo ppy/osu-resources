@@ -1,0 +1,127 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" id="root">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace"/>
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string"/>
+              <xsd:attribute name="type" type="xsd:string"/>
+              <xsd:attribute name="mimetype" type="xsd:string"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string"/>
+              <xsd:attribute name="name" type="xsd:string"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1"/>
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3"/>
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4"/>
+              <xsd:attribute ref="xml:space"/>
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1"/>
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required"/>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="never_played" xml:space="preserve">
+    <value>Nikoli</value>
+  </data>
+  <data name="other_symbols" xml:space="preserve">
+    <value>Ostalo</value>
+  </data>
+  <data name="today" xml:space="preserve">
+    <value>Danes</value>
+  </data>
+  <data name="yesterday" xml:space="preserve">
+    <value>Včeraj</value>
+  </data>
+  <data name="last_week" xml:space="preserve">
+    <value>Prejšnji teden</value>
+  </data>
+  <data name="last_month" xml:space="preserve">
+    <value>Prejšnji mesec</value>
+  </data>
+  <data name="months_ago" xml:space="preserve">
+    <value>{0} mesec nazaj|{0} meseca nazaj|{0} mesece nazaj|{0} mesecev nazaj</value>
+  </data>
+  <data name="over_months_ago" xml:space="preserve">
+    <value>Več kot {0} mesec nazaj|Več kot {0} meseca nazaj|Več kot {0} mesece nazaj|Več kot {0} mesecev nazaj</value>
+  </data>
+  <data name="unranked" xml:space="preserve">
+    <value>Neuvrščena</value>
+  </data>
+  <data name="under_bpm" xml:space="preserve">
+    <value>Pod {0} BPM</value>
+  </data>
+  <data name="range_bpm" xml:space="preserve">
+    <value>{0} - {1} BPM</value>
+  </data>
+  <data name="over_bpm" xml:space="preserve">
+    <value>Čez {0} BPM</value>
+  </data>
+  <data name="below_stars" xml:space="preserve">
+    <value>Pod {0} zvezdico|Pod {0} zvezdicama|Pod {0} zvezdicami|Pod {0} zvezdicami</value>
+  </data>
+  <data name="stars" xml:space="preserve">
+    <value>{0} zvezdica|{0} zvezdici|{0} zvezdice|{0} zvezdic</value>
+  </data>
+  <data name="over_stars" xml:space="preserve">
+    <value>Čez {0} zvezdico|Čez {0} zvezdici|Čez {0} zvezdice|Čez {0} zvezdic</value>
+  </data>
+  <data name="minutes_or_less" xml:space="preserve">
+    <value>{0} minuto ali manj|{0} minuti ali manj|{0} minute ali manj|{0} minut ali manj</value>
+  </data>
+  <data name="over_minutes" xml:space="preserve">
+    <value>Nad {0} minuto|Nad {0} minutama|Nad {0} minutami|Nad {0} minutami</value>
+  </data>
+  <data name="unsourced" xml:space="preserve">
+    <value>Brez vira</value>
+  </data>
+  <data name="not_in_collection" xml:space="preserve">
+    <value>Ni v zbirki</value>
+  </data>
+  <data name="my_maps" xml:space="preserve">
+    <value>Moje mape</value>
+  </data>
+  <data name="unplayed" xml:space="preserve">
+    <value>Neigrano</value>
+  </data>
+  <data name="favourites" xml:space="preserve">
+    <value>Priljubljene</value>
+  </data>
+</root>

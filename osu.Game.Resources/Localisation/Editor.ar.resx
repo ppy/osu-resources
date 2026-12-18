@@ -59,10 +59,13 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="beatmap_editor" xml:space="preserve">
-    <value>محرر الخرائط</value>
+    <value>محرر الماب</value>
   </data>
   <data name="waveform_opacity" xml:space="preserve">
     <value>شفافية شريط الموجات</value>
+  </data>
+  <data name="show_storyboard" xml:space="preserve">
+    <value>عرض لوحة القصة</value>
   </data>
   <data name="show_hit_markers" xml:space="preserve">
     <value>إظهار أثر الضغط</value>
@@ -76,11 +79,20 @@
   <data name="set_preview_point_to_current" xml:space="preserve">
     <value>تعيين الوقت الحالي كنقطة العرض المسبق</value>
   </data>
+  <data name="snap_all_notes_to_current_snap_divisor" xml:space="preserve">
+    <value>محاذاة جميع النوتات مع تقسيم الشبكة الحالي...</value>
+  </data>
+  <data name="adjust_existing_objects_on_timing_changes" xml:space="preserve">
+    <value>تحريك العناصر الموضوعة مسبقًا عند تغيير التوقيت</value>
+  </data>
   <data name="export_for_editing" xml:space="preserve">
     <value>للتعديل (.olz)</value>
   </data>
   <data name="export_for_compatibility" xml:space="preserve">
     <value>للتوافق (.osz)</value>
+  </data>
+  <data name="export_guest_difficulty" xml:space="preserve">
+    <value>مستوى صعوبة الضيف (.osu)</value>
   </data>
   <data name="create_new_difficulty" xml:space="preserve">
     <value>إنشاء مستوًى جديد</value>
@@ -90,6 +102,12 @@
   </data>
   <data name="delete_difficulty" xml:space="preserve">
     <value>حذف المستوى</value>
+  </data>
+  <data name="edit_externally" xml:space="preserve">
+    <value>تعديل باستخدام برنامج خارجي...</value>
+  </data>
+  <data name="submit_beatmap" xml:space="preserve">
+    <value>أنشاء ماب...</value>
   </data>
   <data name="setup_screen" xml:space="preserve">
     <value>الإعداد</value>
@@ -118,8 +136,11 @@
   <data name="rotation_snapped" xml:space="preserve">
     <value>{0:0}° (مثبّت)</value>
   </data>
-  <data name="limited_distance_snap_grid" xml:space="preserve">
-    <value>ضبط تثبيت المسافة إلى الوقت الحالي</value>
+  <data name="limit_placement_to_current_time" xml:space="preserve">
+    <value>تقييد وضع العناصر بالوقت الحالي</value>
+  </data>
+  <data name="contract_sidebars" xml:space="preserve">
+    <value>طي الأشرطة الجانبية عند عدم تمرير مؤشر الماوس فوقها</value>
   </data>
   <data name="must_be_in_editor_to_handle_links" xml:space="preserve">
     <value>يجب أن تكون في وضع التحرير لاستعمال روابط المحرر</value>
@@ -133,7 +154,157 @@
   <data name="timeline_show_timing_changes" xml:space="preserve">
     <value>إظهار تغييرات المزامنة</value>
   </data>
+  <data name="Finish editing and import changes" xml:space="preserve">
+    <value>إنهاء التعديل واستيراد التغييرات</value>
+  </data>
+  <data name="timeline_show_breaks" xml:space="preserve">
+    <value>إظهار بريك</value>
+  </data>
   <data name="timeline_show_ticks" xml:space="preserve">
     <value>إظهار الدقّات</value>
+  </data>
+  <data name="bookmarks" xml:space="preserve">
+    <value>الإشارات المرجعية</value>
+  </data>
+  <data name="add_bookmark" xml:space="preserve">
+    <value>إضافة إشارة مرجعية</value>
+  </data>
+  <data name="remove_closest_bookmark" xml:space="preserve">
+    <value>إزالة أقرب إشارة مرجعية</value>
+  </data>
+  <data name="seek_to_previous_bookmark" xml:space="preserve">
+    <value>الانتقال إلى الإشارة المرجعية السابقة</value>
+  </data>
+  <data name="seek_to_next_bookmark" xml:space="preserve">
+    <value>الانتقال إلى الإشارة المرجعية التالية</value>
+  </data>
+  <data name="reset_bookmarks..." xml:space="preserve">
+    <value>إعادة تعيين الإشارات المرجعية...</value>
+  </data>
+  <data name="open_info_page" xml:space="preserve">
+    <value>فتح صفحة معلومات ماب</value>
+  </data>
+  <data name="open_discussion_page" xml:space="preserve">
+    <value>فتح صفحة مناقشة ماب</value>
+  </data>
+  <data name="check_current_difficulty" xml:space="preserve">
+    <value>مستوى الصعوبة الحالي</value>
+  </data>
+  <data name="check_entire_beatmap_set" xml:space="preserve">
+    <value>مجموعة ماب بالكامل</value>
+  </data>
+  <data name="ruleset_not_support_saving" xml:space="preserve">
+    <value>عذرًا، لا يدعم نظام القواعد هذا الحفظ حتى الآن!</value>
+  </data>
+  <data name="export_failed" xml:space="preserve">
+    <value>فشل التصدير!</value>
+  </data>
+  <data name="import_failed" xml:space="preserve">
+    <value>فشل الاستيراد!</value>
+  </data>
+  <data name="open_folder" xml:space="preserve">
+    <value>فتح ملف</value>
+  </data>
+  <data name="external_edit_cleaning_up" xml:space="preserve">
+    <value>جارٍ التنظيف...</value>
+  </data>
+  <data name="external_edit_exporting" xml:space="preserve">
+    <value>جار التصدير للتعديل...</value>
+  </data>
+  <data name="beatmap_mounted_externally" xml:space="preserve">
+    <value>ماب مرتبطة بمصدر خارجي.</value>
+  </data>
+  <data name="external_edit_mounted_explanation" xml:space="preserve">
+    <value>سيتم استيراد أي تغييرات تُجرى على ملف المصدر إلى اللعبة, بما في ذلك إضافة الملفات وتعديلها وحذفها.</value>
+  </data>
+  <data name="new_combo" xml:space="preserve">
+    <value>كامبو جديد</value>
+  </data>
+  <data name="bank" xml:space="preserve">
+    <value>بنك</value>
+  </data>
+  <data name="normal_bank" xml:space="preserve">
+    <value>بنك عادي</value>
+  </data>
+  <data name="addition_bank" xml:space="preserve">
+    <value>بنك الإضافة</value>
+  </data>
+  <data name="sample_volume" xml:space="preserve">
+    <value>مستوى الصوت</value>
+  </data>
+  <data name="sample" xml:space="preserve">
+    <value>عينة</value>
+  </data>
+  <data name="sample_set" xml:space="preserve">
+    <value>مجموعة العينة</value>
+  </data>
+  <data name="select_tool" xml:space="preserve">
+    <value>حدد</value>
+  </data>
+  <data name="synchronise" xml:space="preserve">
+    <value>مزامنة...</value>
+  </data>
+  <data name="seek_backwards" xml:space="preserve">
+    <value>الرجوع إلى الخلف</value>
+  </data>
+  <data name="seek_forwards" xml:space="preserve">
+    <value>التقدم إلى الأمام</value>
+  </data>
+  <data name="seek_to_previous_timing_point" xml:space="preserve">
+    <value>الانتقال إلى نقطة التوقيت السابقة</value>
+  </data>
+  <data name="seek_to_next_timing_point" xml:space="preserve">
+    <value>الانتقال إلى نقطة التوقيت التالية</value>
+  </data>
+  <data name="seek_to_start" xml:space="preserve">
+    <value>الانتقال إلى أول عنصر / بداية المقطع الصوتي</value>
+  </data>
+  <data name="play_from_start" xml:space="preserve">
+    <value>التشغيل من بداية المقطع الصوتي</value>
+  </data>
+  <data name="toggle_pause" xml:space="preserve">
+    <value>تبديل حالة الإيقاف المؤقت</value>
+  </data>
+  <data name="seek_to_end" xml:space="preserve">
+    <value>الانتقال إلى آخر عنصر / نهاية المقطع الصوتي.</value>
+  </data>
+  <data name="toggle_new_combo" xml:space="preserve">
+    <value>تبديل كامبو الجديدة.</value>
+  </data>
+  <data name="toggle_whistle_sound" xml:space="preserve">
+    <value>تفعيل أو إيقاف صوت الصافرة</value>
+  </data>
+  <data name="toggle_finish_sound" xml:space="preserve">
+    <value>تفعيل أو إيقاف صوت النهاية</value>
+  </data>
+  <data name="toggle_clap_sound" xml:space="preserve">
+    <value>تفعيل أو إيقاف صوت التصفيق</value>
+  </data>
+  <data name="toggle_normal_auto_bank" xml:space="preserve">
+    <value>ضبط بنك العينات العادي على الوضع التلقائي</value>
+  </data>
+  <data name="toggle_normal_normal_bank" xml:space="preserve">
+    <value>ضبط بنك العينات العادي على الوضع العادي</value>
+  </data>
+  <data name="toggle_normal_soft_bank" xml:space="preserve">
+    <value>ضبط بنك العينات العادي على الأصوات الناعمة</value>
+  </data>
+  <data name="toggle_normal_drum_bank" xml:space="preserve">
+    <value>ضبط بنك العينات العادي على الطبول</value>
+  </data>
+  <data name="toggle_addition_auto_bank" xml:space="preserve">
+    <value>ضبط بنك عينات الإضافة على الوضع التلقائي</value>
+  </data>
+  <data name="toggle_addition_normal_bank" xml:space="preserve">
+    <value>ضبط بنك عينات الإضافة على الوضع العادي</value>
+  </data>
+  <data name="toggle_addition_soft_bank" xml:space="preserve">
+    <value>ضبط بنك عينات الإضافة على الأصوات الناعمة</value>
+  </data>
+  <data name="toggle_addition_drum_bank" xml:space="preserve">
+    <value>ضبط بنك عينات الإضافة على الطبول</value>
+  </data>
+  <data name="toggle_distance_snap" xml:space="preserve">
+    <value>تفعيل أو إيقاف شبكة محاذاة المسافات</value>
   </data>
 </root>

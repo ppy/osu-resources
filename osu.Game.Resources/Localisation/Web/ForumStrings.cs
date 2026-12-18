@@ -795,24 +795,19 @@ namespace osu.Game.Resources.Localisation.Web
         public static LocalisableString TopicsShowFeatureVoteCurrent(LocalisableString count) => new TranslatableString(getKey(@"topics.show.feature_vote.current"), @"Current Priority: +{0}", count);
 
         /// <summary>
-        /// "Promote this request"
+        /// "Promote this {0}"
         /// </summary>
-        public static LocalisableString TopicsShowFeatureVoteDo => new TranslatableString(getKey(@"topics.show.feature_vote.do"), @"Promote this request");
+        public static LocalisableString TopicsShowFeatureVoteDoGeneric(LocalisableString feature) => new TranslatableString(getKey(@"topics.show.feature_vote.do_generic"), @"Promote this {0}", feature);
 
         /// <summary>
-        /// "This is a {0}. Feature requests can be voted up by {1}."
+        /// "This is a {0}. {1} can be voted up by {2}."
         /// </summary>
-        public static LocalisableString TopicsShowFeatureVoteInfoDefault(LocalisableString featureRequest, LocalisableString supporters) => new TranslatableString(getKey(@"topics.show.feature_vote.info._"), @"This is a {0}. Feature requests can be voted up by {1}.", featureRequest, supporters);
-
-        /// <summary>
-        /// "feature request"
-        /// </summary>
-        public static LocalisableString TopicsShowFeatureVoteInfoFeatureRequest => new TranslatableString(getKey(@"topics.show.feature_vote.info.feature_request"), @"feature request");
+        public static LocalisableString TopicsShowFeatureVoteInfoGenericDefault(LocalisableString infoType, LocalisableString infoName, LocalisableString supporters) => new TranslatableString(getKey(@"topics.show.feature_vote.info_generic._"), @"This is a {0}. {1} can be voted up by {2}.", infoType, infoName, supporters);
 
         /// <summary>
         /// "supporters"
         /// </summary>
-        public static LocalisableString TopicsShowFeatureVoteInfoSupporters => new TranslatableString(getKey(@"topics.show.feature_vote.info.supporters"), @"supporters");
+        public static LocalisableString TopicsShowFeatureVoteInfoGenericSupporters => new TranslatableString(getKey(@"topics.show.feature_vote.info_generic.supporters"), @"supporters");
 
         /// <summary>
         /// "{0} no votes|{1} {0} vote|[2,*] {0} votes"
@@ -828,6 +823,36 @@ namespace osu.Game.Resources.Localisation.Web
         /// "You don&#39;t have any more votes remaining"
         /// </summary>
         public static LocalisableString TopicsShowFeatureVoteUserNotEnough => new TranslatableString(getKey(@"topics.show.feature_vote.user.not_enough"), @"You don't have any more votes remaining");
+
+        /// <summary>
+        /// "request"
+        /// </summary>
+        public static LocalisableString TopicsShowFeatureVoteVariationsFeatureRequestsButton => new TranslatableString(getKey(@"topics.show.feature_vote.variations.feature_requests.button"), @"request");
+
+        /// <summary>
+        /// "Feature requests"
+        /// </summary>
+        public static LocalisableString TopicsShowFeatureVoteVariationsFeatureRequestsInfoName => new TranslatableString(getKey(@"topics.show.feature_vote.variations.feature_requests.info_name"), @"Feature requests");
+
+        /// <summary>
+        /// "feature request"
+        /// </summary>
+        public static LocalisableString TopicsShowFeatureVoteVariationsFeatureRequestsInfoType => new TranslatableString(getKey(@"topics.show.feature_vote.variations.feature_requests.info_type"), @"feature request");
+
+        /// <summary>
+        /// "proposal"
+        /// </summary>
+        public static LocalisableString TopicsShowFeatureVoteVariationsRankingCriteriaButton => new TranslatableString(getKey(@"topics.show.feature_vote.variations.ranking_criteria.button"), @"proposal");
+
+        /// <summary>
+        /// "Proposals"
+        /// </summary>
+        public static LocalisableString TopicsShowFeatureVoteVariationsRankingCriteriaInfoName => new TranslatableString(getKey(@"topics.show.feature_vote.variations.ranking_criteria.info_name"), @"Proposals");
+
+        /// <summary>
+        /// "Ranking Criteria proposal"
+        /// </summary>
+        public static LocalisableString TopicsShowFeatureVoteVariationsRankingCriteriaInfoType => new TranslatableString(getKey(@"topics.show.feature_vote.variations.ranking_criteria.info_type"), @"Ranking Criteria proposal");
 
         /// <summary>
         /// "Poll Edit"

@@ -82,6 +82,9 @@
   <data name="beatmap_discussion.destroy.has_reply" xml:space="preserve">
     <value>Não é possível apagar a discussão enquanto existirem respostas associadas</value>
   </data>
+  <data name="beatmap_discussion.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Não é possível eliminar uma discussão que causou uma desqualificação ou redefinição de nomeação.</value>
+  </data>
   <data name="beatmap_discussion.nominate.exhausted" xml:space="preserve">
     <value>Atingiu o limite de nomeações diário. Por favor, tente novamente amanhã.</value>
   </data>
@@ -121,6 +124,9 @@
   <data name="beatmap_discussion_post.destroy.system_generated" xml:space="preserve">
     <value>Não é possível eliminar publicações geradas automaticamente.</value>
   </data>
+  <data name="beatmap_discussion_post.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Não é possível eliminar uma publicação que causou uma desqualificação ou redefinição de nomeação.</value>
+  </data>
   <data name="beatmap_discussion_post.edit.not_owner" xml:space="preserve">
     <value>Só o autor da publicação pode editá‑la.</value>
   </data>
@@ -129,6 +135,9 @@
   </data>
   <data name="beatmap_discussion_post.edit.system_generated" xml:space="preserve">
     <value>Não é possível editar publicações geradas automaticamente.</value>
+  </data>
+  <data name="beatmap_discussion_post.edit.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Não é possível editar uma discussão que causou uma desqualificação ou redefinição de nomeação.</value>
   </data>
   <data name="beatmapset.discussion_locked" xml:space="preserve">
     <value>A discussão deste mapa encontra‑se bloqueada.</value>

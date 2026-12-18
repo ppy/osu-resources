@@ -82,6 +82,9 @@
   <data name="beatmap_discussion.destroy.has_reply" xml:space="preserve">
     <value>Eine Diskussion mit Antworten kann nicht gelöscht werden</value>
   </data>
+  <data name="beatmap_discussion.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Diskussionen, die zu einer Disqualifizierung oder Zurücksetzung der Nominierungen geführt haben, können nicht gelöscht werden.</value>
+  </data>
   <data name="beatmap_discussion.nominate.exhausted" xml:space="preserve">
     <value>Dein Nominierungslimit für heute wurde erreicht, bitte versuche es morgen erneut.</value>
   </data>
@@ -121,6 +124,9 @@
   <data name="beatmap_discussion_post.destroy.system_generated" xml:space="preserve">
     <value>Automatisch generierter Beitrag kann nicht gelöscht werden.</value>
   </data>
+  <data name="beatmap_discussion_post.destroy.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Beiträge, die zu einer Disqualifizierung oder Zurücksetzung der Nominierungen geführt haben, können nicht gelöscht werden.</value>
+  </data>
   <data name="beatmap_discussion_post.edit.not_owner" xml:space="preserve">
     <value>Nur der Autor des Beitrages kann den Beitrag bearbeiten.</value>
   </data>
@@ -129,6 +135,9 @@
   </data>
   <data name="beatmap_discussion_post.edit.system_generated" xml:space="preserve">
     <value>Automatisch erzeugte Beiträge können nicht bearbeitet werden.</value>
+  </data>
+  <data name="beatmap_discussion_post.edit.caused_disqualify_or_nomination_reset" xml:space="preserve">
+    <value>Beiträge, die zu einer Disqualifizierung oder Zurücksetzung der Nominierungen geführt haben, können nicht bearbeitet werden.</value>
   </data>
   <data name="beatmapset.discussion_locked" xml:space="preserve">
     <value>Diese Beatmap-Diskussion ist gesperrt.</value>
